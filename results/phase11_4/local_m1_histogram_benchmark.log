@@ -1,0 +1,93 @@
+Note: CUDA backends unavailable here; running CPU only.
+
+[histogram | cpu | uniform | N=1024] (warmup=3, iters=10)
+  Throughput: 135.78 Melem/s, Effective Bandwidth=0.4073 GB/s
+  End-to-End (ms): min=0.0075, max=0.0090, avg=0.0077, median=0.0075, stddev=0.0005
+  CPU Execution (ms): median=0.0075, avg=0.0077
+
+[histogram | cpu | uniform | N=65536] (warmup=3, iters=10)
+  Throughput: 202.36 Melem/s, Effective Bandwidth=0.2087 GB/s
+  End-to-End (ms): min=0.2967, max=0.3467, avg=0.3208, median=0.3239, stddev=0.0128
+  CPU Execution (ms): median=0.3239, avg=0.3208
+
+[histogram | cpu | uniform | N=262144] (warmup=3, iters=10)
+  Throughput: 240.93 Melem/s, Effective Bandwidth=0.2428 GB/s
+  End-to-End (ms): min=1.0861, max=1.2640, avg=1.1301, median=1.0881, stddev=0.0682
+  CPU Execution (ms): median=1.0881, avg=1.1301
+
+[histogram | cpu | uniform | N=1048576] (warmup=3, iters=10)
+  Throughput: 262.10 Melem/s, Effective Bandwidth=0.2626 GB/s
+  End-to-End (ms): min=3.9233, max=4.0323, avg=3.9936, median=4.0006, stddev=0.0334
+  CPU Execution (ms): median=4.0006, avg=3.9936
+
+[histogram | cpu | uniform | N=4194304] (warmup=3, iters=10)
+  Throughput: 261.55 Melem/s, Effective Bandwidth=0.2617 GB/s
+  End-to-End (ms): min=15.8370, max=16.2631, avg=16.0391, median=16.0360, stddev=0.1233
+  CPU Execution (ms): median=16.0360, avg=16.0391
+
+[histogram | cpu | uniform | N=16777216] (warmup=3, iters=10)
+  Throughput: 261.50 Melem/s, Effective Bandwidth=0.2615 GB/s
+  End-to-End (ms): min=63.3406, max=64.7865, avg=64.1860, median=64.1570, stddev=0.4065
+  CPU Execution (ms): median=64.1570, avg=64.1860
+
+[histogram | cpu | skewed | N=1024] (warmup=3, iters=10)
+  Throughput: 179.40 Melem/s, Effective Bandwidth=0.5382 GB/s
+  End-to-End (ms): min=0.0057, max=0.0057, avg=0.0057, median=0.0057, stddev=0.0000
+  CPU Execution (ms): median=0.0057, avg=0.0057
+
+[histogram | cpu | skewed | N=65536] (warmup=3, iters=10)
+  Throughput: 265.24 Melem/s, Effective Bandwidth=0.2735 GB/s
+  End-to-End (ms): min=0.2455, max=0.2531, avg=0.2477, median=0.2471, stddev=0.0025
+  CPU Execution (ms): median=0.2471, avg=0.2477
+
+[histogram | cpu | skewed | N=262144] (warmup=3, iters=10)
+  Throughput: 266.19 Melem/s, Effective Bandwidth=0.2683 GB/s
+  End-to-End (ms): min=0.9771, max=1.0791, avg=0.9948, median=0.9848, stddev=0.0307
+  CPU Execution (ms): median=0.9848, avg=0.9948
+
+[histogram | cpu | skewed | N=1048576] (warmup=3, iters=10)
+  Throughput: 263.35 Melem/s, Effective Bandwidth=0.2639 GB/s
+  End-to-End (ms): min=3.9482, max=4.0907, avg=4.0043, median=3.9817, stddev=0.0584
+  CPU Execution (ms): median=3.9817, avg=4.0043
+
+[histogram | cpu | skewed | N=4194304] (warmup=3, iters=10)
+  Throughput: 260.70 Melem/s, Effective Bandwidth=0.2608 GB/s
+  End-to-End (ms): min=15.8586, max=16.2705, avg=16.0832, median=16.0889, stddev=0.1230
+  CPU Execution (ms): median=16.0889, avg=16.0832
+
+[histogram | cpu | skewed | N=16777216] (warmup=3, iters=10)
+  Throughput: 261.69 Melem/s, Effective Bandwidth=0.2617 GB/s
+  End-to-End (ms): min=63.6786, max=67.5948, avg=64.4376, median=64.1116, stddev=1.1609
+  CPU Execution (ms): median=64.1116, avg=64.4376
+
+[histogram | cpu | constant | N=1024] (warmup=3, iters=10)
+  Throughput: 179.37 Melem/s, Effective Bandwidth=0.5381 GB/s
+  End-to-End (ms): min=0.0057, max=0.0058, avg=0.0057, median=0.0057, stddev=0.0000
+  CPU Execution (ms): median=0.0057, avg=0.0057
+
+[histogram | cpu | constant | N=65536] (warmup=3, iters=10)
+  Throughput: 264.75 Melem/s, Effective Bandwidth=0.2730 GB/s
+  End-to-End (ms): min=0.2455, max=0.2648, avg=0.2493, median=0.2475, stddev=0.0058
+  CPU Execution (ms): median=0.2475, avg=0.2493
+
+[histogram | cpu | constant | N=262144] (warmup=3, iters=10)
+  Throughput: 261.05 Melem/s, Effective Bandwidth=0.2631 GB/s
+  End-to-End (ms): min=0.9775, max=1.0637, avg=1.0092, median=1.0042, stddev=0.0294
+  CPU Execution (ms): median=1.0042, avg=1.0092
+
+[histogram | cpu | constant | N=1048576] (warmup=3, iters=10)
+  Throughput: 264.87 Melem/s, Effective Bandwidth=0.2654 GB/s
+  End-to-End (ms): min=3.9225, max=4.0463, avg=3.9682, median=3.9588, stddev=0.0390
+  CPU Execution (ms): median=3.9588, avg=3.9682
+
+[histogram | cpu | constant | N=4194304] (warmup=3, iters=10)
+  Throughput: 259.39 Melem/s, Effective Bandwidth=0.2595 GB/s
+  End-to-End (ms): min=15.9299, max=16.2860, avg=16.1669, median=16.1696, stddev=0.0938
+  CPU Execution (ms): median=16.1696, avg=16.1669
+
+[histogram | cpu | constant | N=16777216] (warmup=3, iters=10)
+  Throughput: 260.16 Melem/s, Effective Bandwidth=0.2602 GB/s
+  End-to-End (ms): min=63.6614, max=65.1894, avg=64.4691, median=64.4884, stddev=0.4233
+  CPU Execution (ms): median=64.4884, avg=64.4691
+
+Exported 18 histogram benchmark row(s) to results/phase11_4/histogram_benchmarks_m1_cpu.csv

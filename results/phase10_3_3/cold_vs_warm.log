@@ -1,0 +1,68 @@
+=== Cold-start 1080p backend=cuda-baseline ===
+[sobel | cuda-baseline | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=173.0202, max=173.0202, avg=173.0202, median=173.0202, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=1.5854, Kernel=0.4835, D2H=0.5719, CUDA Total=3.2924
+  Kernel-Only (ms): min=0.4835, max=0.4835, avg=0.4835, median=0.4835, stddev=0.0000
+
+
+=== Cold-start 1080p backend=cuda-opt ===
+[sobel | cuda-opt | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=161.0109, max=161.0109, avg=161.0109, median=161.0109, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=0.5343, Kernel=0.2990, D2H=0.1708, CUDA Total=160.9907
+  Kernel-Only (ms): min=0.2990, max=0.2990, avg=0.2990, median=0.2990, stddev=0.0000
+
+
+=== Cold-start 1080p backend=cuda-sobel-shared ===
+[sobel | cuda-sobel-shared | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=160.9942, max=160.9942, avg=160.9942, median=160.9942, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=0.5257, Kernel=0.1813, D2H=0.1669, CUDA Total=160.9866
+  Kernel-Only (ms): min=0.1813, max=0.1813, avg=0.1813, median=0.1813, stddev=0.0000
+
+
+=== Memory Mode (pinned) backend=cuda-opt ===
+[sobel | cuda-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.3914, max=4.6972, avg=2.8293, median=2.6591, stddev=0.6725
+  CUDA Breakdown (median ms): H2D=0.5288, Kernel=0.2053, D2H=0.1629, CUDA Total=2.6457
+  Kernel-Only (ms): min=0.2031, max=0.2104, avg=0.2064, median=0.2053, stddev=0.0030
+
+[sobel | cuda-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=10.1941, max=13.2448, avg=11.0215, median=10.8294, stddev=0.8226
+  CUDA Breakdown (median ms): H2D=2.0593, Kernel=0.7710, D2H=0.6413, CUDA Total=10.8064
+  Kernel-Only (ms): min=0.7460, max=0.7731, avg=0.7666, median=0.7710, stddev=0.0106
+
+
+=== Memory Mode (pageable) backend=cuda-opt ===
+[sobel | cuda-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.5258, max=2.7926, avg=2.5800, median=2.5564, stddev=0.0773
+  CUDA Breakdown (median ms): H2D=1.4549, Kernel=0.2087, D2H=0.5601, CUDA Total=2.5489
+  Kernel-Only (ms): min=0.2044, max=0.2100, avg=0.2081, median=0.2087, stddev=0.0018
+
+[sobel | cuda-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=9.7558, max=14.7871, avg=11.5244, median=10.5075, stddev=1.9570
+  CUDA Breakdown (median ms): H2D=5.9964, Kernel=1.0687, D2H=2.0599, CUDA Total=10.4954
+  Kernel-Only (ms): min=1.0656, max=1.0725, avg=1.0688, median=1.0687, stddev=0.0022
+
+
+=== Memory Mode (pinned) backend=cuda-sobel-shared ===
+[sobel | cuda-sobel-shared | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.6220, max=3.8891, avg=2.9381, median=2.6920, stddev=0.4448
+  CUDA Breakdown (median ms): H2D=0.5295, Kernel=0.1803, D2H=0.1685, CUDA Total=2.6785
+  Kernel-Only (ms): min=0.1760, max=0.1836, avg=0.1800, median=0.1803, stddev=0.0026
+
+[sobel | cuda-sobel-shared | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=10.8398, max=12.8422, avg=11.6413, median=11.5971, stddev=0.6768
+  CUDA Breakdown (median ms): H2D=2.0589, Kernel=0.7165, D2H=0.6443, CUDA Total=11.5729
+  Kernel-Only (ms): min=0.7117, max=0.7203, avg=0.7167, median=0.7165, stddev=0.0026
+
+
+=== Memory Mode (pageable) backend=cuda-sobel-shared ===
+[sobel | cuda-sobel-shared | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.5079, max=2.7446, avg=2.5963, median=2.5648, stddev=0.0896
+  CUDA Breakdown (median ms): H2D=1.4543, Kernel=0.1949, D2H=0.5741, CUDA Total=2.5584
+  Kernel-Only (ms): min=0.1929, max=0.1974, avg=0.1949, median=0.1949, stddev=0.0016
+
+[sobel | cuda-sobel-shared | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=9.3628, max=12.6162, avg=10.8024, median=10.5335, stddev=1.0617
+  CUDA Breakdown (median ms): H2D=6.0442, Kernel=0.7440, D2H=2.1066, CUDA Total=10.5199
+  Kernel-Only (ms): min=0.7425, max=0.7488, avg=0.7448, median=0.7440, stddev=0.0023
+

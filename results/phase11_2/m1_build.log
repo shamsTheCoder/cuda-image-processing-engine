@@ -1,0 +1,54 @@
+[  7%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/benchmark.cpp.o
+[  7%] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[  7%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/filter_kernels.cpp.o
+[  9%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/image_io.cpp.o
+[ 12%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/matrix.cpp.o
+[ 14%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/processor.cpp.o
+[ 17%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/reduction.cpp.o
+[ 19%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/brightness_contrast.cpp.o
+[ 21%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/gaussian_blur.cpp.o
+[ 24%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/grayscale.cpp.o
+[ 26%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/grayscale_brightness_contrast.cpp.o
+[ 29%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/matmul.cpp.o
+[ 31%] Linking CXX static library ../../../lib/libgtest.a
+[ 34%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/reduction.cpp.o
+[ 34%] Built target gtest
+[ 36%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/sharpen.cpp.o
+[ 39%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/sobel.cpp.o
+[ 41%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cuda/cuda_device_stub.cpp.o
+[ 43%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cuda/cuda_ops_stub.cpp.o
+[ 46%] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[ 48%] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o
+[ 51%] Linking CXX static library libimgproc_engine.a
+[ 51%] Built target imgproc_engine
+[ 56%] Building CXX object CMakeFiles/benchmark_runner.dir/app/benchmark_main.cpp.o
+[ 56%] Building CXX object CMakeFiles/imgproc_cli.dir/app/main.cpp.o
+[ 58%] Linking CXX static library ../../../lib/libgtest_main.a
+[ 58%] Built target gtest_main
+[ 60%] Building CXX object tests/CMakeFiles/test_foundation.dir/test_foundation.cpp.o
+[ 63%] Linking CXX static library ../../../lib/libgmock.a
+[ 63%] Built target gmock
+[ 65%] Linking CXX executable app/imgproc_cli
+[ 68%] Building CXX object tests/CMakeFiles/test_cpu_ops.dir/test_cpu_ops.cpp.o
+[ 68%] Built target imgproc_cli
+[ 70%] Building CXX object tests/CMakeFiles/test_cuda_parity.dir/test_cuda_parity.cpp.o
+[ 73%] Linking CXX executable app/benchmark_runner
+[ 73%] Built target benchmark_runner
+[ 75%] Building CXX object tests/CMakeFiles/test_benchmark.dir/test_benchmark.cpp.o
+[ 78%] Linking CXX executable test_foundation
+[ 80%] Linking CXX executable test_cpu_ops
+[ 82%] Linking CXX executable test_cuda_parity
+[ 85%] Linking CXX executable test_benchmark
+[ 85%] Built target test_foundation
+[ 85%] Built target test_cpu_ops
+[ 85%] Built target test_cuda_parity
+[ 90%] Building CXX object tests/CMakeFiles/test_reduction.dir/test_reduction.cpp.o
+[ 90%] Building CXX object tests/CMakeFiles/test_matrix.dir/test_matrix.cpp.o
+[ 92%] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o
+[ 92%] Built target test_benchmark
+[ 95%] Linking CXX static library ../../../lib/libgmock_main.a
+[ 97%] Linking CXX executable test_reduction
+[ 97%] Built target gmock_main
+[100%] Linking CXX executable test_matrix
+[100%] Built target test_reduction
+[100%] Built target test_matrix

@@ -1,0 +1,38 @@
+=== Run Brightness/Contrast Benchmarks on Tesla T4 ===
+[brightness-contrast | cpu | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=23.1866, max=25.3316, avg=23.6775, median=23.5562, stddev=0.6211
+  CPU Execution (ms): median=23.5562, avg=23.6775
+[brightness-contrast | cuda-baseline | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.8769, max=0.9501, avg=0.9149, median=0.9175, stddev=0.0260
+  CUDA Breakdown (median ms): H2D=0.2598, Kernel=0.0257, D2H=0.2740, CUDA Total=0.7689
+  Kernel-Only (ms): min=0.0246, max=0.0265, avg=0.0257, median=0.0257, stddev=0.0006
+  Comparison (640x480): End-to-End Speedup (CPU / GPU)=25.67x, GPU Kernel Share of CUDA Total=3.35%
+
+[brightness-contrast | cpu | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=68.9731, max=80.8472, avg=71.2942, median=70.3925, stddev=3.4363
+  CPU Execution (ms): median=70.3925, avg=71.2942
+[brightness-contrast | cuda-baseline | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.1655, max=2.3119, avg=2.2247, median=2.2263, stddev=0.0482
+  CUDA Breakdown (median ms): H2D=0.5858, Kernel=0.0826, D2H=0.6721, CUDA Total=1.8143
+  Kernel-Only (ms): min=0.0820, max=0.0838, avg=0.0828, median=0.0826, stddev=0.0005
+  Comparison (1280x720): End-to-End Speedup (CPU / GPU)=31.62x, GPU Kernel Share of CUDA Total=4.55%
+
+[brightness-contrast | cpu | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=158.6632, max=205.8839, avg=168.6797, median=162.7712, stddev=14.9711
+  CPU Execution (ms): median=162.7712, avg=168.6797
+[brightness-contrast | cuda-baseline | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=4.2202, max=4.4320, avg=4.3096, median=4.3167, stddev=0.0654
+  CUDA Breakdown (median ms): H2D=1.3029, Kernel=0.1751, D2H=1.3747, CUDA Total=3.4196
+  Kernel-Only (ms): min=0.1737, max=0.1759, avg=0.1750, median=0.1751, stddev=0.0007
+  Comparison (1920x1080): End-to-End Speedup (CPU / GPU)=37.71x, GPU Kernel Share of CUDA Total=5.12%
+
+[brightness-contrast | cpu | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=631.9025, max=1011.2216, avg=742.3579, median=656.9116, stddev=143.0074
+  CPU Execution (ms): median=656.9116, avg=742.3579
+[brightness-contrast | cuda-baseline | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=16.2777, max=17.2185, avg=16.8069, median=17.0323, stddev=0.3953
+  CUDA Breakdown (median ms): H2D=5.5036, Kernel=0.6769, D2H=5.7002, CUDA Total=13.3566
+  Kernel-Only (ms): min=0.6749, max=0.6783, avg=0.6769, median=0.6769, stddev=0.0012
+  Comparison (3840x2160): End-to-End Speedup (CPU / GPU)=38.57x, GPU Kernel Share of CUDA Total=5.07%
+
+Exported 8 benchmark row(s) to /content/phase6_logs/benchmark_brightness_contrast_t4.csv

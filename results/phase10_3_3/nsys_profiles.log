@@ -1,0 +1,626 @@
+=== NSYS sobel_baseline ===
+[sobel | cuda-baseline | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=3.2057, max=3.4838, avg=3.3299, median=3.3092, stddev=0.0977
+  CUDA Breakdown (median ms): H2D=1.4538, Kernel=0.4300, D2H=0.5604, CUDA Total=2.9999
+  Kernel-Only (ms): min=0.4270, max=0.4429, avg=0.4313, median=0.4300, stddev=0.0049
+
+Collecting data...
+Generating '/tmp/nsys-report-fea9.qdstrm'
+
+[1/8] [0%                          ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [0%                          ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [=17%                        ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [==18%                       ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [==19%                       ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [==20%                       ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [==21%                       ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [===22%                      ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [===23%                      ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [===24%                      ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [====25%                     ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [====26%                     ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [====27%                     ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [====28%                     ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [=====29%                    ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [=======36%                  ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [=======37%                  ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [=======38%                  ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [=========43%                ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [=================74%        ] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [========================100%] nsys_sobel_baseline_1080p.nsys-rep
+[1/8] [========================100%] nsys_sobel_baseline_1080p.nsys-rep
+
+[2/8] [0%                          ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [1%                          ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [2%                          ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [3%                          ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [4%                          ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [5%                          ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [6%                          ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [7%                          ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [8%                          ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [9%                          ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [10%                         ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [11%                         ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [12%                         ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [13%                         ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [14%                         ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=15%                        ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=16%                        ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=17%                        ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [==18%                       ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [==19%                       ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [==20%                       ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [==21%                       ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [===22%                      ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [===23%                      ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [===24%                      ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [====25%                     ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [====26%                     ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [====27%                     ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [====28%                     ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=====29%                    ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=====30%                    ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=====31%                    ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=====32%                    ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [======33%                   ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [======34%                   ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [======35%                   ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=======36%                  ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=======37%                  ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=======38%                  ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=======39%                  ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [========40%                 ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [========41%                 ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [========42%                 ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=========43%                ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=========44%                ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=========45%                ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=========46%                ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [==========47%               ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [==========48%               ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [==========49%               ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [===========50%              ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [===========51%              ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [===========52%              ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [===========53%              ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [============54%             ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [============55%             ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [============56%             ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [============57%             ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=============58%            ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=============59%            ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=============60%            ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [==============61%           ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [==============62%           ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [==============63%           ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [==============64%           ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [===============65%          ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [===============66%          ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [===============67%          ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [================68%         ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [================69%         ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [================70%         ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [================71%         ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=================72%        ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=================73%        ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=================74%        ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [==================75%       ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [==================76%       ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [==================77%       ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [==================78%       ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [===================79%      ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [===================80%      ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [===================81%      ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [===================82%      ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [====================83%     ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [====================84%     ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [====================85%     ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=====================86%    ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=====================87%    ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=====================88%    ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=====================89%    ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [======================90%   ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [======================91%   ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [======================92%   ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=======================93%  ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=======================94%  ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=======================95%  ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [=======================96%  ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [========================97% ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [========================98% ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [========================99% ] nsys_sobel_baseline_1080p.sqlite
+[2/8] [========================100%] nsys_sobel_baseline_1080p.sqlite
+[2/8] [========================100%] nsys_sobel_baseline_1080p.sqlite
+[3/8] Executing 'nvtx_sum' stats report
+[4/8] Executing 'osrt_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)     Med (ns)    Min (ns)   Max (ns)    StdDev (ns)        Name     
+ --------  ---------------  ---------  ------------  -----------  --------  -----------  ------------  --------------
+     76.5      549,557,714         14  39,254,122.4  8,557,044.0   336,227  348,693,880  91,361,136.5  poll          
+     22.7      162,792,791        677     240,462.0     17,041.0     1,074   19,269,057     902,626.0  ioctl         
+      0.3        2,321,881         29      80,064.9     18,566.0     8,241    1,520,207     277,823.9  mmap64        
+      0.2        1,119,571         10     111,957.1     56,357.0     1,003      601,949     174,778.2  sem_timedwait 
+      0.1          727,009         47      15,468.3     13,954.0     3,629       49,172       8,720.3  open64        
+      0.0          298,504         36       8,291.8      4,207.0     1,295       31,076       8,382.4  fopen         
+      0.0          274,123          2     137,061.5    137,061.5   120,097      154,026      23,991.4  pthread_create
+      0.0          256,216         14      18,301.1     12,793.5     4,760       88,803      21,767.5  mmap          
+      0.0          236,242         12      19,686.8     20,634.5     4,518       28,040       6,753.8  write         
+      0.0           68,957         28       2,462.8      1,772.0     1,048        7,275       1,716.7  fclose        
+      0.0           62,369          1      62,369.0     62,369.0    62,369       62,369           0.0  fgets         
+      0.0           52,729          6       8,788.2      8,258.5     2,721       13,407       3,794.1  open          
+      0.0           49,779         24       2,074.1      1,608.0     1,020        8,224       1,521.1  close         
+      0.0           43,642         15       2,909.5      2,467.0     1,414        6,672       1,487.0  read          
+      0.0           33,376          3      11,125.3      6,973.0     3,645       22,758      10,210.7  pipe2         
+      0.0           29,996          1      29,996.0     29,996.0    29,996       29,996           0.0  fflush        
+      0.0           27,193         22       1,236.0      1,179.5     1,001        1,815         250.2  fcntl         
+      0.0           27,177          2      13,588.5     13,588.5    11,520       15,657       2,925.3  socket        
+      0.0           21,835          3       7,278.3      6,995.0     4,527       10,313       2,903.4  munmap        
+      0.0           15,611          3       5,203.7      5,306.0     3,067        7,238       2,087.4  fwrite        
+      0.0           13,642          1      13,642.0     13,642.0    13,642       13,642           0.0  connect       
+      0.0            3,088          1       3,088.0      3,088.0     3,088        3,088           0.0  listen        
+      0.0            2,585          1       2,585.0      2,585.0     2,585        2,585           0.0  bind          
+      0.0            1,019          1       1,019.0      1,019.0     1,019        1,019           0.0  dup           
+
+[5/8] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls   Avg (ns)     Med (ns)    Min (ns)   Max (ns)    StdDev (ns)                Name             
+ --------  ---------------  ---------  -----------  -----------  --------  -----------  ------------  ------------------------------
+     82.4      187,613,561         26  7,215,906.2      2,136.5       566  187,554,535  36,782,007.5  cudaEventCreate               
+     11.3       25,766,671         26    991,025.8  1,049,851.5   507,818    1,493,861     429,731.3  cudaMemcpy                    
+      2.7        6,167,830         39    158,149.5     73,947.0     3,964      396,926     172,119.1  cudaEventSynchronize          
+      1.6        3,717,465         26    142,979.4    139,692.0   118,321      202,522      20,874.9  cudaFree                      
+      1.2        2,788,328         26    107,243.4    111,369.0    67,627      250,265      40,188.0  cudaMalloc                    
+      0.5        1,044,445         78     13,390.3      4,564.5     1,826      658,191      74,012.5  cudaEventRecord               
+      0.2          475,027         13     36,540.5     29,007.0    26,212      106,543      21,603.0  cudaLaunchKernel              
+      0.0           73,523          1     73,523.0     73,523.0    73,523       73,523           0.0  cuLibraryLoadData             
+      0.0           41,409         26      1,592.7      1,577.5       536        2,875       1,010.6  cudaEventDestroy              
+      0.0            7,408         13        569.8        566.0       448          790         104.3  cuKernelGetName               
+      0.0            6,083         15        405.5        400.0       142          824         158.9  cudaGetDeviceProperties_v12000
+      0.0              910          1        910.0        910.0       910          910           0.0  cuModuleGetLoadingMode        
+      0.0              796          1        796.0        796.0       796          796           0.0  cuLibraryGetKernel            
+
+[6/8] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)                                                  Name                                                
+ --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  ----------------------------------------------------------------------------------------------------
+    100.0        5,143,298         13  395,638.3  395,614.0   395,133   396,030        263.3  engine::cuda::<unnamed>::sobel_baseline_kernel(const unsigned char *, unsigned char *, int, int, in…
+
+[7/8] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count   Avg (ns)     Med (ns)    Min (ns)   Max (ns)   StdDev (ns)           Operation          
+ --------  ---------------  -----  -----------  -----------  ---------  ---------  -----------  ----------------------------
+     88.3       16,020,955     13  1,232,381.2  1,217,464.0  1,189,816  1,316,311     43,795.7  [CUDA memcpy Host-to-Device]
+     11.7        2,125,843     13    163,526.4    163,039.0    162,975    164,607        703.0  [CUDA memcpy Device-to-Host]
+
+[8/8] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+     80.870     13     6.221     6.221     6.221     6.221        0.000  [CUDA memcpy Host-to-Device]
+     26.957     13     2.074     2.074     2.074     2.074        0.000  [CUDA memcpy Device-to-Host]
+
+Generated:
+	/content/phase10_3_3_results/nsys_sobel_baseline_1080p.nsys-rep
+	/content/phase10_3_3_results/nsys_sobel_baseline_1080p.sqlite
+SKIPPED: /content/phase10_3_3_results/nsys_sobel_baseline_1080p.sqlite does not contain NV Tools Extension (NVTX) data.
+
+=== NSYS sobel_opt ===
+[sobel | cuda-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.6513, max=2.8325, avg=2.7279, median=2.7236, stddev=0.0642
+  CUDA Breakdown (median ms): H2D=0.5292, Kernel=0.4027, D2H=0.1658, CUDA Total=2.7124
+  Kernel-Only (ms): min=0.4018, max=0.4088, avg=0.4038, median=0.4027, stddev=0.0023
+
+Collecting data...
+Generating '/tmp/nsys-report-2e6d.qdstrm'
+
+[1/8] [0%                          ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [0%                          ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [==18%                       ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [==20%                       ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [==21%                       ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [===22%                      ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [===23%                      ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [===24%                      ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [====25%                     ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [====26%                     ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [====27%                     ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [====28%                     ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [=====29%                    ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [=====30%                    ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [======35%                   ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [=======38%                  ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [=========44%                ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [=================73%        ] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [========================100%] nsys_sobel_opt_1080p.nsys-rep
+[1/8] [========================100%] nsys_sobel_opt_1080p.nsys-rep
+
+[2/8] [0%                          ] nsys_sobel_opt_1080p.sqlite
+[2/8] [1%                          ] nsys_sobel_opt_1080p.sqlite
+[2/8] [2%                          ] nsys_sobel_opt_1080p.sqlite
+[2/8] [3%                          ] nsys_sobel_opt_1080p.sqlite
+[2/8] [4%                          ] nsys_sobel_opt_1080p.sqlite
+[2/8] [5%                          ] nsys_sobel_opt_1080p.sqlite
+[2/8] [6%                          ] nsys_sobel_opt_1080p.sqlite
+[2/8] [7%                          ] nsys_sobel_opt_1080p.sqlite
+[2/8] [8%                          ] nsys_sobel_opt_1080p.sqlite
+[2/8] [9%                          ] nsys_sobel_opt_1080p.sqlite
+[2/8] [10%                         ] nsys_sobel_opt_1080p.sqlite
+[2/8] [11%                         ] nsys_sobel_opt_1080p.sqlite
+[2/8] [12%                         ] nsys_sobel_opt_1080p.sqlite
+[2/8] [13%                         ] nsys_sobel_opt_1080p.sqlite
+[2/8] [14%                         ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=15%                        ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=16%                        ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=17%                        ] nsys_sobel_opt_1080p.sqlite
+[2/8] [==18%                       ] nsys_sobel_opt_1080p.sqlite
+[2/8] [==19%                       ] nsys_sobel_opt_1080p.sqlite
+[2/8] [==20%                       ] nsys_sobel_opt_1080p.sqlite
+[2/8] [==21%                       ] nsys_sobel_opt_1080p.sqlite
+[2/8] [===22%                      ] nsys_sobel_opt_1080p.sqlite
+[2/8] [===23%                      ] nsys_sobel_opt_1080p.sqlite
+[2/8] [===24%                      ] nsys_sobel_opt_1080p.sqlite
+[2/8] [====25%                     ] nsys_sobel_opt_1080p.sqlite
+[2/8] [====26%                     ] nsys_sobel_opt_1080p.sqlite
+[2/8] [====27%                     ] nsys_sobel_opt_1080p.sqlite
+[2/8] [====28%                     ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=====29%                    ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=====30%                    ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=====31%                    ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=====32%                    ] nsys_sobel_opt_1080p.sqlite
+[2/8] [======33%                   ] nsys_sobel_opt_1080p.sqlite
+[2/8] [======34%                   ] nsys_sobel_opt_1080p.sqlite
+[2/8] [======35%                   ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=======36%                  ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=======37%                  ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=======38%                  ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=======39%                  ] nsys_sobel_opt_1080p.sqlite
+[2/8] [========40%                 ] nsys_sobel_opt_1080p.sqlite
+[2/8] [========41%                 ] nsys_sobel_opt_1080p.sqlite
+[2/8] [========42%                 ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=========43%                ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=========44%                ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=========45%                ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=========46%                ] nsys_sobel_opt_1080p.sqlite
+[2/8] [==========47%               ] nsys_sobel_opt_1080p.sqlite
+[2/8] [==========48%               ] nsys_sobel_opt_1080p.sqlite
+[2/8] [==========49%               ] nsys_sobel_opt_1080p.sqlite
+[2/8] [===========50%              ] nsys_sobel_opt_1080p.sqlite
+[2/8] [===========51%              ] nsys_sobel_opt_1080p.sqlite
+[2/8] [===========52%              ] nsys_sobel_opt_1080p.sqlite
+[2/8] [===========53%              ] nsys_sobel_opt_1080p.sqlite
+[2/8] [============54%             ] nsys_sobel_opt_1080p.sqlite
+[2/8] [============55%             ] nsys_sobel_opt_1080p.sqlite
+[2/8] [============56%             ] nsys_sobel_opt_1080p.sqlite
+[2/8] [============57%             ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=============58%            ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=============59%            ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=============60%            ] nsys_sobel_opt_1080p.sqlite
+[2/8] [==============61%           ] nsys_sobel_opt_1080p.sqlite
+[2/8] [==============62%           ] nsys_sobel_opt_1080p.sqlite
+[2/8] [==============63%           ] nsys_sobel_opt_1080p.sqlite
+[2/8] [==============64%           ] nsys_sobel_opt_1080p.sqlite
+[2/8] [===============65%          ] nsys_sobel_opt_1080p.sqlite
+[2/8] [===============66%          ] nsys_sobel_opt_1080p.sqlite
+[2/8] [===============67%          ] nsys_sobel_opt_1080p.sqlite
+[2/8] [================68%         ] nsys_sobel_opt_1080p.sqlite
+[2/8] [================69%         ] nsys_sobel_opt_1080p.sqlite
+[2/8] [================70%         ] nsys_sobel_opt_1080p.sqlite
+[2/8] [================71%         ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=================72%        ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=================73%        ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=================74%        ] nsys_sobel_opt_1080p.sqlite
+[2/8] [==================75%       ] nsys_sobel_opt_1080p.sqlite
+[2/8] [==================76%       ] nsys_sobel_opt_1080p.sqlite
+[2/8] [==================77%       ] nsys_sobel_opt_1080p.sqlite
+[2/8] [==================78%       ] nsys_sobel_opt_1080p.sqlite
+[2/8] [===================79%      ] nsys_sobel_opt_1080p.sqlite
+[2/8] [===================80%      ] nsys_sobel_opt_1080p.sqlite
+[2/8] [===================81%      ] nsys_sobel_opt_1080p.sqlite
+[2/8] [===================82%      ] nsys_sobel_opt_1080p.sqlite
+[2/8] [====================83%     ] nsys_sobel_opt_1080p.sqlite
+[2/8] [====================84%     ] nsys_sobel_opt_1080p.sqlite
+[2/8] [====================85%     ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=====================86%    ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=====================87%    ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=====================88%    ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=====================89%    ] nsys_sobel_opt_1080p.sqlite
+[2/8] [======================90%   ] nsys_sobel_opt_1080p.sqlite
+[2/8] [======================91%   ] nsys_sobel_opt_1080p.sqlite
+[2/8] [======================92%   ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=======================93%  ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=======================94%  ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=======================95%  ] nsys_sobel_opt_1080p.sqlite
+[2/8] [=======================96%  ] nsys_sobel_opt_1080p.sqlite
+[2/8] [========================97% ] nsys_sobel_opt_1080p.sqlite
+[2/8] [========================98% ] nsys_sobel_opt_1080p.sqlite
+[2/8] [========================99% ] nsys_sobel_opt_1080p.sqlite
+[2/8] [========================100%] nsys_sobel_opt_1080p.sqlite
+[2/8] [========================100%] nsys_sobel_opt_1080p.sqlite
+[3/8] Executing 'nvtx_sum' stats report
+[4/8] Executing 'osrt_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)     Med (ns)    Min (ns)   Max (ns)    StdDev (ns)            Name         
+ --------  ---------------  ---------  ------------  -----------  --------  -----------  ------------  ----------------------
+     73.6      548,277,560         14  39,162,682.9  8,653,152.5     2,322  347,723,898  91,128,282.0  poll                  
+     25.4      189,385,482        524     361,422.7     18,853.5     1,060   18,968,099   1,217,693.5  ioctl                 
+      0.3        2,355,707         29      81,231.3     20,531.0    12,283    1,525,480     278,666.2  mmap64                
+      0.2        1,559,666         18      86,648.1     14,505.0     3,710      881,189     213,489.8  mmap                  
+      0.2        1,372,499         10     137,249.9     73,935.5    33,140      788,435     229,641.0  sem_timedwait         
+      0.1          772,484         47      16,435.8     14,930.0     4,167       48,740       8,534.6  open64                
+      0.0          358,366         36       9,954.6      5,892.0     2,151       39,047       9,248.3  fopen                 
+      0.0          293,941          2     146,970.5    146,970.5   135,849      158,092      15,728.2  pthread_create        
+      0.0          249,535         12      20,794.6     20,600.0     7,254       37,581      10,444.8  write                 
+      0.0          164,554          1     164,554.0    164,554.0   164,554      164,554           0.0  pthread_cond_wait     
+      0.0           78,683         29       2,713.2      2,020.0     1,067        8,143       1,572.2  fclose                
+      0.0           59,003          1      59,003.0     59,003.0    59,003       59,003           0.0  fgets                 
+      0.0           53,918         21       2,567.5      1,680.0     1,032        7,638       2,001.4  close                 
+      0.0           50,986          6       8,497.7      7,574.5     2,960       15,249       4,246.0  open                  
+      0.0           37,103          1      37,103.0     37,103.0    37,103       37,103           0.0  fflush                
+      0.0           35,456         15       2,363.7      2,309.0     1,164        4,360         905.9  read                  
+      0.0           29,603          2      14,801.5     14,801.5    13,506       16,097       1,832.1  socket                
+      0.0           25,271         19       1,330.1      1,225.0     1,000        2,246         308.8  fcntl                 
+      0.0           22,348          3       7,449.3      9,129.0     3,541        9,678       3,395.8  pipe2                 
+      0.0           21,044          3       7,014.7      7,333.0     5,485        8,226       1,398.0  munmap                
+      0.0           19,886          1      19,886.0     19,886.0    19,886       19,886           0.0  pthread_cond_broadcast
+      0.0           12,921          1      12,921.0     12,921.0    12,921       12,921           0.0  connect               
+      0.0           12,564          3       4,188.0      3,309.0     3,168        6,087       1,646.1  fwrite                
+      0.0            2,772          1       2,772.0      2,772.0     2,772        2,772           0.0  bind                  
+      0.0            1,679          1       1,679.0      1,679.0     1,679        1,679           0.0  listen                
+
+[5/8] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)       Med (ns)      Min (ns)     Max (ns)    StdDev (ns)               Name             
+ --------  ---------------  ---------  -------------  -------------  -----------  -----------  -----------  ------------------------------
+     90.5      199,000,147          1  199,000,147.0  199,000,147.0  199,000,147  199,000,147          0.0  cudaStreamCreate              
+      5.9       13,026,538         14      930,467.0    1,039,995.5        5,978    1,050,426    296,983.6  cudaStreamSynchronize         
+      1.8        4,047,996          2    2,023,998.0    2,023,998.0    1,101,553    2,946,443  1,304,534.2  cudaMallocHost                
+      0.8        1,692,703          2      846,351.5      846,351.5      587,346    1,105,357    366,289.1  cudaFreeHost                  
+      0.3          743,717         13       57,209.0       22,638.0       19,044      453,635    119,205.5  cudaLaunchKernel              
+      0.2          370,843         78        4,754.4        2,278.5        1,684       38,740      6,183.3  cudaEventRecord               
+      0.1          286,712         26       11,027.4       11,455.5        4,969       27,405      6,058.8  cudaMemcpyAsync               
+      0.1          279,054          2      139,527.0      139,527.0      117,007      162,047     31,848.1  cudaFree                      
+      0.1          271,211          2      135,605.5      135,605.5       86,247      184,964     69,803.5  cudaMalloc                    
+      0.1          125,840          1      125,840.0      125,840.0      125,840      125,840          0.0  cuLibraryLoadData             
+      0.0           82,150         39        2,106.4        1,691.0          771        4,315      1,197.2  cudaEventSynchronize          
+      0.0           33,769         10        3,376.9        1,866.0          511       13,258      3,958.1  cudaEventCreate               
+      0.0           11,082          1       11,082.0       11,082.0       11,082       11,082          0.0  cudaStreamDestroy             
+      0.0           10,631         10        1,063.1          611.5          440        4,853      1,343.2  cudaEventDestroy              
+      0.0            9,542         13          734.0          480.0          409        2,761        629.2  cuKernelGetName               
+      0.0            7,358         15          490.5          516.0          128          707        157.6  cudaGetDeviceProperties_v12000
+      0.0              924          1          924.0          924.0          924          924          0.0  cuLibraryGetKernel            
+      0.0              739          1          739.0          739.0          739          739          0.0  cuModuleGetLoadingMode        
+
+[6/8] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)                                                  Name                                                
+ --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  ----------------------------------------------------------------------------------------------------
+    100.0        5,143,934         13  395,687.2  395,645.0   395,325   396,061        240.6  engine::cuda::<unnamed>::sobel_baseline_kernel(const unsigned char *, unsigned char *, int, int, in…
+
+[7/8] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)           Operation          
+ --------  ---------------  -----  ---------  ---------  --------  --------  -----------  ----------------------------
+     76.2        6,628,118     13  509,855.2  509,948.0   508,477   512,061      1,058.3  [CUDA memcpy Host-to-Device]
+     23.8        2,068,211     13  159,093.2  159,071.0   158,975   159,359         89.0  [CUDA memcpy Device-to-Host]
+
+[8/8] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+     80.870     13     6.221     6.221     6.221     6.221        0.000  [CUDA memcpy Host-to-Device]
+     26.957     13     2.074     2.074     2.074     2.074        0.000  [CUDA memcpy Device-to-Host]
+
+Generated:
+	/content/phase10_3_3_results/nsys_sobel_opt_1080p.nsys-rep
+	/content/phase10_3_3_results/nsys_sobel_opt_1080p.sqlite
+SKIPPED: /content/phase10_3_3_results/nsys_sobel_opt_1080p.sqlite does not contain NV Tools Extension (NVTX) data.
+
+=== NSYS sobel_shared ===
+[sobel | cuda-sobel-shared | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.4324, max=2.8332, avg=2.6473, median=2.6743, stddev=0.1468
+  CUDA Breakdown (median ms): H2D=0.5410, Kernel=0.1966, D2H=0.1681, CUDA Total=2.6586
+  Kernel-Only (ms): min=0.1954, max=0.1987, avg=0.1968, median=0.1966, stddev=0.0011
+
+Collecting data...
+Generating '/tmp/nsys-report-483a.qdstrm'
+
+[1/8] [0%                          ] nsys_sobel_shared_1080p.nsys-rep
+[1/8] [0%                          ] nsys_sobel_shared_1080p.nsys-rep
+[1/8] [====27%                     ] nsys_sobel_shared_1080p.nsys-rep
+[1/8] [====28%                     ] nsys_sobel_shared_1080p.nsys-rep
+[1/8] [=====29%                    ] nsys_sobel_shared_1080p.nsys-rep
+[1/8] [=====30%                    ] nsys_sobel_shared_1080p.nsys-rep
+[1/8] [=====31%                    ] nsys_sobel_shared_1080p.nsys-rep
+[1/8] [=====32%                    ] nsys_sobel_shared_1080p.nsys-rep
+[1/8] [======33%                   ] nsys_sobel_shared_1080p.nsys-rep
+[1/8] [======34%                   ] nsys_sobel_shared_1080p.nsys-rep
+[1/8] [=======37%                  ] nsys_sobel_shared_1080p.nsys-rep
+[1/8] [========42%                 ] nsys_sobel_shared_1080p.nsys-rep
+[1/8] [=========44%                ] nsys_sobel_shared_1080p.nsys-rep
+[1/8] [==========47%               ] nsys_sobel_shared_1080p.nsys-rep
+[1/8] [=============60%            ] nsys_sobel_shared_1080p.nsys-rep
+[1/8] [===================79%      ] nsys_sobel_shared_1080p.nsys-rep
+[1/8] [========================100%] nsys_sobel_shared_1080p.nsys-rep
+[1/8] [========================100%] nsys_sobel_shared_1080p.nsys-rep
+
+[2/8] [0%                          ] nsys_sobel_shared_1080p.sqlite
+[2/8] [1%                          ] nsys_sobel_shared_1080p.sqlite
+[2/8] [2%                          ] nsys_sobel_shared_1080p.sqlite
+[2/8] [3%                          ] nsys_sobel_shared_1080p.sqlite
+[2/8] [4%                          ] nsys_sobel_shared_1080p.sqlite
+[2/8] [5%                          ] nsys_sobel_shared_1080p.sqlite
+[2/8] [6%                          ] nsys_sobel_shared_1080p.sqlite
+[2/8] [7%                          ] nsys_sobel_shared_1080p.sqlite
+[2/8] [8%                          ] nsys_sobel_shared_1080p.sqlite
+[2/8] [9%                          ] nsys_sobel_shared_1080p.sqlite
+[2/8] [10%                         ] nsys_sobel_shared_1080p.sqlite
+[2/8] [11%                         ] nsys_sobel_shared_1080p.sqlite
+[2/8] [12%                         ] nsys_sobel_shared_1080p.sqlite
+[2/8] [13%                         ] nsys_sobel_shared_1080p.sqlite
+[2/8] [14%                         ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=15%                        ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=16%                        ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=17%                        ] nsys_sobel_shared_1080p.sqlite
+[2/8] [==18%                       ] nsys_sobel_shared_1080p.sqlite
+[2/8] [==19%                       ] nsys_sobel_shared_1080p.sqlite
+[2/8] [==20%                       ] nsys_sobel_shared_1080p.sqlite
+[2/8] [==21%                       ] nsys_sobel_shared_1080p.sqlite
+[2/8] [===22%                      ] nsys_sobel_shared_1080p.sqlite
+[2/8] [===23%                      ] nsys_sobel_shared_1080p.sqlite
+[2/8] [===24%                      ] nsys_sobel_shared_1080p.sqlite
+[2/8] [====25%                     ] nsys_sobel_shared_1080p.sqlite
+[2/8] [====26%                     ] nsys_sobel_shared_1080p.sqlite
+[2/8] [====27%                     ] nsys_sobel_shared_1080p.sqlite
+[2/8] [====28%                     ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=====29%                    ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=====30%                    ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=====31%                    ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=====32%                    ] nsys_sobel_shared_1080p.sqlite
+[2/8] [======33%                   ] nsys_sobel_shared_1080p.sqlite
+[2/8] [======34%                   ] nsys_sobel_shared_1080p.sqlite
+[2/8] [======35%                   ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=======36%                  ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=======37%                  ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=======38%                  ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=======39%                  ] nsys_sobel_shared_1080p.sqlite
+[2/8] [========40%                 ] nsys_sobel_shared_1080p.sqlite
+[2/8] [========41%                 ] nsys_sobel_shared_1080p.sqlite
+[2/8] [========42%                 ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=========43%                ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=========44%                ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=========45%                ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=========46%                ] nsys_sobel_shared_1080p.sqlite
+[2/8] [==========47%               ] nsys_sobel_shared_1080p.sqlite
+[2/8] [==========48%               ] nsys_sobel_shared_1080p.sqlite
+[2/8] [==========49%               ] nsys_sobel_shared_1080p.sqlite
+[2/8] [===========50%              ] nsys_sobel_shared_1080p.sqlite
+[2/8] [===========51%              ] nsys_sobel_shared_1080p.sqlite
+[2/8] [===========52%              ] nsys_sobel_shared_1080p.sqlite
+[2/8] [===========53%              ] nsys_sobel_shared_1080p.sqlite
+[2/8] [============54%             ] nsys_sobel_shared_1080p.sqlite
+[2/8] [============55%             ] nsys_sobel_shared_1080p.sqlite
+[2/8] [============56%             ] nsys_sobel_shared_1080p.sqlite
+[2/8] [============57%             ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=============58%            ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=============59%            ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=============60%            ] nsys_sobel_shared_1080p.sqlite
+[2/8] [==============61%           ] nsys_sobel_shared_1080p.sqlite
+[2/8] [==============62%           ] nsys_sobel_shared_1080p.sqlite
+[2/8] [==============63%           ] nsys_sobel_shared_1080p.sqlite
+[2/8] [==============64%           ] nsys_sobel_shared_1080p.sqlite
+[2/8] [===============65%          ] nsys_sobel_shared_1080p.sqlite
+[2/8] [===============66%          ] nsys_sobel_shared_1080p.sqlite
+[2/8] [===============67%          ] nsys_sobel_shared_1080p.sqlite
+[2/8] [================68%         ] nsys_sobel_shared_1080p.sqlite
+[2/8] [================69%         ] nsys_sobel_shared_1080p.sqlite
+[2/8] [================70%         ] nsys_sobel_shared_1080p.sqlite
+[2/8] [================71%         ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=================72%        ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=================73%        ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=================74%        ] nsys_sobel_shared_1080p.sqlite
+[2/8] [==================75%       ] nsys_sobel_shared_1080p.sqlite
+[2/8] [==================76%       ] nsys_sobel_shared_1080p.sqlite
+[2/8] [==================77%       ] nsys_sobel_shared_1080p.sqlite
+[2/8] [==================78%       ] nsys_sobel_shared_1080p.sqlite
+[2/8] [===================79%      ] nsys_sobel_shared_1080p.sqlite
+[2/8] [===================80%      ] nsys_sobel_shared_1080p.sqlite
+[2/8] [===================81%      ] nsys_sobel_shared_1080p.sqlite
+[2/8] [===================82%      ] nsys_sobel_shared_1080p.sqlite
+[2/8] [====================83%     ] nsys_sobel_shared_1080p.sqlite
+[2/8] [====================84%     ] nsys_sobel_shared_1080p.sqlite
+[2/8] [====================85%     ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=====================86%    ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=====================87%    ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=====================88%    ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=====================89%    ] nsys_sobel_shared_1080p.sqlite
+[2/8] [======================90%   ] nsys_sobel_shared_1080p.sqlite
+[2/8] [======================91%   ] nsys_sobel_shared_1080p.sqlite
+[2/8] [======================92%   ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=======================93%  ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=======================94%  ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=======================95%  ] nsys_sobel_shared_1080p.sqlite
+[2/8] [=======================96%  ] nsys_sobel_shared_1080p.sqlite
+[2/8] [========================97% ] nsys_sobel_shared_1080p.sqlite
+[2/8] [========================98% ] nsys_sobel_shared_1080p.sqlite
+[2/8] [========================99% ] nsys_sobel_shared_1080p.sqlite
+[2/8] [========================100%] nsys_sobel_shared_1080p.sqlite
+[2/8] [========================100%] nsys_sobel_shared_1080p.sqlite
+[3/8] Executing 'nvtx_sum' stats report
+[4/8] Executing 'osrt_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)     Med (ns)    Min (ns)   Max (ns)     StdDev (ns)            Name         
+ --------  ---------------  ---------  ------------  -----------  --------  -----------  -------------  ----------------------
+     74.3      626,456,269         14  44,746,876.4  7,239,247.0     2,453  425,788,661  111,867,528.7  poll                  
+     24.4      205,407,941        524     391,999.9     22,235.0     1,002   22,901,654    1,393,261.2  ioctl                 
+      0.6        5,086,050         29     175,381.0     21,706.0    14,214    2,326,430      533,887.9  mmap64                
+      0.2        1,863,234          9     207,026.0     49,298.0    18,464    1,108,602      351,242.5  sem_timedwait         
+      0.2        1,634,949         18      90,830.5     18,120.0     4,457      996,529      238,954.7  mmap                  
+      0.1          797,968         47      16,978.0     15,495.0     3,906       39,022        8,098.2  open64                
+      0.1          629,929         12      52,494.1     13,597.5     2,006      459,829      128,829.3  write                 
+      0.0          356,568         36       9,904.7      4,747.5     1,907       39,470        9,588.1  fopen                 
+      0.0          294,978          2     147,489.0    147,489.0   136,445      158,533       15,618.6  pthread_create        
+      0.0          218,438          1     218,438.0    218,438.0   218,438      218,438            0.0  pthread_cond_wait     
+      0.0           82,638          1      82,638.0     82,638.0    82,638       82,638            0.0  fgets                 
+      0.0           80,243         29       2,767.0      1,952.0     1,497        7,345        1,711.6  fclose                
+      0.0           74,458         37       2,012.4      1,354.0     1,013       13,478        2,725.5  fcntl                 
+      0.0           64,980         26       2,499.2      1,417.5     1,001       11,301        2,524.6  close                 
+      0.0           49,824          6       8,304.0      8,143.0     2,741       15,191        4,394.7  open                  
+      0.0           39,191          2      19,595.5     19,595.5    14,725       24,466        6,887.9  socket                
+      0.0           32,179         15       2,145.3      1,831.0     1,225        4,854          993.1  read                  
+      0.0           21,450          3       7,150.0      7,892.0     3,875        9,683        2,974.2  pipe2                 
+      0.0           19,832          3       6,610.7      6,496.0     6,218        7,118          460.8  munmap                
+      0.0           18,199          1      18,199.0     18,199.0    18,199       18,199            0.0  fflush                
+      0.0           15,705          1      15,705.0     15,705.0    15,705       15,705            0.0  connect               
+      0.0           15,378          3       5,126.0      4,232.0     3,874        7,272        1,867.1  fwrite                
+      0.0            3,961          1       3,961.0      3,961.0     3,961        3,961            0.0  pthread_cond_broadcast
+      0.0            3,265          1       3,265.0      3,265.0     3,265        3,265            0.0  bind                  
+      0.0            1,921          1       1,921.0      1,921.0     1,921        1,921            0.0  listen                
+
+[5/8] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)       Med (ns)      Min (ns)     Max (ns)    StdDev (ns)               Name             
+ --------  ---------------  ---------  -------------  -------------  -----------  -----------  -----------  ------------------------------
+     91.9      232,759,602          1  232,759,602.0  232,759,602.0  232,759,602  232,759,602          0.0  cudaStreamCreate              
+      4.0       10,128,520         14      723,465.7      812,971.0        8,472      835,269    242,043.3  cudaStreamSynchronize         
+      2.1        5,296,171          2    2,648,085.5    2,648,085.5    1,287,779    4,008,392  1,923,763.9  cudaMallocHost                
+      0.8        1,924,212          2      962,106.0      962,106.0      638,580    1,285,632    457,534.9  cudaFreeHost                  
+      0.4          928,722         13       71,440.2       35,667.0       29,283      481,696    123,419.4  cudaLaunchKernel              
+      0.2          539,931         78        6,922.2        3,245.5        2,206       40,970      8,277.9  cudaEventRecord               
+      0.2          431,428          2      215,714.0      215,714.0      142,713      288,715    103,239.0  cudaMalloc                    
+      0.2          430,445         26       16,555.6       15,035.5        7,739       39,187      8,190.4  cudaMemcpyAsync               
+      0.1          326,687          2      163,343.5      163,343.5      160,326      166,361      4,267.4  cudaFree                      
+      0.1          201,180          1      201,180.0      201,180.0      201,180      201,180          0.0  cuLibraryLoadData             
+      0.1          148,305         39        3,802.7        2,744.0        1,401       18,094      3,012.0  cudaEventSynchronize          
+      0.0           26,447         10        2,644.7        1,145.5          983       11,610      3,322.5  cudaEventCreate               
+      0.0           22,031          1       22,031.0       22,031.0       22,031       22,031          0.0  cudaStreamDestroy             
+      0.0           17,640         10        1,764.0        1,038.5          722        8,157      2,262.6  cudaEventDestroy              
+      0.0            8,050         13          619.2          651.0          428          760        105.3  cuKernelGetName               
+      0.0            8,036         15          535.7          559.0          255          869        176.7  cudaGetDeviceProperties_v12000
+      0.0            1,055          1        1,055.0        1,055.0        1,055        1,055          0.0  cuModuleGetLoadingMode        
+      0.0              558          1          558.0          558.0          558          558          0.0  cuLibraryGetKernel            
+
+[6/8] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)                                                  Name                                                
+ --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  ----------------------------------------------------------------------------------------------------
+    100.0        2,468,722         13  189,901.7  189,919.0   189,727   190,111        125.6  void engine::cuda::<unnamed>::sobel_shared_kernel<(int)32, (int)8, (int)3>(const unsigned char *, u…
+
+[7/8] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)           Operation          
+ --------  ---------------  -----  ---------  ---------  --------  --------  -----------  ----------------------------
+     76.2        6,638,455     13  510,650.4  510,909.0   508,925   511,869        945.4  [CUDA memcpy Host-to-Device]
+     23.8        2,074,963     13  159,612.5  159,327.0   159,039   160,991        625.5  [CUDA memcpy Device-to-Host]
+
+[8/8] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+     80.870     13     6.221     6.221     6.221     6.221        0.000  [CUDA memcpy Host-to-Device]
+     26.957     13     2.074     2.074     2.074     2.074        0.000  [CUDA memcpy Device-to-Host]
+
+Generated:
+	/content/phase10_3_3_results/nsys_sobel_shared_1080p.nsys-rep
+	/content/phase10_3_3_results/nsys_sobel_shared_1080p.sqlite
+SKIPPED: /content/phase10_3_3_results/nsys_sobel_shared_1080p.sqlite does not contain NV Tools Extension (NVTX) data.

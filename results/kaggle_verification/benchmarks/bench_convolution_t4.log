@@ -1,0 +1,95 @@
+$ ./build/app/benchmark_runner --op convolution --backend all --sizes 640x480,1920x1080 --conv-kernels 3x3,5x5,7x7 --border clamp --warmup 3 --iterations 10 --csv '/kaggle/working/kaggle_verification/benchmarks/bench_convolution_t4.csv'
+
+[convolution | cpu | 640x480x3 | K=3x3 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=108.8268, max=112.6933, avg=110.6190, median=110.8131, stddev=1.0567
+  CPU Execution (ms): median=110.8131, avg=110.6190
+[convolution | cuda-convolution-baseline | 640x480x3 | K=3x3 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=1.0340, max=1.0918, avg=1.0619, median=1.0603, stddev=0.0223
+  CUDA Breakdown (median ms): H2D=0.2963, Kernel=0.0876, D2H=0.2671, CUDA Total=0.9059
+  Kernel-Only (ms): min=0.0859, max=0.0980, avg=0.0885, median=0.0876, stddev=0.0035
+[convolution | cuda-convolution-shared | 640x480x3 | K=3x3 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=0.4311, max=0.9476, avg=0.4943, median=0.4460, stddev=0.1594
+  CUDA Breakdown (median ms): H2D=0.0956, Kernel=0.0880, D2H=0.0860, CUDA Total=0.4410
+  Kernel-Only (ms): min=0.0869, max=0.0937, avg=0.0885, median=0.0880, stddev=0.0020
+  Comparison (640x480, K=3x3, cuda-convolution-baseline): CPU/GPU E2E Speedup=104.51x
+  Comparison (640x480, K=3x3, cuda-convolution-shared): CPU/GPU E2E Speedup=248.45x
+  cuda-convolution-shared vs cuda-convolution-baseline (640x480, K=3x3): E2E=2.38x, CUDA Total=2.05x, Kernel=1.00x
+
+[convolution | cpu | 1920x1080x3 | K=3x3 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=747.8110, max=824.3100, avg=765.8379, median=754.6656, stddev=26.8119
+  CPU Execution (ms): median=754.6656, avg=765.8379
+[convolution | cuda-convolution-baseline | 1920x1080x3 | K=3x3 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=4.9936, max=5.2114, avg=5.1058, median=5.1198, stddev=0.0830
+  CUDA Breakdown (median ms): H2D=1.3854, Kernel=0.5081, D2H=1.3737, CUDA Total=4.1976
+  Kernel-Only (ms): min=0.5078, max=0.5243, avg=0.5102, median=0.5081, stddev=0.0051
+[convolution | cuda-convolution-shared | 1920x1080x3 | K=3x3 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=3.8247, max=4.4848, avg=4.1823, median=4.1947, stddev=0.2041
+  CUDA Breakdown (median ms): H2D=0.7200, Kernel=0.5440, D2H=0.5957, CUDA Total=4.1796
+  Kernel-Only (ms): min=0.5412, max=0.5468, avg=0.5439, median=0.5440, stddev=0.0017
+  Comparison (1920x1080, K=3x3, cuda-convolution-baseline): CPU/GPU E2E Speedup=147.40x
+  Comparison (1920x1080, K=3x3, cuda-convolution-shared): CPU/GPU E2E Speedup=179.91x
+  cuda-convolution-shared vs cuda-convolution-baseline (1920x1080, K=3x3): E2E=1.22x, CUDA Total=1.00x, Kernel=0.93x
+
+[convolution | cpu | 640x480x3 | K=5x5 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=281.5135, max=285.7708, avg=283.9982, median=284.5360, stddev=1.5889
+  CPU Execution (ms): median=284.5360, avg=283.9982
+[convolution | cuda-convolution-baseline | 640x480x3 | K=5x5 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=1.1351, max=1.1947, avg=1.1672, median=1.1703, stddev=0.0203
+  CUDA Breakdown (median ms): H2D=0.2858, Kernel=0.1961, D2H=0.2750, CUDA Total=1.0191
+  Kernel-Only (ms): min=0.1946, max=0.2143, avg=0.1979, median=0.1961, stddev=0.0059
+[convolution | cuda-convolution-shared | 640x480x3 | K=5x5 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=0.5798, max=0.6133, avg=0.5895, median=0.5867, stddev=0.0103
+  CUDA Breakdown (median ms): H2D=0.1148, Kernel=0.1866, D2H=0.1112, CUDA Total=0.5817
+  Kernel-Only (ms): min=0.1811, max=0.1878, avg=0.1853, median=0.1866, stddev=0.0026
+  Comparison (640x480, K=5x5, cuda-convolution-baseline): CPU/GPU E2E Speedup=243.14x
+  Comparison (640x480, K=5x5, cuda-convolution-shared): CPU/GPU E2E Speedup=484.97x
+  cuda-convolution-shared vs cuda-convolution-baseline (640x480, K=5x5): E2E=1.99x, CUDA Total=1.75x, Kernel=1.05x
+
+[convolution | cpu | 1920x1080x3 | K=5x5 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=1912.0167, max=1973.4882, avg=1936.8847, median=1935.1950, stddev=18.8728
+  CPU Execution (ms): median=1935.1950, avg=1936.8847
+[convolution | cuda-convolution-baseline | 1920x1080x3 | K=5x5 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=5.6939, max=7.5794, avg=6.0036, median=5.8689, stddev=0.5596
+  CUDA Breakdown (median ms): H2D=1.3703, Kernel=1.2227, D2H=1.3660, CUDA Total=4.9108
+  Kernel-Only (ms): min=1.2213, max=1.2357, avg=1.2242, median=1.2227, stddev=0.0042
+[convolution | cuda-convolution-shared | 1920x1080x3 | K=5x5 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=3.8586, max=4.1266, avg=3.9917, median=3.9892, stddev=0.0924
+  CUDA Breakdown (median ms): H2D=0.7212, Kernel=1.1674, D2H=0.7124, CUDA Total=3.9804
+  Kernel-Only (ms): min=1.1645, max=1.1688, avg=1.1672, median=1.1674, stddev=0.0014
+  Comparison (1920x1080, K=5x5, cuda-convolution-baseline): CPU/GPU E2E Speedup=329.74x
+  Comparison (1920x1080, K=5x5, cuda-convolution-shared): CPU/GPU E2E Speedup=485.11x
+  cuda-convolution-shared vs cuda-convolution-baseline (1920x1080, K=5x5): E2E=1.47x, CUDA Total=1.23x, Kernel=1.05x
+
+[convolution | cpu | 640x480x3 | K=7x7 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=523.6870, max=532.1899, avg=528.9920, median=530.4373, stddev=3.3051
+  CPU Execution (ms): median=530.4373, avg=528.9920
+[convolution | cuda-convolution-baseline | 640x480x3 | K=7x7 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=1.3577, max=1.6855, avg=1.5568, median=1.5870, stddev=0.1109
+  CUDA Breakdown (median ms): H2D=0.3287, Kernel=0.3605, D2H=0.3272, CUDA Total=1.4049
+  Kernel-Only (ms): min=0.3548, max=0.3707, avg=0.3612, median=0.3605, stddev=0.0045
+[convolution | cuda-convolution-shared | 640x480x3 | K=7x7 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=0.7274, max=0.7844, avg=0.7469, median=0.7484, stddev=0.0178
+  CUDA Breakdown (median ms): H2D=0.1191, Kernel=0.3252, D2H=0.1093, CUDA Total=0.7346
+  Kernel-Only (ms): min=0.3219, max=0.3301, avg=0.3256, median=0.3252, stddev=0.0025
+  Comparison (640x480, K=7x7, cuda-convolution-baseline): CPU/GPU E2E Speedup=334.24x
+  Comparison (640x480, K=7x7, cuda-convolution-shared): CPU/GPU E2E Speedup=708.79x
+  cuda-convolution-shared vs cuda-convolution-baseline (640x480, K=7x7): E2E=2.12x, CUDA Total=1.91x, Kernel=1.11x
+
+[convolution | cpu | 1920x1080x3 | K=7x7 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=3507.3618, max=3688.2907, avg=3546.0279, median=3526.7776, stddev=52.1792
+  CPU Execution (ms): median=3526.7776, avg=3546.0279
+[convolution | cuda-convolution-baseline | 1920x1080x3 | K=7x7 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=7.0158, max=10.3107, avg=7.5074, median=7.1651, stddev=0.9947
+  CUDA Breakdown (median ms): H2D=1.4655, Kernel=2.2980, D2H=1.4445, CUDA Total=6.2021
+  Kernel-Only (ms): min=2.2941, max=2.3065, avg=2.2982, median=2.2980, stddev=0.0034
+[convolution | cuda-convolution-shared | 1920x1080x3 | K=7x7 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=5.3570, max=6.0652, avg=5.6819, median=5.6537, stddev=0.2439
+  CUDA Breakdown (median ms): H2D=0.7293, Kernel=2.1259, D2H=0.7234, CUDA Total=5.6399
+  Kernel-Only (ms): min=2.1239, max=2.1312, avg=2.1265, median=2.1259, stddev=0.0023
+  Comparison (1920x1080, K=7x7, cuda-convolution-baseline): CPU/GPU E2E Speedup=492.22x
+  Comparison (1920x1080, K=7x7, cuda-convolution-shared): CPU/GPU E2E Speedup=623.80x
+  cuda-convolution-shared vs cuda-convolution-baseline (1920x1080, K=7x7): E2E=1.27x, CUDA Total=1.10x, Kernel=1.08x
+
+Exported 18 convolution benchmark row(s) to /kaggle/working/kaggle_verification/benchmarks/bench_convolution_t4.csv
+
+[exit_code=0]

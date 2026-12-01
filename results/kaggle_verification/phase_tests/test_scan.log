@@ -1,0 +1,34 @@
+$ /tmp/cuda_engine_src/build/tests/test_scan
+
+Running main() from /tmp/cuda_engine_src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 9 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 6 tests from CpuScanTest
+[ RUN      ] CpuScanTest.HandlesEmptyAndSingleAndTwoElementArrays
+[       OK ] CpuScanTest.HandlesEmptyAndSingleAndTwoElementArrays (0 ms)
+[ RUN      ] CpuScanTest.MatchesKnownExamplesZerosPositiveNegativeAndMixedArrays
+[       OK ] CpuScanTest.MatchesKnownExamplesZerosPositiveNegativeAndMixedArrays (0 ms)
+[ RUN      ] CpuScanTest.HandlesOddBlockBoundaryAndMultiThousandLengths
+[       OK ] CpuScanTest.HandlesOddBlockBoundaryAndMultiThousandLengths (2 ms)
+[ RUN      ] CpuScanTest.DetectsOverflowWithoutSignedUbOrMutatingOutput
+[       OK ] CpuScanTest.DetectsOverflowWithoutSignedUbOrMutatingOutput (0 ms)
+[ RUN      ] CpuScanTest.SupportsInPlaceAliasingAndValidatesArguments
+[       OK ] CpuScanTest.SupportsInPlaceAliasingAndValidatesArguments (159 ms)
+[ RUN      ] CpuScanTest.BenchmarkAndCsvExportWorkAndRejectInvalidInputs
+[       OK ] CpuScanTest.BenchmarkAndCsvExportWorkAndRejectInvalidInputs (0 ms)
+[----------] 6 tests from CpuScanTest (163 ms total)
+
+[----------] 3 tests from CudaScanParityTest
+[ RUN      ] CudaScanParityTest.MatchesCpuAcrossSmallBoundaryNonPowerOfTwoAndLargeSizes
+[       OK ] CudaScanParityTest.MatchesCpuAcrossSmallBoundaryNonPowerOfTwoAndLargeSizes (291 ms)
+[ RUN      ] CudaScanParityTest.HandlesLocalBlockOverflowGlobalOverflowAndContextReuse
+[       OK ] CudaScanParityTest.HandlesLocalBlockOverflowGlobalOverflowAndContextReuse (9 ms)
+[ RUN      ] CudaScanParityTest.SupportsAliasingUnalignedPointersAndBenchmarkModes
+[       OK ] CudaScanParityTest.SupportsAliasingUnalignedPointersAndBenchmarkModes (13 ms)
+[----------] 3 tests from CudaScanParityTest (313 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 2 test suites ran. (476 ms total)
+[  PASSED  ] 9 tests.
+
+[exit_code=0]

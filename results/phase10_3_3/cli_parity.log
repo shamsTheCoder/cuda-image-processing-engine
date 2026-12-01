@@ -1,0 +1,31 @@
+=== --list-backends ===
+Available Backends:
+  - cpu           : available
+  - cuda-baseline : available
+  - cuda-opt      : available
+  - cuda-sep      : available
+  - cuda-shared       : available
+  - cuda-sobel-shared : available
+
+CUDA Support Compiled: yes
+Detected CUDA Devices (1):
+  [0] Tesla T4 | CC 7.5 | SMs: 40 | VRAM: 14.5632 GiB
+
+=== backend=cpu tile=auto ===
+
+=== backend=cuda-baseline tile=auto ===
+GPU Timings (ms): H2D=0.818912, Kernel=0.232192, D2H=0.30848, Total=1.95824
+=== backend=cuda-opt tile=auto ===
+GPU Timings (ms): H2D=0.247488, Kernel=0.180544, D2H=0.077472, Total=179.283
+=== backend=cuda-sobel-shared tile=auto ===
+GPU Timings (ms): H2D=0.24912, Kernel=0.22896, D2H=0.081952, Total=188.435
+=== backend=cuda-sobel-shared tile=16x16 ===
+GPU Timings (ms): H2D=0.2504, Kernel=0.281632, D2H=0.078208, Total=195.227
+=== backend=cuda-sobel-shared tile=32x8 ===
+GPU Timings (ms): H2D=0.2496, Kernel=0.258368, D2H=0.07792, Total=199.521
+=== backend=cuda-sobel-shared tile=32x16 ===
+GPU Timings (ms): H2D=0.248576, Kernel=0.338944, D2H=0.076928, Total=188.331
+PARITY sobel cuda-sobel-shared(auto): max_diff_cpu=0, max_diff_base=0, max_diff_opt=0, diff_bytes_vs_base=0/921600
+PARITY sobel cuda-sobel-shared(16x16): max_diff_cpu=0, max_diff_base=0, max_diff_opt=0, diff_bytes_vs_base=0/921600
+PARITY sobel cuda-sobel-shared(32x8): max_diff_cpu=0, max_diff_base=0, max_diff_opt=0, diff_bytes_vs_base=0/921600
+PARITY sobel cuda-sobel-shared(32x16): max_diff_cpu=0, max_diff_base=0, max_diff_opt=0, diff_bytes_vs_base=0/921600

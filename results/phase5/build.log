@@ -1,0 +1,29 @@
+=== Configure CUDA build ===
+-- OpenCV version: 4.6.0
+-- OpenCV modules: opencv_core;opencv_imgcodecs
+-- CUDA backend: ENABLED (architectures: 75)
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /content/cuda-image-processing-engine/build
+=== Compile (-j2) ===
+[  7%] Built target gtest
+[ 10%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/benchmark.cpp.o
+[ 17%] Built target gtest_main
+[ 25%] Built target gmock
+[ 32%] Built target gmock_main
+[ 35%] Linking CXX static library libimgproc_engine.a
+[ 57%] Built target imgproc_engine
+[ 60%] Building CXX object CMakeFiles/benchmark_runner.dir/app/benchmark_main.cpp.o
+[ 64%] Linking CXX executable app/imgproc_cli
+[ 67%] Built target imgproc_cli
+[ 71%] Linking CXX executable test_foundation
+[ 75%] Built target test_foundation
+[ 78%] Linking CXX executable test_cpu_ops
+[ 82%] Built target test_cpu_ops
+[ 85%] Linking CXX executable test_cuda_parity
+[ 89%] Built target test_cuda_parity
+[ 92%] Building CXX object tests/CMakeFiles/test_benchmark.dir/test_benchmark.cpp.o
+[ 96%] Linking CXX executable app/benchmark_runner
+[ 96%] Built target benchmark_runner
+[100%] Linking CXX executable test_benchmark
+[100%] Built target test_benchmark

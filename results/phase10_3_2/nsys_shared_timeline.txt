@@ -1,0 +1,4 @@
+nsys_sep_k5_1080p: pairs=13, min_gap_us=6.18, med_gap_us=6.46, max_gap_us=12.32
+nsys_shared_32x8_k5_1080p: pairs=13, min_gap_us=6.21, med_gap_us=6.46, max_gap_us=13.73
+nsys_sep_k7_1080p: pairs=13, min_gap_us=6.24, med_gap_us=6.50, max_gap_us=12.45
+nsys_shared_32x8_k7_1080p: pairs=13, min_gap_us=6.24, med_gap_us=6.37, max_gap_us=14.18

@@ -1,0 +1,22 @@
+$ ./build/app/benchmark_runner --op gaussian-blur --backend cuda-baseline --kernel-size 5 --sigma 1.4 --warmup 0 --iterations 1 --sizes 1920x1080
+[gaussian | cuda-baseline | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=123.5801, max=123.5801, avg=123.5801, median=123.5801, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=1.5681, Kernel=1.0137, D2H=1.4474, CUDA Total=4.6711
+  Kernel-Only (ms): min=1.0137, max=1.0137, avg=1.0137, median=1.0137, stddev=0.0000
+
+
+$ ./build/app/benchmark_runner --op gaussian-blur --backend cuda-opt --kernel-size 5 --sigma 1.4 --warmup 0 --iterations 1 --sizes 1920x1080
+[gaussian | cuda-opt | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=130.1214, max=130.1214, avg=130.1214, median=130.1214, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=0.5276, Kernel=0.9444, D2H=0.4889, CUDA Total=130.1081
+  Kernel-Only (ms): min=0.9444, max=0.9444, avg=0.9444, median=0.9444, stddev=0.0000
+
+
+$ ./build/app/benchmark_runner --op gaussian-blur --backend cuda-sep --kernel-size 5 --sigma 1.4 --warmup 0 --iterations 1 --sizes 1920x1080
+[gaussian | cuda-sep | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=126.2766, max=126.2766, avg=126.2766, median=126.2766, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=0.5343, Kernel=0.5292, D2H=0.4849, CUDA Total=126.2643
+  Kernel-Only (ms): min=0.5292, max=0.5292, avg=0.5292, median=0.5292, stddev=0.0000
+  Separable Passes (ms): Horizontal median=0.3062 (stddev=0.0000), Vertical median=0.2230 (stddev=0.0000)
+
+

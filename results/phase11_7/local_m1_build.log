@@ -1,0 +1,32 @@
+[  3%] Built target gtest
+[ 10%] Built target gtest_main
+[ 10%] Built target gmock
+[ 14%] Built target gmock_main
+[ 15%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/resize.cpp.o
+[ 17%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/resize.cpp.o
+[ 19%] Linking CXX static library libimgproc_engine.a
+[ 57%] Built target imgproc_engine
+[ 59%] Linking CXX executable app/benchmark_runner
+[ 61%] Linking CXX executable app/imgproc_cli
+[ 63%] Linking CXX executable test_cpu_ops
+[ 64%] Linking CXX executable test_foundation
+[ 66%] Built target imgproc_cli
+[ 68%] Built target benchmark_runner
+[ 71%] Linking CXX executable test_cuda_parity
+[ 71%] Linking CXX executable test_benchmark
+[ 73%] Built target test_foundation
+[ 77%] Built target test_cpu_ops
+[ 77%] Built target test_benchmark
+[ 78%] Built target test_cuda_parity
+[ 80%] Linking CXX executable test_reduction
+[ 84%] Linking CXX executable test_matrix
+[ 84%] Linking CXX executable test_scan
+[ 85%] Linking CXX executable test_histogram
+[ 91%] Built target test_scan
+[ 91%] Built target test_matrix
+[ 91%] Built target test_reduction
+[ 92%] Built target test_histogram
+[ 94%] Linking CXX executable test_convolution
+[ 96%] Linking CXX executable test_resize
+[ 98%] Built target test_convolution
+[100%] Built target test_resize

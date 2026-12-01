@@ -1,0 +1,532 @@
+=== NSYS sharpen_baseline ===
+[sharpen | cuda-baseline | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=6.9896, max=10.2935, avg=8.5032, median=8.2145, stddev=1.1970
+  CUDA Breakdown (median ms): H2D=1.3904, Kernel=2.4781, D2H=1.4054, CUDA Total=7.1231
+  Kernel-Only (ms): min=2.4746, max=2.4947, avg=2.4792, median=2.4781, stddev=0.0057
+
+Collecting data...
+Generating '/tmp/nsys-report-acbe.qdstrm'
+
+[1/2] [0%                          ] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [0%                          ] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [===24%                      ] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [====25%                     ] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [====26%                     ] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [====27%                     ] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [====28%                     ] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [=====29%                    ] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [=====30%                    ] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [=====31%                    ] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [======33%                   ] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [======34%                   ] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [========41%                 ] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [========42%                 ] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [=========43%                ] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [============54%             ] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [===================79%      ] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [========================100%] nsys_sharpen_baseline_1080p.nsys-rep
+[1/2] [========================100%] nsys_sharpen_baseline_1080p.nsys-rep
+
+[2/2] [0%                          ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [1%                          ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [2%                          ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [3%                          ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [4%                          ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [5%                          ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [6%                          ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [7%                          ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [8%                          ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [9%                          ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [10%                         ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [11%                         ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [12%                         ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [13%                         ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [14%                         ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=15%                        ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=16%                        ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=17%                        ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [==18%                       ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [==19%                       ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [==20%                       ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [==21%                       ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [===22%                      ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [===23%                      ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [===24%                      ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [====25%                     ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [====26%                     ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [====27%                     ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [====28%                     ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=====29%                    ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=====30%                    ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=====31%                    ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=====32%                    ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [======33%                   ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [======34%                   ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [======35%                   ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=======36%                  ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=======37%                  ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=======38%                  ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=======39%                  ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [========40%                 ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [========41%                 ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [========42%                 ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=========43%                ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=========44%                ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=========45%                ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=========46%                ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [==========47%               ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [==========48%               ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [==========49%               ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [===========50%              ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [===========51%              ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [===========52%              ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [===========53%              ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [============54%             ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [============55%             ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [============56%             ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [============57%             ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=============58%            ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=============59%            ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=============60%            ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [==============61%           ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [==============62%           ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [==============63%           ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [==============64%           ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [===============65%          ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [===============66%          ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [===============67%          ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [================68%         ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [================69%         ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [================70%         ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [================71%         ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=================72%        ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=================73%        ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=================74%        ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [==================75%       ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [==================76%       ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [==================77%       ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [==================78%       ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [===================79%      ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [===================80%      ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [===================81%      ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [===================82%      ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [====================83%     ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [====================84%     ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [====================85%     ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=====================86%    ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=====================87%    ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=====================88%    ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=====================89%    ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [======================90%   ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [======================91%   ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [======================92%   ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=======================93%  ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=======================94%  ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=======================95%  ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [=======================96%  ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [========================97% ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [========================98% ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [========================99% ] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [========================100%] nsys_sharpen_baseline_1080p.sqlite
+[2/2] [========================100%] nsys_sharpen_baseline_1080p.sqlite
+Generated:
+	/tmp/nsys_sharpen_baseline_1080p.nsys-rep
+	/tmp/nsys_sharpen_baseline_1080p.sqlite
+
+--- STATS sharpen_baseline ---
+Processing [/tmp/nsys_sharpen_baseline_1080p.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_api_sum.py]... 
+
+ ** CUDA API Summary (cuda_api_sum):
+
+ Time (%)  Total Time (ns)  Num Calls   Avg (ns)     Med (ns)    Min (ns)   Max (ns)    StdDev (ns)                Name             
+ --------  ---------------  ---------  -----------  -----------  --------  -----------  ------------  ------------------------------
+     70.1      214,294,717         26  8,242,104.5      3,859.0       901  213,181,720  41,800,134.1  cudaEventCreate               
+     13.4       41,107,090         39  1,054,027.9  1,310,159.0    77,436    3,393,189     796,954.6  cudaMemcpy                    
+     10.8       33,092,173         39    848,517.3      4,676.0     3,360    3,483,160   1,219,680.3  cudaEventSynchronize          
+      3.1        9,537,279         39    244,545.6    136,177.0   110,680    1,000,401     203,440.7  cudaFree                      
+      1.9        5,744,389         39    147,292.0     95,537.0    79,493    1,421,609     214,133.7  cudaMalloc                    
+      0.5        1,417,963         78     18,179.0      6,184.0     2,513      925,989     104,161.0  cudaEventRecord               
+      0.1          379,554         13     29,196.5     19,883.0    17,021      115,464      26,656.0  cudaLaunchKernel              
+      0.0           66,980          1     66,980.0     66,980.0    66,980       66,980           0.0  cuLibraryLoadData             
+      0.0           43,154         26      1,659.8      1,417.5       766        3,122         914.9  cudaEventDestroy              
+      0.0            7,885         13        606.5        578.0       503          780          88.0  cuKernelGetName               
+      0.0            6,604         15        440.3        352.0       149          795         212.6  cudaGetDeviceProperties_v12000
+      0.0            1,150          1      1,150.0      1,150.0     1,150        1,150           0.0  cuLibraryGetKernel            
+      0.0              906          1        906.0        906.0       906          906           0.0  cuModuleGetLoadingMode        
+
+Processing [/tmp/nsys_sharpen_baseline_1080p.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+
+ ** CUDA GPU Kernel Summary (cuda_gpu_kern_sum):
+
+ Time (%)  Total Time (ns)  Instances   Avg (ns)     Med (ns)    Min (ns)   Max (ns)   StdDev (ns)                                                  Name                                                
+ --------  ---------------  ---------  -----------  -----------  ---------  ---------  -----------  ----------------------------------------------------------------------------------------------------
+    100.0       31,910,864         13  2,454,681.8  2,454,913.0  2,452,930  2,457,217      1,418.0  engine::cuda::<unnamed>::sharpen_baseline_kernel(const unsigned char *, unsigned char *, const floa…
+
+Processing [/tmp/nsys_sharpen_baseline_1080p.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_gpu_mem_time_sum.py]... 
+
+ ** CUDA GPU MemOps Summary (by Time) (cuda_gpu_mem_time_sum):
+
+ Time (%)  Total Time (ns)  Count   Avg (ns)     Med (ns)    Min (ns)  Max (ns)   StdDev (ns)           Operation          
+ --------  ---------------  -----  -----------  -----------  --------  ---------  -----------  ----------------------------
+     54.9       18,258,363     26    702,244.7    557,465.0       672  3,211,096    830,275.7  [CUDA memcpy Host-to-Device]
+     45.1       15,001,602     13  1,153,969.4  1,019,572.0   987,955  2,060,550    327,544.7  [CUDA memcpy Device-to-Host]
+
+
+=== NSYS sharpen_opt ===
+[sharpen | cuda-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=4.4686, max=4.6505, avg=4.5293, median=4.5077, stddev=0.0556
+  CUDA Breakdown (median ms): H2D=0.5262, Kernel=2.4013, D2H=0.4841, CUDA Total=4.4966
+  Kernel-Only (ms): min=2.3976, max=2.4061, avg=2.4015, median=2.4013, stddev=0.0028
+
+Collecting data...
+Generating '/tmp/nsys-report-2de2.qdstrm'
+
+[1/2] [0%                          ] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [0%                          ] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [==20%                       ] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [==21%                       ] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [===22%                      ] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [===23%                      ] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [===24%                      ] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [====25%                     ] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [====26%                     ] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [====27%                     ] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [====28%                     ] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [=====29%                    ] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [======33%                   ] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [======35%                   ] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [=======36%                  ] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [========42%                 ] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [=================73%        ] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [========================100%] nsys_sharpen_opt_1080p.nsys-rep
+[1/2] [========================100%] nsys_sharpen_opt_1080p.nsys-rep
+
+[2/2] [0%                          ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [1%                          ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [2%                          ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [3%                          ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [4%                          ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [5%                          ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [6%                          ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [7%                          ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [8%                          ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [9%                          ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [10%                         ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [11%                         ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [12%                         ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [13%                         ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [14%                         ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=15%                        ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=16%                        ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=17%                        ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [==18%                       ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [==19%                       ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [==20%                       ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [==21%                       ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [===22%                      ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [===23%                      ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [===24%                      ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [====25%                     ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [====26%                     ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [====27%                     ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [====28%                     ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=====29%                    ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=====30%                    ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=====31%                    ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=====32%                    ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [======33%                   ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [======34%                   ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [======35%                   ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=======36%                  ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=======37%                  ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=======38%                  ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=======39%                  ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [========40%                 ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [========41%                 ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [========42%                 ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=========43%                ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=========44%                ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=========45%                ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=========46%                ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [==========47%               ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [==========48%               ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [==========49%               ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [===========50%              ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [===========51%              ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [===========52%              ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [===========53%              ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [============54%             ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [============55%             ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [============56%             ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [============57%             ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=============58%            ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=============59%            ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=============60%            ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [==============61%           ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [==============62%           ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [==============63%           ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [==============64%           ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [===============65%          ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [===============66%          ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [===============67%          ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [================68%         ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [================69%         ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [================70%         ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [================71%         ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=================72%        ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=================73%        ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=================74%        ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [==================75%       ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [==================76%       ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [==================77%       ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [==================78%       ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [===================79%      ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [===================80%      ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [===================81%      ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [===================82%      ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [====================83%     ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [====================84%     ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [====================85%     ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=====================86%    ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=====================87%    ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=====================88%    ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=====================89%    ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [======================90%   ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [======================91%   ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [======================92%   ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=======================93%  ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=======================94%  ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=======================95%  ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [=======================96%  ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [========================97% ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [========================98% ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [========================99% ] nsys_sharpen_opt_1080p.sqlite
+[2/2] [========================100%] nsys_sharpen_opt_1080p.sqlite
+[2/2] [========================100%] nsys_sharpen_opt_1080p.sqlite
+Generated:
+	/tmp/nsys_sharpen_opt_1080p.nsys-rep
+	/tmp/nsys_sharpen_opt_1080p.sqlite
+
+--- STATS sharpen_opt ---
+Processing [/tmp/nsys_sharpen_opt_1080p.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_api_sum.py]... 
+
+ ** CUDA API Summary (cuda_api_sum):
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)       Med (ns)      Min (ns)     Max (ns)    StdDev (ns)               Name             
+ --------  ---------------  ---------  -------------  -------------  -----------  -----------  -----------  ------------------------------
+     77.9      189,439,289          1  189,439,289.0  189,439,289.0  189,439,289  189,439,289          0.0  cudaStreamCreate              
+     17.8       43,351,834         14    3,096,559.6    3,371,932.0        3,997    3,383,162    900,358.8  cudaStreamSynchronize         
+      2.6        6,238,606          3    2,079,535.3    2,580,766.0    1,021,763    2,636,077    916,475.1  cudaMallocHost                
+      0.8        1,931,015          3      643,671.7      689,379.0      491,635      750,001    135,111.5  cudaFreeHost                  
+      0.3          719,279         13       55,329.2       13,353.0       11,706      529,861    142,651.9  cudaLaunchKernel              
+      0.2          516,707          3      172,235.7      127,070.0       87,417      302,220    114,302.4  cudaFree                      
+      0.1          273,793         78        3,510.2        1,815.5        1,359       32,039      4,505.7  cudaEventRecord               
+      0.1          252,652          3       84,217.3       70,748.0       67,061      114,843     26,586.6  cudaMalloc                    
+      0.1          239,326         39        6,136.6        4,190.0        2,864       15,190      3,408.3  cudaMemcpyAsync               
+      0.0           71,029         39        1,821.3        1,635.0          676        5,213      1,014.7  cudaEventSynchronize          
+      0.0           59,169          1       59,169.0       59,169.0       59,169       59,169          0.0  cuLibraryLoadData             
+      0.0           17,777         10        1,777.7          919.0          818        7,708      2,178.6  cudaEventCreate               
+      0.0            9,801         10          980.1          441.5          382        5,258      1,509.5  cudaEventDestroy              
+      0.0            8,472          1        8,472.0        8,472.0        8,472        8,472          0.0  cudaStreamDestroy             
+      0.0            4,452         13          342.5          314.0          275          570         81.1  cuKernelGetName               
+      0.0            4,379         15          291.9          282.0          168          448         65.5  cudaGetDeviceProperties_v12000
+      0.0              755          1          755.0          755.0          755          755          0.0  cuModuleGetLoadingMode        
+      0.0              535          1          535.0          535.0          535          535          0.0  cuLibraryGetKernel            
+
+Processing [/tmp/nsys_sharpen_opt_1080p.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+
+ ** CUDA GPU Kernel Summary (cuda_gpu_kern_sum):
+
+ Time (%)  Total Time (ns)  Instances   Avg (ns)     Med (ns)    Min (ns)   Max (ns)   StdDev (ns)                                                  Name                                                
+ --------  ---------------  ---------  -----------  -----------  ---------  ---------  -----------  ----------------------------------------------------------------------------------------------------
+    100.0       31,113,370         13  2,393,336.2  2,393,250.0  2,391,650  2,394,786        841.1  engine::cuda::<unnamed>::sharpen_baseline_kernel(const unsigned char *, unsigned char *, const floa…
+
+Processing [/tmp/nsys_sharpen_opt_1080p.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_gpu_mem_time_sum.py]... 
+
+ ** CUDA GPU MemOps Summary (by Time) (cuda_gpu_mem_time_sum):
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)           Operation          
+ --------  ---------------  -----  ---------  ---------  --------  --------  -----------  ----------------------------
+     51.8        6,663,242     26  256,278.5  255,165.0     2,560   526,361    258,484.2  [CUDA memcpy Host-to-Device]
+     48.2        6,188,530     13  476,040.8  476,154.0   474,394   476,986        737.3  [CUDA memcpy Device-to-Host]
+
+
+=== NSYS sharpen_sharp_opt_32x8 ===
+[sharpen | cuda-sharp-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=3.0730, max=3.2212, avg=3.1313, median=3.1257, stddev=0.0453
+  CUDA Breakdown (median ms): H2D=0.5290, Kernel=1.0229, D2H=0.4836, CUDA Total=3.1156
+  Kernel-Only (ms): min=1.0215, max=1.0287, avg=1.0242, median=1.0229, stddev=0.0028
+  Separable Passes (ms): Horizontal median=0.5000 (stddev=0.0030), Vertical median=0.5228 (stddev=0.0005)
+
+Collecting data...
+Generating '/tmp/nsys-report-c245.qdstrm'
+
+[1/2] [0%                          ] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+[1/2] [0%                          ] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+[1/2] [==18%                       ] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+[1/2] [==20%                       ] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+[1/2] [==21%                       ] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+[1/2] [===22%                      ] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+[1/2] [===23%                      ] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+[1/2] [===24%                      ] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+[1/2] [====25%                     ] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+[1/2] [====26%                     ] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+[1/2] [=====29%                    ] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+[1/2] [======33%                   ] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+[1/2] [======35%                   ] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+[1/2] [=======36%                  ] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+[1/2] [========41%                 ] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+[1/2] [=================74%        ] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+[1/2] [========================100%] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+[1/2] [========================100%] nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+
+[2/2] [0%                          ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [1%                          ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [2%                          ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [3%                          ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [4%                          ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [5%                          ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [6%                          ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [7%                          ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [8%                          ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [9%                          ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [10%                         ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [11%                         ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [12%                         ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [13%                         ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [14%                         ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=15%                        ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=16%                        ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=17%                        ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [==18%                       ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [==19%                       ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [==20%                       ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [==21%                       ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [===22%                      ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [===23%                      ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [===24%                      ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [====25%                     ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [====26%                     ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [====27%                     ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [====28%                     ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=====29%                    ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=====30%                    ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=====31%                    ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=====32%                    ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [======33%                   ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [======34%                   ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [======35%                   ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=======36%                  ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=======37%                  ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=======38%                  ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=======39%                  ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [========40%                 ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [========41%                 ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [========42%                 ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=========43%                ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=========44%                ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=========45%                ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=========46%                ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [==========47%               ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [==========48%               ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [==========49%               ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [===========50%              ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [===========51%              ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [===========52%              ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [===========53%              ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [============54%             ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [============55%             ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [============56%             ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [============57%             ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=============58%            ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=============59%            ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=============60%            ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [==============61%           ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [==============62%           ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [==============63%           ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [==============64%           ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [===============65%          ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [===============66%          ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [===============67%          ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [================68%         ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [================69%         ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [================70%         ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [================71%         ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=================72%        ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=================73%        ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=================74%        ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [==================75%       ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [==================76%       ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [==================77%       ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [==================78%       ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [===================79%      ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [===================80%      ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [===================81%      ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [===================82%      ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [====================83%     ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [====================84%     ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [====================85%     ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=====================86%    ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=====================87%    ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=====================88%    ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=====================89%    ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [======================90%   ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [======================91%   ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [======================92%   ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=======================93%  ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=======================94%  ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=======================95%  ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [=======================96%  ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [========================97% ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [========================98% ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [========================99% ] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [========================100%] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+[2/2] [========================100%] nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+Generated:
+	/tmp/nsys_sharpen_sharp_opt_32x8_1080p.nsys-rep
+	/tmp/nsys_sharpen_sharp_opt_32x8_1080p.sqlite
+
+--- STATS sharpen_sharp_opt_32x8 ---
+Processing [/tmp/nsys_sharpen_sharp_opt_32x8_1080p.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_api_sum.py]... 
+
+ ** CUDA API Summary (cuda_api_sum):
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)       Med (ns)      Min (ns)     Max (ns)    StdDev (ns)               Name             
+ --------  ---------------  ---------  -------------  -------------  -----------  -----------  -----------  ------------------------------
+     83.5      189,511,507          1  189,511,507.0  189,511,507.0  189,511,507  189,511,507          0.0  cudaStreamCreate              
+     11.1       25,242,046         14    1,803,003.3    1,977,965.5        3,610    2,007,703    536,849.7  cudaStreamSynchronize         
+      2.9        6,493,331          3    2,164,443.7    2,616,291.0    1,027,007    2,850,033    991,957.9  cudaMallocHost                
+      0.9        1,951,141          3      650,380.3      701,456.0      499,597      750,088    132,826.9  cudaFreeHost                  
+      0.7        1,626,054          4      406,513.5      227,474.0       87,061    1,084,045    459,936.8  cudaFree                      
+      0.3          609,228         26       23,431.8       11,822.5        4,660      328,224     62,660.0  cudaLaunchKernel              
+      0.2          358,144          1      358,144.0      358,144.0      358,144      358,144          0.0  cuLibraryLoadData             
+      0.2          354,323         39        9,085.2        5,219.0        2,801       50,608      9,355.3  cudaMemcpyAsync               
+      0.1          331,378          4       82,844.5       75,397.5       64,785      115,798     22,976.1  cudaMalloc                    
+      0.1          312,712        104        3,006.8        1,769.5        1,419       25,410      3,448.8  cudaEventRecord               
+      0.0          107,113         52        2,059.9        1,562.0        1,390        8,018      1,178.7  cudaEventSynchronize          
+      0.0           28,909         10        2,890.9        1,011.0          848       13,947      4,032.6  cudaEventCreate               
+      0.0            8,101          1        8,101.0        8,101.0        8,101        8,101          0.0  cudaStreamDestroy             
+      0.0            7,878         10          787.8          420.0          381        3,766      1,050.8  cudaEventDestroy              
+      0.0            6,720         26          258.5          244.0          124          588        116.3  cuKernelGetName               
+      0.0            4,149         15          276.6          263.0          101          570         97.7  cudaGetDeviceProperties_v12000
+      0.0            1,274          2          637.0          637.0          602          672         49.5  cuLibraryGetKernel            
+      0.0              889          1          889.0          889.0          889          889          0.0  cuModuleGetLoadingMode        
+
+Processing [/tmp/nsys_sharpen_sharp_opt_32x8_1080p.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+
+ ** CUDA GPU Kernel Summary (cuda_gpu_kern_sum):
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)                                                  Name                                                
+ --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  ----------------------------------------------------------------------------------------------------
+     51.3        6,746,572         13  518,967.1  518,938.0   518,202   520,185        532.1  void engine::cuda::<unnamed>::sharpen_vertical_fused_shared_kernel<(int)32, (int)8, (int)3>(const f…
+     48.7        6,414,385         13  493,414.2  493,274.0   492,346   494,298        693.4  void engine::cuda::<unnamed>::sharpen_horizontal_shared_kernel<(int)32, (int)8, (int)3>(const unsig…
+
+Processing [/tmp/nsys_sharpen_sharp_opt_32x8_1080p.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_gpu_mem_time_sum.py]... 
+
+ ** CUDA GPU MemOps Summary (by Time) (cuda_gpu_mem_time_sum):
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)           Operation          
+ --------  ---------------  -----  ---------  ---------  --------  --------  -----------  ----------------------------
+     51.9        6,662,093     26  256,234.3  255,805.0     2,911   511,546    258,299.6  [CUDA memcpy Host-to-Device]
+     48.1        6,168,210     13  474,477.7  474,458.0   473,882   475,674        488.9  [CUDA memcpy Device-to-Host]
+

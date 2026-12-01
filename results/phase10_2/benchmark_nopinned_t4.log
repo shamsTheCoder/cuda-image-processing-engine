@@ -1,0 +1,115 @@
+$ ./build/app/benchmark_runner --op grayscale --backend cuda-opt --no-pinned --warmup 3 --iterations 10 --sizes 640x480,1280x720,1920x1080,3840x2160  --csv /content/phase10_2_logs/benchmark_grayscale_opt_nopinned_t4.csv
+[grayscale | cuda-opt | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.4346, max=0.5175, avg=0.4691, median=0.4652, stddev=0.0316
+  CUDA Breakdown (median ms): H2D=0.2577, Kernel=0.0200, D2H=0.0980, CUDA Total=0.4618
+  Kernel-Only (ms): min=0.0169, max=0.0236, avg=0.0202, median=0.0200, stddev=0.0025
+
+[grayscale | cuda-opt | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=1.0317, max=1.3114, avg=1.0926, median=1.0625, stddev=0.0845
+  CUDA Breakdown (median ms): H2D=0.6126, Kernel=0.0384, D2H=0.2567, CUDA Total=1.0589
+  Kernel-Only (ms): min=0.0358, max=0.0419, avg=0.0385, median=0.0384, stddev=0.0016
+
+[grayscale | cuda-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.1452, max=2.2707, avg=2.1857, median=2.1660, stddev=0.0413
+  CUDA Breakdown (median ms): H2D=1.2934, Kernel=0.0880, D2H=0.4747, CUDA Total=2.1630
+  Kernel-Only (ms): min=0.0863, max=0.0910, avg=0.0881, median=0.0880, stddev=0.0013
+
+[grayscale | cuda-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=8.1050, max=11.3636, avg=8.5636, median=8.2192, stddev=0.9893
+  CUDA Breakdown (median ms): H2D=4.9916, Kernel=0.3405, D2H=1.6652, CUDA Total=8.2152
+  Kernel-Only (ms): min=0.3322, max=0.3441, avg=0.3393, median=0.3405, stddev=0.0040
+
+Exported 4 benchmark row(s) to /content/phase10_2_logs/benchmark_grayscale_opt_nopinned_t4.csv
+
+$ ./build/app/benchmark_runner --op brightness-contrast --backend cuda-opt --no-pinned --warmup 3 --iterations 10 --sizes 640x480,1280x720,1920x1080,3840x2160 --brightness 15 --contrast 1.2 --csv /content/phase10_2_logs/benchmark_brightness_contrast_opt_nopinned_t4.csv
+[brightness-contrast | cuda-opt | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.6967, max=0.7829, avg=0.7404, median=0.7292, stddev=0.0325
+  CUDA Breakdown (median ms): H2D=0.2657, Kernel=0.0294, D2H=0.2684, CUDA Total=0.7259
+  Kernel-Only (ms): min=0.0250, max=0.0325, avg=0.0292, median=0.0294, stddev=0.0020
+
+[brightness-contrast | cuda-opt | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=1.6113, max=2.5761, avg=1.7746, median=1.6774, stddev=0.2872
+  CUDA Breakdown (median ms): H2D=0.6012, Kernel=0.0708, D2H=0.5987, CUDA Total=1.6741
+  Kernel-Only (ms): min=0.0662, max=0.0747, avg=0.0710, median=0.0708, stddev=0.0032
+
+[brightness-contrast | cuda-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=3.4124, max=5.6152, avg=3.7619, median=3.5747, stddev=0.6582
+  CUDA Breakdown (median ms): H2D=1.2843, Kernel=0.1455, D2H=1.2308, CUDA Total=3.5707
+  Kernel-Only (ms): min=0.1404, max=0.1554, avg=0.1461, median=0.1455, stddev=0.0051
+
+[brightness-contrast | cuda-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=13.5153, max=22.5848, avg=15.0087, median=14.3157, stddev=2.6905
+  CUDA Breakdown (median ms): H2D=5.2720, Kernel=0.5632, D2H=4.8311, CUDA Total=14.3110
+  Kernel-Only (ms): min=0.5569, max=0.5918, avg=0.5689, median=0.5632, stddev=0.0141
+
+Exported 4 benchmark row(s) to /content/phase10_2_logs/benchmark_brightness_contrast_opt_nopinned_t4.csv
+
+$ ./build/app/benchmark_runner --op gaussian-blur --backend cuda-opt --no-pinned --warmup 3 --iterations 10 --sizes 640x480,1280x720,1920x1080,3840x2160 --kernel-size 5 --sigma 1.0 --csv /content/phase10_2_logs/benchmark_gaussian_blur_opt_nopinned_t4.csv
+[gaussian | cuda-opt | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.9964, max=1.0176, avg=1.0021, median=1.0003, stddev=0.0058
+  CUDA Breakdown (median ms): H2D=0.2683, Kernel=0.3197, D2H=0.2437, CUDA Total=0.9930
+  Kernel-Only (ms): min=0.3180, max=0.3212, avg=0.3198, median=0.3197, stddev=0.0009
+
+[gaussian | cuda-opt | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.5347, max=3.7704, avg=2.7010, median=2.5794, stddev=0.3770
+  CUDA Breakdown (median ms): H2D=0.6113, Kernel=0.9182, D2H=0.6325, CUDA Total=2.5720
+  Kernel-Only (ms): min=0.9171, max=0.9196, avg=0.9183, median=0.9182, stddev=0.0009
+
+[gaussian | cuda-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=5.5408, max=8.2739, avg=5.8721, median=5.6005, stddev=0.8457
+  CUDA Breakdown (median ms): H2D=1.3042, Kernel=2.0974, D2H=1.3114, CUDA Total=5.5923
+  Kernel-Only (ms): min=2.0963, max=2.0992, avg=2.0977, median=2.0974, stddev=0.0009
+
+[gaussian | cuda-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=21.1674, max=33.0039, avg=23.2202, median=21.9633, stddev=3.5737
+  CUDA Breakdown (median ms): H2D=5.4257, Kernel=8.1757, D2H=5.0312, CUDA Total=21.9543
+  Kernel-Only (ms): min=7.6650, max=8.1777, avg=7.9724, median=8.1757, stddev=0.2636
+
+Exported 4 benchmark row(s) to /content/phase10_2_logs/benchmark_gaussian_blur_opt_nopinned_t4.csv
+
+$ ./build/app/benchmark_runner --op sharpen --backend cuda-opt --no-pinned --warmup 3 --iterations 10 --sizes 640x480,1280x720,1920x1080,3840x2160 --amount 1.0 --kernel-size 5 --sigma 1.0 --csv /content/phase10_2_logs/benchmark_sharpen_opt_nopinned_t4.csv
+[sharpen | cuda-opt | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.9925, max=2.5735, avg=1.1873, median=1.0190, stddev=0.4895
+  CUDA Breakdown (median ms): H2D=0.3004, Kernel=0.2776, D2H=0.2666, CUDA Total=1.0100
+  Kernel-Only (ms): min=0.2760, max=0.2787, avg=0.2774, median=0.2776, stddev=0.0010
+
+[sharpen | cuda-opt | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.4343, max=3.8309, avg=2.6529, median=2.4682, stddev=0.4319
+  CUDA Breakdown (median ms): H2D=0.6069, Kernel=0.7926, D2H=0.6425, CUDA Total=2.4602
+  Kernel-Only (ms): min=0.7909, max=0.7930, avg=0.7924, median=0.7926, stddev=0.0007
+
+[sharpen | cuda-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=5.2712, max=8.1614, avg=5.6427, median=5.3748, stddev=0.8877
+  CUDA Breakdown (median ms): H2D=1.3035, Kernel=1.8095, D2H=1.3347, CUDA Total=5.3659
+  Kernel-Only (ms): min=1.8082, max=1.8122, avg=1.8096, median=1.8095, stddev=0.0013
+
+[sharpen | cuda-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=21.3810, max=32.8267, avg=24.1427, median=22.6972, stddev=3.4249
+  CUDA Breakdown (median ms): H2D=5.9278, Kernel=7.0499, D2H=5.8358, CUDA Total=22.6857
+  Kernel-Only (ms): min=6.4430, max=7.0524, avg=6.8683, median=7.0499, stddev=0.2934
+
+Exported 4 benchmark row(s) to /content/phase10_2_logs/benchmark_sharpen_opt_nopinned_t4.csv
+
+$ ./build/app/benchmark_runner --op sobel --backend cuda-opt --no-pinned --warmup 3 --iterations 10 --sizes 640x480,1280x720,1920x1080,3840x2160  --csv /content/phase10_2_logs/benchmark_sobel_opt_nopinned_t4.csv
+[sobel | cuda-opt | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.4654, max=0.5096, avg=0.4804, median=0.4758, stddev=0.0173
+  CUDA Breakdown (median ms): H2D=0.2607, Kernel=0.0505, D2H=0.0924, CUDA Total=0.4727
+  Kernel-Only (ms): min=0.0490, max=0.0546, avg=0.0510, median=0.0505, stddev=0.0019
+
+[sobel | cuda-opt | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=1.0959, max=1.1924, avg=1.1185, median=1.1054, stddev=0.0313
+  CUDA Breakdown (median ms): H2D=0.5887, Kernel=0.1214, D2H=0.2426, CUDA Total=1.1022
+  Kernel-Only (ms): min=0.1200, max=0.1249, avg=0.1217, median=0.1214, stddev=0.0014
+
+[sobel | cuda-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.2975, max=2.7473, avg=2.4640, median=2.4300, stddev=0.1720
+  CUDA Breakdown (median ms): H2D=1.3269, Kernel=0.2741, D2H=0.4916, CUDA Total=2.4260
+  Kernel-Only (ms): min=0.2732, max=0.2779, avg=0.2747, median=0.2741, stddev=0.0017
+
+[sobel | cuda-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=8.7708, max=13.4596, avg=9.5720, median=9.2170, stddev=1.4055
+  CUDA Breakdown (median ms): H2D=5.1560, Kernel=1.0148, D2H=1.6672, CUDA Total=9.2125
+  Kernel-Only (ms): min=1.0112, max=1.0191, avg=1.0149, median=1.0148, stddev=0.0027
+
+Exported 4 benchmark row(s) to /content/phase10_2_logs/benchmark_sobel_opt_nopinned_t4.csv
+

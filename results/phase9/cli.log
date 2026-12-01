@@ -1,0 +1,28 @@
+$ ./build/app/imgproc_cli --list-backends
+Available Backends:
+  - cpu           : available
+  - cuda-baseline : available
+  - cuda-opt      : available
+
+CUDA Support Compiled: yes
+Detected CUDA Devices (1):
+  [0] Tesla T4 | CC 7.5 | SMs: 40 | VRAM: 14.5632 GiB
+
+$ ./build/app/imgproc_cli --op grayscale --backend cuda-baseline --input /content/sample_input.png --output /content/phase9_logs/reg_grayscale.png
+GPU Timings (ms): H2D=0.297408, Kernel=0.112736, D2H=0.10912, Total=0.783478
+
+$ ./build/app/imgproc_cli --op brightness-contrast --backend cuda-baseline --brightness 15 --contrast 1.2 --input /content/sample_input.png --output /content/phase9_logs/reg_bc.png
+GPU Timings (ms): H2D=0.33712, Kernel=0.124096, D2H=0.285728, Total=1.00402
+
+$ ./build/app/imgproc_cli --op gaussian --backend cuda-baseline --kernel-size 5 --sigma 1.0 --input /content/sample_input.png --output /content/phase9_logs/reg_gaussian.png
+GPU Timings (ms): H2D=0.305824, Kernel=0.245856, D2H=0.339616, Total=1.16654
+
+$ ./build/app/imgproc_cli --op sharpen --backend cuda-baseline --amount 1.0 --kernel-size 5 --sigma 1.0 --input /content/sample_input.png --output /content/phase9_logs/reg_sharpen.png
+GPU Timings (ms): H2D=0.35632, Kernel=0.25424, D2H=0.308608, Total=1.17885
+
+$ ./build/app/imgproc_cli --op sobel --backend cpu --input /content/sample_input.png --output /content/phase9_logs/sample_sobel_cpu.png
+
+$ ./build/app/imgproc_cli --op sobel --backend cuda-baseline --input /content/sample_input.png --output /content/phase9_logs/sample_sobel_cuda.png
+GPU Timings (ms): H2D=0.34048, Kernel=0.136384, D2H=0.111776, Total=0.846379
+
+CLI Sobel CPU vs CUDA: shape=(480, 640), dtype=uint8, max_diff=0, mean_diff=0.000000, diff_pixels=0, total_pixels=307200

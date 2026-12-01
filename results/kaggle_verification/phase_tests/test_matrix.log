@@ -1,0 +1,28 @@
+$ /tmp/cuda_engine_src/build/tests/test_matrix
+
+Running main() from /tmp/cuda_engine_src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 6 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 4 tests from CpuMatmulTest
+[ RUN      ] CpuMatmulTest.Handles1x1And2x2ExactCases
+[       OK ] CpuMatmulTest.Handles1x1And2x2ExactCases (0 ms)
+[ RUN      ] CpuMatmulTest.HandlesRectangularIdentityZeroNegativeAndFractionalMatrices
+[       OK ] CpuMatmulTest.HandlesRectangularIdentityZeroNegativeAndFractionalMatrices (0 ms)
+[ RUN      ] CpuMatmulTest.HandlesOddDimensionsAndValidatesErrorsAndEmptyInputs
+[       OK ] CpuMatmulTest.HandlesOddDimensionsAndValidatesErrorsAndEmptyInputs (160 ms)
+[ RUN      ] CpuMatmulTest.RunsMatrixBenchmarkAndExportsCsv
+[       OK ] CpuMatmulTest.RunsMatrixBenchmarkAndExportsCsv (0 ms)
+[----------] 4 tests from CpuMatmulTest (161 ms total)
+
+[----------] 2 tests from CudaMatmulParityTest
+[ RUN      ] CudaMatmulParityTest.MatchesCpuAcrossSquareRectangularOddZeroAndNegativeShapes
+[       OK ] CudaMatmulParityTest.MatchesCpuAcrossSquareRectangularOddZeroAndNegativeShapes (332 ms)
+[ RUN      ] CudaMatmulParityTest.ReusesExecutionContextAndRunsBenchmarkWhenAvailable
+[       OK ] CudaMatmulParityTest.ReusesExecutionContextAndRunsBenchmarkWhenAvailable (17 ms)
+[----------] 2 tests from CudaMatmulParityTest (350 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 2 test suites ran. (512 ms total)
+[  PASSED  ] 6 tests.
+
+[exit_code=0]

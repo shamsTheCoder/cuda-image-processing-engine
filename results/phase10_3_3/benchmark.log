@@ -1,0 +1,89 @@
+[sobel | cpu | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=105.6327, max=118.7170, avg=108.8075, median=106.2485, stddev=4.4452
+  CPU Execution (ms): median=106.2485, avg=108.8075
+[sobel | cuda-baseline | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.6774, max=0.7561, avg=0.7160, median=0.7105, stddev=0.0280
+  CUDA Breakdown (median ms): H2D=0.2678, Kernel=0.0738, D2H=0.1010, CUDA Total=0.6583
+  Kernel-Only (ms): min=0.0725, max=0.0818, avg=0.0745, median=0.0738, stddev=0.0028
+[sobel | cuda-opt | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.2973, max=0.3613, avg=0.3155, median=0.3026, stddev=0.0247
+  CUDA Breakdown (median ms): H2D=0.0840, Kernel=0.0692, D2H=0.0324, CUDA Total=0.2994
+  Kernel-Only (ms): min=0.0670, max=0.0746, avg=0.0698, median=0.0692, stddev=0.0022
+[sobel | cuda-sobel-shared | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.2633, max=0.3151, avg=0.2787, median=0.2757, stddev=0.0169
+  CUDA Breakdown (median ms): H2D=0.0831, Kernel=0.0346, D2H=0.0342, CUDA Total=0.2719
+  Kernel-Only (ms): min=0.0331, max=0.0381, avg=0.0353, median=0.0346, stddev=0.0017
+  Comparison (640x480, cuda-baseline): CPU/GPU E2E Speedup=149.55x, Kernel Share=11.21%
+  Comparison (640x480, cuda-opt): CPU/GPU E2E Speedup=351.11x, Kernel Share=23.12%
+  Comparison (640x480, cuda-sobel-shared): CPU/GPU E2E Speedup=385.34x, Kernel Share=12.74%
+  cuda-opt vs cuda-baseline (640x480): E2E=2.35x, CUDA Total=2.20x
+  cuda-sobel-shared vs cuda-baseline (640x480): E2E=2.58x, CUDA Total=2.42x, Kernel=2.13x
+  cuda-sobel-shared vs cuda-opt (640x480): E2E=1.10x, CUDA Total=1.10x, Kernel=2.00x
+
+[sobel | cpu | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=331.6678, max=344.6923, avg=337.2291, median=334.6117, stddev=5.2734
+  CPU Execution (ms): median=334.6117, avg=337.2291
+[sobel | cuda-baseline | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=1.6074, max=1.9789, avg=1.6890, median=1.6512, stddev=0.1098
+  CUDA Breakdown (median ms): H2D=0.6289, Kernel=0.1821, D2H=0.2740, CUDA Total=1.5053
+  Kernel-Only (ms): min=0.1812, max=0.1846, avg=0.1824, median=0.1821, stddev=0.0011
+[sobel | cuda-opt | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.8583, max=0.9536, avg=0.9034, median=0.9068, stddev=0.0247
+  CUDA Breakdown (median ms): H2D=0.2385, Kernel=0.1757, D2H=0.0802, CUDA Total=0.9018
+  Kernel-Only (ms): min=0.1726, max=0.1771, avg=0.1755, median=0.1757, stddev=0.0012
+[sobel | cuda-sobel-shared | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.7570, max=0.8412, avg=0.7803, median=0.7719, stddev=0.0256
+  CUDA Breakdown (median ms): H2D=0.2374, Kernel=0.0849, D2H=0.0811, CUDA Total=0.7656
+  Kernel-Only (ms): min=0.0832, max=0.0900, avg=0.0853, median=0.0849, stddev=0.0019
+  Comparison (1280x720, cuda-baseline): CPU/GPU E2E Speedup=202.65x, Kernel Share=12.10%
+  Comparison (1280x720, cuda-opt): CPU/GPU E2E Speedup=369.02x, Kernel Share=19.49%
+  Comparison (1280x720, cuda-sobel-shared): CPU/GPU E2E Speedup=433.49x, Kernel Share=11.09%
+  cuda-opt vs cuda-baseline (1280x720): E2E=1.82x, CUDA Total=1.67x
+  cuda-sobel-shared vs cuda-baseline (1280x720): E2E=2.14x, CUDA Total=1.97x, Kernel=2.14x
+  cuda-sobel-shared vs cuda-opt (1280x720): E2E=1.17x, CUDA Total=1.18x, Kernel=2.07x
+
+[sobel | cpu | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=717.3823, max=1060.0424, avg=773.0098, median=729.9300, stddev=108.8425
+  CPU Execution (ms): median=729.9300, avg=773.0098
+[sobel | cuda-baseline | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=3.0951, max=3.3240, avg=3.2246, median=3.2059, stddev=0.0706
+  CUDA Breakdown (median ms): H2D=1.4446, Kernel=0.4148, D2H=0.5421, CUDA Total=2.8895
+  Kernel-Only (ms): min=0.4135, max=0.4203, avg=0.4156, median=0.4148, stddev=0.0020
+[sobel | cuda-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.6141, max=2.8062, avg=2.7021, median=2.6891, stddev=0.0587
+  CUDA Breakdown (median ms): H2D=0.5307, Kernel=0.4022, D2H=0.1653, CUDA Total=2.6795
+  Kernel-Only (ms): min=0.4011, max=0.4060, avg=0.4023, median=0.4022, stddev=0.0014
+[sobel | cuda-sobel-shared | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.3305, max=2.5246, avg=2.4139, median=2.4001, stddev=0.0588
+  CUDA Breakdown (median ms): H2D=0.5265, Kernel=0.1935, D2H=0.1719, CUDA Total=2.3917
+  Kernel-Only (ms): min=0.1932, max=0.1959, avg=0.1939, median=0.1935, stddev=0.0009
+  Comparison (1920x1080, cuda-baseline): CPU/GPU E2E Speedup=227.68x, Kernel Share=14.36%
+  Comparison (1920x1080, cuda-opt): CPU/GPU E2E Speedup=271.44x, Kernel Share=15.01%
+  Comparison (1920x1080, cuda-sobel-shared): CPU/GPU E2E Speedup=304.12x, Kernel Share=8.09%
+  cuda-opt vs cuda-baseline (1920x1080): E2E=1.19x, CUDA Total=1.08x
+  cuda-sobel-shared vs cuda-baseline (1920x1080): E2E=1.34x, CUDA Total=1.21x, Kernel=2.14x
+  cuda-sobel-shared vs cuda-opt (1920x1080): E2E=1.12x, CUDA Total=1.12x, Kernel=2.08x
+
+[sobel | cpu | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2895.3321, max=3679.4268, avg=3113.4669, median=2914.4627, stddev=295.8257
+  CPU Execution (ms): median=2914.4627, avg=3113.4669
+[sobel | cuda-baseline | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=11.3116, max=12.2751, avg=11.6855, median=11.6253, stddev=0.3125
+  CUDA Breakdown (median ms): H2D=5.8286, Kernel=1.5137, D2H=2.0536, CUDA Total=10.3421
+  Kernel-Only (ms): min=1.5129, max=1.5161, avg=1.5139, median=1.5137, stddev=0.0009
+[sobel | cuda-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=10.9926, max=11.4022, avg=11.1360, median=11.1170, stddev=0.1099
+  CUDA Breakdown (median ms): H2D=2.1072, Kernel=1.4981, D2H=0.6412, CUDA Total=11.0987
+  Kernel-Only (ms): min=1.4948, max=1.5008, avg=1.4979, median=1.4981, stddev=0.0019
+[sobel | cuda-sobel-shared | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=10.1961, max=10.4552, avg=10.3096, median=10.3211, stddev=0.0783
+  CUDA Breakdown (median ms): H2D=2.1112, Kernel=0.7431, D2H=0.6399, CUDA Total=10.3044
+  Kernel-Only (ms): min=0.7415, max=0.7498, avg=0.7441, median=0.7431, stddev=0.0028
+  Comparison (3840x2160, cuda-baseline): CPU/GPU E2E Speedup=250.70x, Kernel Share=14.64%
+  Comparison (3840x2160, cuda-opt): CPU/GPU E2E Speedup=262.16x, Kernel Share=13.50%
+  Comparison (3840x2160, cuda-sobel-shared): CPU/GPU E2E Speedup=282.38x, Kernel Share=7.21%
+  cuda-opt vs cuda-baseline (3840x2160): E2E=1.05x, CUDA Total=0.93x
+  cuda-sobel-shared vs cuda-baseline (3840x2160): E2E=1.13x, CUDA Total=1.00x, Kernel=2.04x
+  cuda-sobel-shared vs cuda-opt (3840x2160): E2E=1.08x, CUDA Total=1.08x, Kernel=2.02x
+
+Exported 16 benchmark row(s) to /content/phase10_3_3_results/benchmark_sobel_t4.csv

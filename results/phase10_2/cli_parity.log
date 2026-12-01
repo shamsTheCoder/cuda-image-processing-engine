@@ -1,0 +1,35 @@
+$ ./build/app/imgproc_cli --op grayscale --backend cuda-baseline --input /content/sample_input.png --output /content/phase10_2_logs/cli_grayscale_base.png 
+GPU Timings (ms): H2D=0.308416, Kernel=0.17008, D2H=0.117056, Total=0.99036
+
+$ ./build/app/imgproc_cli --op grayscale --backend cuda-opt --input /content/sample_input.png --output /content/phase10_2_logs/cli_grayscale_opt.png 
+GPU Timings (ms): H2D=0.0896, Kernel=0.044896, D2H=0.03328, Total=139.235
+
+CLI grayscale cuda-baseline vs cuda-opt: shape=(480, 640), max_diff=0
+$ ./build/app/imgproc_cli --op brightness-contrast --backend cuda-baseline --input /content/sample_input.png --output /content/phase10_2_logs/cli_brightness_contrast_base.png --brightness 15 --contrast 1.2
+GPU Timings (ms): H2D=0.287712, Kernel=0.121568, D2H=0.281888, Total=0.946297
+
+$ ./build/app/imgproc_cli --op brightness-contrast --backend cuda-opt --input /content/sample_input.png --output /content/phase10_2_logs/cli_brightness_contrast_opt.png --brightness 15 --contrast 1.2
+GPU Timings (ms): H2D=0.092192, Kernel=0.069472, D2H=0.076384, Total=148.323
+
+CLI brightness_contrast cuda-baseline vs cuda-opt: shape=(480, 640, 3), max_diff=0
+$ ./build/app/imgproc_cli --op gaussian --backend cuda-baseline --input /content/sample_input.png --output /content/phase10_2_logs/cli_gaussian_base.png --kernel-size 5 --sigma 1.0
+GPU Timings (ms): H2D=0.300416, Kernel=0.357888, D2H=0.273056, Total=1.19443
+
+$ ./build/app/imgproc_cli --op gaussian --backend cuda-opt --input /content/sample_input.png --output /content/phase10_2_logs/cli_gaussian_opt.png --kernel-size 5 --sigma 1.0
+GPU Timings (ms): H2D=0.096896, Kernel=0.231552, D2H=0.07952, Total=173.356
+
+CLI gaussian cuda-baseline vs cuda-opt: shape=(480, 640, 3), max_diff=0
+$ ./build/app/imgproc_cli --op sharpen --backend cuda-baseline --input /content/sample_input.png --output /content/phase10_2_logs/cli_sharpen_base.png --amount 1.0 --kernel-size 5 --sigma 1.0
+GPU Timings (ms): H2D=0.308608, Kernel=0.33312, D2H=0.297536, Total=1.27019
+
+$ ./build/app/imgproc_cli --op sharpen --backend cuda-opt --input /content/sample_input.png --output /content/phase10_2_logs/cli_sharpen_opt.png --amount 1.0 --kernel-size 5 --sigma 1.0
+GPU Timings (ms): H2D=0.098272, Kernel=0.249728, D2H=0.08064, Total=147.633
+
+CLI sharpen cuda-baseline vs cuda-opt: shape=(480, 640, 3), max_diff=0
+$ ./build/app/imgproc_cli --op sobel --backend cuda-baseline --input /content/sample_input.png --output /content/phase10_2_logs/cli_sobel_base.png 
+GPU Timings (ms): H2D=0.308064, Kernel=0.171168, D2H=0.107776, Total=0.913988
+
+$ ./build/app/imgproc_cli --op sobel --backend cuda-opt --input /content/sample_input.png --output /content/phase10_2_logs/cli_sobel_opt.png 
+GPU Timings (ms): H2D=0.09504, Kernel=0.108, D2H=0.030784, Total=158.988
+
+CLI sobel cuda-baseline vs cuda-opt: shape=(480, 640), max_diff=0

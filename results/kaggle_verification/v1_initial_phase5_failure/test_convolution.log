@@ -1,0 +1,57 @@
+$ /tmp/cuda_engine_src/build/tests/test_convolution
+
+Running main() from /tmp/cuda_engine_src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 15 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 5 tests from CpuConvolutionTest
+[ RUN      ] CpuConvolutionTest.VerifiesTrueConvolutionOrientationAndCustomAnchors
+[       OK ] CpuConvolutionTest.VerifiesTrueConvolutionOrientationAndCustomAnchors (0 ms)
+[ RUN      ] CpuConvolutionTest.HandlesIdentityBoxSharpenConstantAndAlphaModes
+[       OK ] CpuConvolutionTest.HandlesIdentityBoxSharpenConstantAndAlphaModes (0 ms)
+[ RUN      ] CpuConvolutionTest.HandlesAllBorderModesTinyAndRectangularKernels
+[       OK ] CpuConvolutionTest.HandlesAllBorderModesTinyAndRectangularKernels (0 ms)
+[ RUN      ] CpuConvolutionTest.RejectsInvalidKernelsAnchorsInputsWithoutMutatingOutput
+[       OK ] CpuConvolutionTest.RejectsInvalidKernelsAnchorsInputsWithoutMutatingOutput (151 ms)
+[ RUN      ] CpuConvolutionTest.SupportsProcessImageBenchmarkAndCsvExport
+[       OK ] CpuConvolutionTest.SupportsProcessImageBenchmarkAndCsvExport (8 ms)
+[----------] 5 tests from CpuConvolutionTest (160 ms total)
+
+[----------] 10 tests from CudaConvolutionParityTest
+[ RUN      ] CudaConvolutionParityTest.MatchesCpuAcrossChannelsKernelsBordersAndPartialBlocks
+[       OK ] CudaConvolutionParityTest.MatchesCpuAcrossChannelsKernelsBordersAndPartialBlocks (455 ms)
+[ RUN      ] CudaConvolutionParityTest.ReusesExecutionContextAndHandlesErrorPathsSafely
+/tmp/cuda_engine_src/tests/test_convolution.cpp:486: Failure
+Expected equality of these values:
+  out.data
+    Which is: { '\x5' (5), '0' (48, 0x30), '[' (91, 0x5B), '\r' (13, 0xD), '<' (60, 0x3C), 'k' (107, 0x6B), '\x18' (24), 'L' (76, 0x4C), '\x80' (128), '#' (35, 0x23), '\\' (92, 0x5C), '\x95' (149), '.' (46, 0x2E), 'l' (108, 0x6C), '\xA9' (169), '9' (57, 0x39), '|' (124, 0x7C), '\xBE' (190), 'D' (68, 0x44), '\x8C' (140), '\xD4' (212), 'O' (79, 0x4F), '\x9C' (156), '\xD5' (213), 'Z' (90, 0x5A), '\xAC' (172), '\x9B' (155), 'e' (101, 0x65), '\xBC' (188), 'D' (68, 0x44), 'p' (112, 0x70), '\xCC' (204), ... }
+  ref.data
+    Which is: { '\x5' (5), '0' (48, 0x30), '[' (91, 0x5B), '\r' (13, 0xD), '<' (60, 0x3C), 'k' (107, 0x6B), '\x18' (24), 'L' (76, 0x4C), '\x80' (128), '#' (35, 0x23), '\\' (92, 0x5C), '\x95' (149), '.' (46, 0x2E), 'l' (108, 0x6C), '\xAA' (170), '9' (57, 0x39), '|' (124, 0x7C), '\xBE' (190), 'D' (68, 0x44), '\x8C' (140), '\xD4' (212), 'O' (79, 0x4F), '\x9C' (156), '\xD5' (213), 'Z' (90, 0x5A), '\xAC' (172), '\x9B' (155), 'e' (101, 0x65), '\xBC' (188), 'D' (68, 0x44), 'p' (112, 0x70), '\xCC' (204), ... }
+
+[  FAILED  ] CudaConvolutionParityTest.ReusesExecutionContextAndHandlesErrorPathsSafely (75 ms)
+[ RUN      ] CudaConvolutionParityTest.RunsBenchmarksAcrossKernelsAndPinnedModesWhenAvailable
+[       OK ] CudaConvolutionParityTest.RunsBenchmarksAcrossKernelsAndPinnedModesWhenAvailable (30 ms)
+[ RUN      ] CudaConvolutionParityTest.NonZeroBorderPatternWithZeroAndReflectBorders
+[       OK ] CudaConvolutionParityTest.NonZeroBorderPatternWithZeroAndReflectBorders (5 ms)
+[ RUN      ] CudaConvolutionParityTest.MultiBlockNonCenteredAsymmetricKernel
+[       OK ] CudaConvolutionParityTest.MultiBlockNonCenteredAsymmetricKernel (20 ms)
+[ RUN      ] CudaConvolutionParityTest.LargeKernelFifteenByFifteenParity
+[       OK ] CudaConvolutionParityTest.LargeKernelFifteenByFifteenParity (60 ms)
+[ RUN      ] CudaConvolutionParityTest.TinyImagesWithAllBorderModes
+[       OK ] CudaConvolutionParityTest.TinyImagesWithAllBorderModes (12 ms)
+[ RUN      ] CudaConvolutionParityTest.BgraReflectBorderPreserveAlphaModes
+[       OK ] CudaConvolutionParityTest.BgraReflectBorderPreserveAlphaModes (5 ms)
+[ RUN      ] CudaConvolutionParityTest.OversizedSharedMemoryRejectionAndContextRecovery
+[       OK ] CudaConvolutionParityTest.OversizedSharedMemoryRejectionAndContextRecovery (2 ms)
+[ RUN      ] CudaConvolutionParityTest.ProcessImageCudaConvolutionParity
+[       OK ] CudaConvolutionParityTest.ProcessImageCudaConvolutionParity (2 ms)
+[----------] 10 tests from CudaConvolutionParityTest (671 ms total)
+
+[----------] Global test environment tear-down
+[==========] 15 tests from 2 test suites ran. (832 ms total)
+[  PASSED  ] 14 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] CudaConvolutionParityTest.ReusesExecutionContextAndHandlesErrorPathsSafely
+
+ 1 FAILED TEST
+
+[exit_code=1]

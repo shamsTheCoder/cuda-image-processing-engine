@@ -1,0 +1,154 @@
+[
+  {
+    "label": "Phase 10.4 CPU Pipeline (BGR)",
+    "rc": 0
+  },
+  {
+    "label": "Phase 10.4 CUDA Pipeline (BGR)",
+    "rc": 0
+  },
+  {
+    "label": "Phase 10.4 CPU Pipeline (BGRA)",
+    "rc": 0
+  },
+  {
+    "label": "Phase 10.4 CUDA Pipeline (BGRA)",
+    "rc": 0
+  },
+  {
+    "label": "Phase 10.4 Pixel Parity Diff",
+    "rc": 0
+  },
+  {
+    "label": "Phase 11.1 Reduction CPU (1M)",
+    "rc": 0
+  },
+  {
+    "label": "Phase 11.1 Reduction CUDA Baseline (1M)",
+    "rc": 0
+  },
+  {
+    "label": "Phase 11.1 Reduction CUDA Opt (1M)",
+    "rc": 0
+  },
+  {
+    "label": "Phase 11.1 Reduction Numeric Parity",
+    "rc": 0
+  },
+  {
+    "label": "Phase 11.2 Matmul CUDA Baseline --verify",
+    "rc": 0
+  },
+  {
+    "label": "Phase 11.2 Matmul CUDA Opt --verify",
+    "rc": 0
+  },
+  {
+    "label": "Phase 11.3 Scan CUDA Baseline --verify",
+    "rc": 0
+  },
+  {
+    "label": "Phase 11.3 Scan CUDA Opt --verify",
+    "rc": 0
+  },
+  {
+    "label": "Histogram cuda-histogram-baseline uniform",
+    "rc": 0
+  },
+  {
+    "label": "Histogram cuda-histogram-baseline skewed",
+    "rc": 0
+  },
+  {
+    "label": "Histogram cuda-histogram-baseline constant",
+    "rc": 0
+  },
+  {
+    "label": "Histogram cuda-histogram-opt uniform",
+    "rc": 0
+  },
+  {
+    "label": "Histogram cuda-histogram-opt skewed",
+    "rc": 0
+  },
+  {
+    "label": "Histogram cuda-histogram-opt constant",
+    "rc": 0
+  },
+  {
+    "label": "Histogram cuda-histogram-advanced uniform",
+    "rc": 0
+  },
+  {
+    "label": "Histogram cuda-histogram-advanced skewed",
+    "rc": 0
+  },
+  {
+    "label": "Histogram cuda-histogram-advanced constant",
+    "rc": 0
+  },
+  {
+    "label": "Convolution cuda-convolution-baseline clamp",
+    "rc": 0
+  },
+  {
+    "label": "Convolution cuda-convolution-baseline zero",
+    "rc": 0
+  },
+  {
+    "label": "Convolution cuda-convolution-baseline reflect",
+    "rc": 0
+  },
+  {
+    "label": "Convolution cuda-convolution-baseline reflect no-preserve-alpha",
+    "rc": 0
+  },
+  {
+    "label": "Convolution cuda-convolution-shared clamp",
+    "rc": 0
+  },
+  {
+    "label": "Convolution cuda-convolution-shared zero",
+    "rc": 0
+  },
+  {
+    "label": "Convolution cuda-convolution-shared reflect",
+    "rc": 0
+  },
+  {
+    "label": "Convolution cuda-convolution-shared reflect no-preserve-alpha",
+    "rc": 0
+  },
+  {
+    "label": "Resize cuda-resize-baseline nearest",
+    "rc": 0
+  },
+  {
+    "label": "Resize cuda-resize-baseline bilinear",
+    "rc": 0
+  },
+  {
+    "label": "Resize cuda-resize-baseline bicubic",
+    "rc": 0
+  },
+  {
+    "label": "Resize cuda-resize-baseline bicubic BGRA preserve-alpha",
+    "rc": 0
+  },
+  {
+    "label": "Resize cuda-resize-opt nearest",
+    "rc": 0
+  },
+  {
+    "label": "Resize cuda-resize-opt bilinear",
+    "rc": 0
+  },
+  {
+    "label": "Resize cuda-resize-opt bicubic",
+    "rc": 0
+  },
+  {
+    "label": "Resize cuda-resize-opt bicubic BGRA preserve-alpha",
+    "rc": 0
+  }
+]

@@ -1,0 +1,53 @@
+$ ./build/app/imgproc_cli --list-backends
+Available Backends:
+  - cpu           : available
+  - cuda-baseline : available
+  - cuda-opt      : available
+  - cuda-sep      : available
+
+CUDA Support Compiled: yes
+Detected CUDA Devices (1):
+  [0] Tesla T4 | CC 7.5 | SMs: 40 | VRAM: 14.5632 GiB
+
+$ ./build/app/imgproc_cli --op gaussian-blur --backend cpu --kernel-size 3 --sigma 1.0 --input /content/sample_input.png --output /content/phase10_3_1_logs/cli_gauss_k3_cpu.png
+
+$ ./build/app/imgproc_cli --op gaussian-blur --backend cuda-baseline --kernel-size 3 --sigma 1.0 --input /content/sample_input.png --output /content/phase10_3_1_logs/cli_gauss_k3_cuda-baseline.png
+GPU Timings (ms): H2D=0.321536, Kernel=0.167776, D2H=0.292288, Total=1.03407
+
+$ ./build/app/imgproc_cli --op gaussian-blur --backend cuda-opt --kernel-size 3 --sigma 1.0 --input /content/sample_input.png --output /content/phase10_3_1_logs/cli_gauss_k3_cuda-opt.png
+GPU Timings (ms): H2D=0.09232, Kernel=0.106016, D2H=0.073376, Total=130.844
+
+$ ./build/app/imgproc_cli --op gaussian-blur --backend cuda-sep --kernel-size 3 --sigma 1.0 --input /content/sample_input.png --output /content/phase10_3_1_logs/cli_gauss_k3_cuda-sep.png
+GPU Timings (ms): H2D=0.094592, Kernel=0.122432 (Horiz=0.085728, Vert=0.036704), D2H=0.081696, Total=120.814
+
+CLI k=3 sigma=1.0 cuda-sep vs cpu: shape=(480, 640, 3), max_diff=0, mean_diff=0.000000, diff_pixels=0/921600
+CLI k=3 sigma=1.0 cuda-sep vs cuda-baseline: shape=(480, 640, 3), max_diff=0, mean_diff=0.000000, diff_pixels=0/921600
+CLI k=3 sigma=1.0 cuda-sep vs cuda-opt: shape=(480, 640, 3), max_diff=0, mean_diff=0.000000, diff_pixels=0/921600
+$ ./build/app/imgproc_cli --op gaussian-blur --backend cpu --kernel-size 5 --sigma 1.4 --input /content/sample_input.png --output /content/phase10_3_1_logs/cli_gauss_k5_cpu.png
+
+$ ./build/app/imgproc_cli --op gaussian-blur --backend cuda-baseline --kernel-size 5 --sigma 1.4 --input /content/sample_input.png --output /content/phase10_3_1_logs/cli_gauss_k5_cuda-baseline.png
+GPU Timings (ms): H2D=0.319456, Kernel=0.331712, D2H=0.32688, Total=1.30682
+
+$ ./build/app/imgproc_cli --op gaussian-blur --backend cuda-opt --kernel-size 5 --sigma 1.4 --input /content/sample_input.png --output /content/phase10_3_1_logs/cli_gauss_k5_cuda-opt.png
+GPU Timings (ms): H2D=0.096992, Kernel=0.265056, D2H=0.078592, Total=158.81
+
+$ ./build/app/imgproc_cli --op gaussian-blur --backend cuda-sep --kernel-size 5 --sigma 1.4 --input /content/sample_input.png --output /content/phase10_3_1_logs/cli_gauss_k5_cuda-sep.png
+GPU Timings (ms): H2D=0.09664, Kernel=0.189152 (Horiz=0.13632, Vert=0.052832), D2H=0.081056, Total=158.186
+
+CLI k=5 sigma=1.4 cuda-sep vs cpu: shape=(480, 640, 3), max_diff=0, mean_diff=0.000000, diff_pixels=0/921600
+CLI k=5 sigma=1.4 cuda-sep vs cuda-baseline: shape=(480, 640, 3), max_diff=0, mean_diff=0.000000, diff_pixels=0/921600
+CLI k=5 sigma=1.4 cuda-sep vs cuda-opt: shape=(480, 640, 3), max_diff=0, mean_diff=0.000000, diff_pixels=0/921600
+$ ./build/app/imgproc_cli --op gaussian-blur --backend cpu --kernel-size 7 --sigma 1.8 --input /content/sample_input.png --output /content/phase10_3_1_logs/cli_gauss_k7_cpu.png
+
+$ ./build/app/imgproc_cli --op gaussian-blur --backend cuda-baseline --kernel-size 7 --sigma 1.8 --input /content/sample_input.png --output /content/phase10_3_1_logs/cli_gauss_k7_cuda-baseline.png
+GPU Timings (ms): H2D=0.303104, Kernel=0.461344, D2H=0.301472, Total=1.34183
+
+$ ./build/app/imgproc_cli --op gaussian-blur --backend cuda-opt --kernel-size 7 --sigma 1.8 --input /content/sample_input.png --output /content/phase10_3_1_logs/cli_gauss_k7_cuda-opt.png
+GPU Timings (ms): H2D=0.095136, Kernel=0.385056, D2H=0.078592, Total=141.089
+
+$ ./build/app/imgproc_cli --op gaussian-blur --backend cuda-sep --kernel-size 7 --sigma 1.8 --input /content/sample_input.png --output /content/phase10_3_1_logs/cli_gauss_k7_cuda-sep.png
+GPU Timings (ms): H2D=0.094208, Kernel=0.22384 (Horiz=0.163712, Vert=0.060128), D2H=0.080064, Total=142.327
+
+CLI k=7 sigma=1.8 cuda-sep vs cpu: shape=(480, 640, 3), max_diff=0, mean_diff=0.000000, diff_pixels=0/921600
+CLI k=7 sigma=1.8 cuda-sep vs cuda-baseline: shape=(480, 640, 3), max_diff=0, mean_diff=0.000000, diff_pixels=0/921600
+CLI k=7 sigma=1.8 cuda-sep vs cuda-opt: shape=(480, 640, 3), max_diff=0, mean_diff=0.000000, diff_pixels=0/921600

@@ -1,0 +1,106 @@
+=== Separable PTXAS ===
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN6engine4cuda59_GLOBAL__N__823bfb89_26_gaussian_blur_separable_cu_6c2664b729gaussian_blur_vertical_kernelEPKfPKhPhS3_iiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda59_GLOBAL__N__823bfb89_26_gaussian_blur_separable_cu_6c2664b729gaussian_blur_vertical_kernelEPKfPKhPhS3_iiii
+    16 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 0 barriers, 16 bytes cumulative stack size, 400 bytes cmem[0]
+ptxas info    : Compile time = 23.688 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda59_GLOBAL__N__823bfb89_26_gaussian_blur_separable_cu_6c2664b731gaussian_blur_horizontal_kernelEPKhPfPKfiiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda59_GLOBAL__N__823bfb89_26_gaussian_blur_separable_cu_6c2664b731gaussian_blur_horizontal_kernelEPKhPfPKfiiii
+    16 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 0 barriers, 16 bytes cumulative stack size, 392 bytes cmem[0]
+ptxas info    : Compile time = 17.168 ms
+
+=== Shared PTXAS ===
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi16ELi16ELi4EEEvPKfPKhPhS4_iii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi16ELi16ELi4EEEvPKfPKhPhS4_iii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 32 bytes cumulative stack size, 396 bytes cmem[0]
+ptxas info    : Compile time = 37.888 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi16ELi16ELi3EEEvPKfPKhPhS4_iii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi16ELi16ELi3EEEvPKfPKhPhS4_iii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 32 bytes cumulative stack size, 396 bytes cmem[0]
+ptxas info    : Compile time = 36.374 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi16ELi16ELi1EEEvPKfPKhPhS4_iii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi16ELi16ELi1EEEvPKfPKhPhS4_iii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 32 bytes cumulative stack size, 396 bytes cmem[0]
+ptxas info    : Compile time = 30.169 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi32ELi16ELi4EEEvPKfPKhPhS4_iii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi32ELi16ELi4EEEvPKfPKhPhS4_iii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 32 bytes cumulative stack size, 396 bytes cmem[0]
+ptxas info    : Compile time = 36.242 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi32ELi16ELi3EEEvPKfPKhPhS4_iii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi32ELi16ELi3EEEvPKfPKhPhS4_iii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 32 bytes cumulative stack size, 396 bytes cmem[0]
+ptxas info    : Compile time = 34.883 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi32ELi16ELi1EEEvPKfPKhPhS4_iii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi32ELi16ELi1EEEvPKfPKhPhS4_iii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 32 bytes cumulative stack size, 396 bytes cmem[0]
+ptxas info    : Compile time = 29.810 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi32ELi8ELi4EEEvPKfPKhPhS4_iii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi32ELi8ELi4EEEvPKfPKhPhS4_iii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 32 bytes cumulative stack size, 396 bytes cmem[0]
+ptxas info    : Compile time = 37.534 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi32ELi8ELi3EEEvPKfPKhPhS4_iii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi32ELi8ELi3EEEvPKfPKhPhS4_iii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 32 bytes cumulative stack size, 396 bytes cmem[0]
+ptxas info    : Compile time = 35.574 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi32ELi8ELi1EEEvPKfPKhPhS4_iii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084036gaussian_blur_vertical_shared_kernelILi32ELi8ELi1EEEvPKfPKhPhS4_iii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 32 bytes cumulative stack size, 396 bytes cmem[0]
+ptxas info    : Compile time = 29.820 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi32ELi8ELi4EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi32ELi8ELi4EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 30.420 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi32ELi8ELi3EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi32ELi8ELi3EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 28.582 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi32ELi8ELi1EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi32ELi8ELi1EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 20.538 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi32ELi16ELi4EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi32ELi16ELi4EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 30.405 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi32ELi16ELi3EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi32ELi16ELi3EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 28.762 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi32ELi16ELi1EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi32ELi16ELi1EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 21.694 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi16ELi16ELi4EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi16ELi16ELi4EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 32.830 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi16ELi16ELi3EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi16ELi16ELi3EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 28.651 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi16ELi16ELi1EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda56_GLOBAL__N__6653deaa_23_gaussian_blur_shared_cu_3d3d084038gaussian_blur_horizontal_shared_kernelILi16ELi16ELi1EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 20.277 ms
+

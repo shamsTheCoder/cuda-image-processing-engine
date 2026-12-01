@@ -1,0 +1,33 @@
+=== STEP 6: Compile (cmake --build build -j2) ===
+[  4%] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[  8%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/image_io.cpp.o
+[ 13%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/processor.cpp.o
+[ 17%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/grayscale.cpp.o
+[ 21%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/cuda_device.cu.o
+[ 26%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/cuda_ops.cu.o
+[ 30%] Linking CXX static library ../../../lib/libgtest.a
+[ 30%] Built target gtest
+[ 34%] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[ 39%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/grayscale.cu.o
+[ 43%] Linking CXX static library ../../../lib/libgtest_main.a
+[ 43%] Built target gtest_main
+[ 47%] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o
+[ 52%] Linking CXX static library libimgproc_engine.a
+[ 52%] Built target imgproc_engine
+[ 56%] Building CXX object CMakeFiles/imgproc_cli.dir/app/main.cpp.o
+[ 60%] Linking CXX static library ../../../lib/libgmock.a
+[ 60%] Built target gmock
+[ 65%] Building CXX object tests/CMakeFiles/test_foundation.dir/test_foundation.cpp.o
+[ 69%] Linking CXX executable app/imgproc_cli
+[ 69%] Built target imgproc_cli
+[ 73%] Building CXX object tests/CMakeFiles/test_cpu_ops.dir/test_cpu_ops.cpp.o
+[ 78%] Linking CXX executable test_cpu_ops
+[ 82%] Linking CXX executable test_foundation
+[ 82%] Built target test_cpu_ops
+[ 86%] Building CXX object tests/CMakeFiles/test_cuda_parity.dir/test_cuda_parity.cpp.o
+[ 86%] Built target test_foundation
+[ 91%] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o
+[ 95%] Linking CXX executable test_cuda_parity
+[ 95%] Built target test_cuda_parity
+[100%] Linking CXX static library ../../../lib/libgmock_main.a
+[100%] Built target gmock_main

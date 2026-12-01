@@ -1,0 +1,27 @@
+=== NCU sobel_opt_16x16 ===
+==PROF== Connected to process 5193 (/content/cuda_engine_phase10_3_3/build/app/imgproc_cli)
+==PROF== Profiling "sobel_baseline_kernel": 0%....50%....100% - 33 passes
+GPU Timings (ms): H2D=0.542976, Kernel=7649.86, D2H=0.173056, Total=7886.01
+==PROF== Disconnected from process 5193
+==PROF== Report: /content/phase10_3_3_results/ncu_sobel_opt_16x16_1080p.ncu-rep
+
+=== NCU sobel_shared_16x16 ===
+==PROF== Connected to process 5372 (/content/cuda_engine_phase10_3_3/build/app/imgproc_cli)
+==PROF== Profiling "sobel_shared_kernel": 0%....50%....100% - 33 passes
+GPU Timings (ms): H2D=0.538304, Kernel=8077.76, D2H=0.169728, Total=8311.06
+==PROF== Disconnected from process 5372
+==PROF== Report: /content/phase10_3_3_results/ncu_sobel_shared_16x16_1080p.ncu-rep
+
+=== NCU sobel_shared_32x8 ===
+==PROF== Connected to process 5551 (/content/cuda_engine_phase10_3_3/build/app/imgproc_cli)
+==PROF== Profiling "sobel_shared_kernel": 0%....50%....100% - 33 passes
+GPU Timings (ms): H2D=0.537696, Kernel=7881.89, D2H=0.165984, Total=8112.46
+==PROF== Disconnected from process 5551
+==PROF== Report: /content/phase10_3_3_results/ncu_sobel_shared_32x8_1080p.ncu-rep
+
+=== NCU sobel_shared_32x16 ===
+==PROF== Connected to process 5737 (/content/cuda_engine_phase10_3_3/build/app/imgproc_cli)
+==PROF== Profiling "sobel_shared_kernel": 0%....50%....100% - 33 passes
+GPU Timings (ms): H2D=0.545056, Kernel=7325.37, D2H=0.169472, Total=7565.35
+==PROF== Disconnected from process 5737
+==PROF== Report: /content/phase10_3_3_results/ncu_sobel_shared_32x16_1080p.ncu-rep

@@ -1,0 +1,15 @@
+
+=== STEP 8: CLI --list-backends ===
+Available Backends:
+  - cpu           : available
+  - cuda-baseline : available
+  - cuda-opt      : available
+
+CUDA Support Compiled: yes
+Detected CUDA Devices (1):
+  [0] Tesla T4 | CC 7.5 | SMs: 40 | VRAM: 14.5632 GiB
+
+=== STEP 8b: Create sample input and run CUDA baseline grayscale ===
+GPU Timings (ms): H2D=0.317024, Kernel=0.111808, D2H=0.159872, Total=0.953954
+Output file size (bytes): 5024
+Output image shape: (480, 640) dtype: uint8

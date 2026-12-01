@@ -1,0 +1,32 @@
+$ /tmp/cuda_engine_src/build/tests/test_resize
+
+Running main() from /tmp/cuda_engine_src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 8 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 5 tests from CpuResizeTest
+[ RUN      ] CpuResizeTest.IdentityResizingPreservesPixelsAcrossAllModesAndChannels
+[       OK ] CpuResizeTest.IdentityResizingPreservesPixelsAcrossAllModesAndChannels (0 ms)
+[ RUN      ] CpuResizeTest.VerifiesAnalyticalNearestBilinearAndBicubicCases
+[       OK ] CpuResizeTest.VerifiesAnalyticalNearestBilinearAndBicubicCases (0 ms)
+[ RUN      ] CpuResizeTest.PreservesConstantsLinearRampsTinyImagesAndAlphaModes
+[       OK ] CpuResizeTest.PreservesConstantsLinearRampsTinyImagesAndAlphaModes (3 ms)
+[ RUN      ] CpuResizeTest.HandlesAliasingMixedAspectUpscaleDownscaleAndRejectsInvalidInputs
+[       OK ] CpuResizeTest.HandlesAliasingMixedAspectUpscaleDownscaleAndRejectsInvalidInputs (158 ms)
+[ RUN      ] CpuResizeTest.SupportsProcessImageBenchmarkAndCsvExport
+[       OK ] CpuResizeTest.SupportsProcessImageBenchmarkAndCsvExport (18 ms)
+[----------] 5 tests from CpuResizeTest (181 ms total)
+
+[----------] 3 tests from CudaResizeParityTest
+[ RUN      ] CudaResizeParityTest.MatchesCpuAcrossModesChannelsScalingDirectionsAndEdgeSizes
+[       OK ] CudaResizeParityTest.MatchesCpuAcrossModesChannelsScalingDirectionsAndEdgeSizes (3905 ms)
+[ RUN      ] CudaResizeParityTest.ReusesExecutionContextAndHandlesErrorPathsSafely
+[       OK ] CudaResizeParityTest.ReusesExecutionContextAndHandlesErrorPathsSafely (88 ms)
+[ RUN      ] CudaResizeParityTest.RunsBenchmarksAcrossModesAndPinnedSettingsWhenAvailable
+[       OK ] CudaResizeParityTest.RunsBenchmarksAcrossModesAndPinnedSettingsWhenAvailable (39 ms)
+[----------] 3 tests from CudaResizeParityTest (4033 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 2 test suites ran. (4215 ms total)
+[  PASSED  ] 8 tests.
+
+[exit_code=0]

@@ -1,0 +1,20 @@
+$ ./build/tests/test_cuda_parity --gtest_filter="CudaPipelineTest.*"
+
+Running main() from /tmp/cuda_engine_src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = CudaPipelineTest.*
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from CudaPipelineTest
+[ RUN      ] CudaPipelineTest.MatchesSequentialCpuAndCudaAcrossConfigsAndDimensions
+[       OK ] CudaPipelineTest.MatchesSequentialCpuAndCudaAcrossConfigsAndDimensions (576 ms)
+[ RUN      ] CudaPipelineTest.SupportsBgraAndGrayscalePreservingAlphaAndEdgeDims
+[       OK ] CudaPipelineTest.SupportsBgraAndGrayscalePreservingAlphaAndEdgeDims (216 ms)
+[ RUN      ] CudaPipelineTest.ReusesBuffersWithoutIntermediateAllocAndHandlesResetAndErrors
+[       OK ] CudaPipelineTest.ReusesBuffersWithoutIntermediateAllocAndHandlesResetAndErrors (338 ms)
+[----------] 3 tests from CudaPipelineTest (1131 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (1131 ms total)
+[  PASSED  ] 3 tests.
+
+[exit_code=0]

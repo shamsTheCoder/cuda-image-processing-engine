@@ -1,0 +1,8 @@
+=== Verify CLI Execution ===
+--- Regression: Grayscale, Brightness/Contrast, Gaussian Blur ---
+GPU Timings (ms): H2D=0.2896, Kernel=0.157888, D2H=0.1072, Total=0.828187
+GPU Timings (ms): H2D=0.348, Kernel=0.127008, D2H=0.278688, Total=1.02422
+GPU Timings (ms): H2D=0.297248, Kernel=0.28912, D2H=0.301952, Total=1.23514
+--- Sharpen CPU vs CUDA (amount=1.5, kernel=5, sigma=1.0) ---
+GPU Timings (ms): H2D=0.345024, Kernel=0.253952, D2H=0.30032, Total=1.16156
+CLI Sharpen (amount=1.5, k=5, sigma=1.0) CPU vs CUDA: shape=(480, 640, 3), max_diff=0, diff_pixels=0

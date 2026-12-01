@@ -1,0 +1,59 @@
+$ ./build/app/benchmark_runner --op scan --backend all --counts 65536,1048576,16777216 --warmup 3 --iterations 10 --csv '/kaggle/working/kaggle_verification/benchmarks/bench_scan_t4.csv'
+
+[scan | cpu | N=65536] (warmup=3, iters=10)
+  Throughput: 95.01 Melem/s, Effective Bandwidth=0.7601 GB/s
+  End-to-End (ms): min=0.6768, max=0.8674, avg=0.7047, median=0.6898, stddev=0.0576
+  CPU Execution (ms): median=0.6898, avg=0.7047
+[scan | cuda-scan-baseline | N=65536] (warmup=3, iters=10)
+  Throughput: 92.85 Melem/s, Effective Bandwidth=0.7428 GB/s
+  End-to-End (ms): min=0.6934, max=0.7227, avg=0.7061, median=0.7058, stddev=0.0089
+  CUDA Breakdown (median ms): H2D=0.0866, Kernel=0.0324, D2H=0.1049, CUDA Total=0.6952
+  Kernel-Only (ms): min=0.0313, max=0.0332, avg=0.0323, median=0.0324, stddev=0.0006
+[scan | cuda-scan-opt | N=65536] (warmup=3, iters=10)
+  Throughput: 422.24 Melem/s, Effective Bandwidth=3.3779 GB/s
+  End-to-End (ms): min=0.1435, max=0.1594, avg=0.1537, median=0.1552, stddev=0.0049
+  CUDA Breakdown (median ms): H2D=0.0308, Kernel=0.0283, D2H=0.0421, CUDA Total=0.1520
+  Kernel-Only (ms): min=0.0244, max=0.0302, avg=0.0280, median=0.0283, stddev=0.0018
+  Comparison (N=65536, cuda-scan-baseline): CPU/GPU E2E Speedup=0.98x
+  Comparison (N=65536, cuda-scan-opt): CPU/GPU E2E Speedup=4.44x
+  cuda-scan-opt vs cuda-scan-baseline (N=65536): E2E=4.55x, CUDA Total=4.57x, Kernel=1.14x
+
+[scan | cpu | N=1048576] (warmup=3, iters=10)
+  Throughput: 91.13 Melem/s, Effective Bandwidth=0.7290 GB/s
+  End-to-End (ms): min=11.2634, max=14.4164, avg=11.8241, median=11.5068, stddev=0.9414
+  CPU Execution (ms): median=11.5068, avg=11.8241
+[scan | cuda-scan-baseline | N=1048576] (warmup=3, iters=10)
+  Throughput: 150.76 Melem/s, Effective Bandwidth=1.2060 GB/s
+  End-to-End (ms): min=6.6838, max=9.6956, avg=7.4773, median=6.9555, stddev=1.1506
+  CUDA Breakdown (median ms): H2D=0.9527, Kernel=0.2246, D2H=0.8918, CUDA Total=6.8790
+  Kernel-Only (ms): min=0.2240, max=0.2382, avg=0.2262, median=0.2246, stddev=0.0043
+[scan | cuda-scan-opt | N=1048576] (warmup=3, iters=10)
+  Throughput: 584.86 Melem/s, Effective Bandwidth=4.6788 GB/s
+  End-to-End (ms): min=1.7387, max=1.8739, avg=1.7972, median=1.7929, stddev=0.0478
+  CUDA Breakdown (median ms): H2D=0.4190, Kernel=0.1565, D2H=0.4110, CUDA Total=1.7853
+  Kernel-Only (ms): min=0.1529, max=0.1582, avg=0.1562, median=0.1565, stddev=0.0017
+  Comparison (N=1048576, cuda-scan-baseline): CPU/GPU E2E Speedup=1.65x
+  Comparison (N=1048576, cuda-scan-opt): CPU/GPU E2E Speedup=6.42x
+  cuda-scan-opt vs cuda-scan-baseline (N=1048576): E2E=3.88x, CUDA Total=3.85x, Kernel=1.43x
+
+[scan | cpu | N=16777216] (warmup=3, iters=10)
+  Throughput: 71.07 Melem/s, Effective Bandwidth=0.5685 GB/s
+  End-to-End (ms): min=232.4365, max=265.5264, avg=239.7556, median=236.0765, stddev=10.2663
+  CPU Execution (ms): median=236.0765, avg=239.7556
+[scan | cuda-scan-baseline | N=16777216] (warmup=3, iters=10)
+  Throughput: 116.50 Melem/s, Effective Bandwidth=0.9320 GB/s
+  End-to-End (ms): min=141.9143, max=144.9612, avg=143.8678, median=144.0163, stddev=0.8487
+  CUDA Breakdown (median ms): H2D=15.6231, Kernel=3.6005, D2H=14.7567, CUDA Total=139.2572
+  Kernel-Only (ms): min=3.5960, max=3.6053, avg=3.6007, median=3.6005, stddev=0.0034
+[scan | cuda-scan-opt | N=16777216] (warmup=3, iters=10)
+  Throughput: 414.83 Melem/s, Effective Bandwidth=3.3186 GB/s
+  End-to-End (ms): min=40.1273, max=40.7983, avg=40.4711, median=40.4437, stddev=0.2278
+  CUDA Breakdown (median ms): H2D=6.1782, Kernel=2.3977, D2H=5.2638, CUDA Total=40.4231
+  Kernel-Only (ms): min=2.3937, max=2.4028, avg=2.3980, median=2.3977, stddev=0.0030
+  Comparison (N=16777216, cuda-scan-baseline): CPU/GPU E2E Speedup=1.64x
+  Comparison (N=16777216, cuda-scan-opt): CPU/GPU E2E Speedup=5.84x
+  cuda-scan-opt vs cuda-scan-baseline (N=16777216): E2E=3.56x, CUDA Total=3.44x, Kernel=1.50x
+
+Exported 9 scan benchmark row(s) to /kaggle/working/kaggle_verification/benchmarks/bench_scan_t4.csv
+
+[exit_code=0]

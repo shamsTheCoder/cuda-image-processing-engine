@@ -1,0 +1,76 @@
+$ /tmp/cuda_engine_src/build/tests/test_cpu_ops
+
+Running main() from /tmp/cuda_engine_src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 24 tests from 6 test suites.
+[----------] Global test environment set-up.
+[----------] 6 tests from CpuGrayscaleTest
+[ RUN      ] CpuGrayscaleTest.ConvertsPurePrimaryColorsWithBt601BgrOrder
+[       OK ] CpuGrayscaleTest.ConvertsPurePrimaryColorsWithBt601BgrOrder (0 ms)
+[ RUN      ] CpuGrayscaleTest.HandlesSinglePixelImage
+[       OK ] CpuGrayscaleTest.HandlesSinglePixelImage (0 ms)
+[ RUN      ] CpuGrayscaleTest.HandlesOddDimensionsWithVaryingPixels
+[       OK ] CpuGrayscaleTest.HandlesOddDimensionsWithVaryingPixels (0 ms)
+[ RUN      ] CpuGrayscaleTest.PassesThroughSingleChannelImageUnchanged
+[       OK ] CpuGrayscaleTest.PassesThroughSingleChannelImageUnchanged (0 ms)
+[ RUN      ] CpuGrayscaleTest.PreservesAlphaChannelOnFourChannelInput
+[       OK ] CpuGrayscaleTest.PreservesAlphaChannelOnFourChannelInput (0 ms)
+[ RUN      ] CpuGrayscaleTest.RejectsInvalidInputsCleanly
+[       OK ] CpuGrayscaleTest.RejectsInvalidInputsCleanly (0 ms)
+[----------] 6 tests from CpuGrayscaleTest (0 ms total)
+
+[----------] 5 tests from CpuBrightnessContrastTest
+[ RUN      ] CpuBrightnessContrastTest.IdentityWithZeroBrightnessAndNeutralContrast
+[       OK ] CpuBrightnessContrastTest.IdentityWithZeroBrightnessAndNeutralContrast (0 ms)
+[ RUN      ] CpuBrightnessContrastTest.AppliesPositiveAndNegativeBrightnessAndClamps
+[       OK ] CpuBrightnessContrastTest.AppliesPositiveAndNegativeBrightnessAndClamps (0 ms)
+[ RUN      ] CpuBrightnessContrastTest.AppliesIncreasedAndReducedContrast
+[       OK ] CpuBrightnessContrastTest.AppliesIncreasedAndReducedContrast (0 ms)
+[ RUN      ] CpuBrightnessContrastTest.PreservesAlphaAndHandlesSingleAndOddImages
+[       OK ] CpuBrightnessContrastTest.PreservesAlphaAndHandlesSingleAndOddImages (0 ms)
+[ RUN      ] CpuBrightnessContrastTest.RejectsInvalidInputsAndParameters
+[       OK ] CpuBrightnessContrastTest.RejectsInvalidInputsAndParameters (0 ms)
+[----------] 5 tests from CpuBrightnessContrastTest (0 ms total)
+
+[----------] 5 tests from CpuGaussianBlurTest
+[ RUN      ] CpuGaussianBlurTest.GeneratesNormalizedWeightsForSupportedKernelSizes
+[       OK ] CpuGaussianBlurTest.GeneratesNormalizedWeightsForSupportedKernelSizes (0 ms)
+[ RUN      ] CpuGaussianBlurTest.BlursImpulseWithThreeFiveAndSevenKernelsAndSigmaVariations
+[       OK ] CpuGaussianBlurTest.BlursImpulseWithThreeFiveAndSevenKernelsAndSigmaVariations (0 ms)
+[ RUN      ] CpuGaussianBlurTest.HandlesSinglePixelSmallerThanKernelOddDimsAndBoundaries
+[       OK ] CpuGaussianBlurTest.HandlesSinglePixelSmallerThanKernelOddDimsAndBoundaries (0 ms)
+[ RUN      ] CpuGaussianBlurTest.SupportsBgrAndPreservesAlphaOnBgra
+[       OK ] CpuGaussianBlurTest.SupportsBgrAndPreservesAlphaOnBgra (0 ms)
+[ RUN      ] CpuGaussianBlurTest.RejectsInvalidKernelSizesSigmaAndInputs
+[       OK ] CpuGaussianBlurTest.RejectsInvalidKernelSizesSigmaAndInputs (0 ms)
+[----------] 5 tests from CpuGaussianBlurTest (0 ms total)
+
+[----------] 4 tests from CpuSharpenTest
+[ RUN      ] CpuSharpenTest.ZeroAmountLeavesImageUnchangedAndPreservesInputImmutability
+[       OK ] CpuSharpenTest.ZeroAmountLeavesImageUnchangedAndPreservesInputImmutability (0 ms)
+[ RUN      ] CpuSharpenTest.ConstantSinglePixelAndOddDimensionsStayConsistent
+[       OK ] CpuSharpenTest.ConstantSinglePixelAndOddDimensionsStayConsistent (0 ms)
+[ RUN      ] CpuSharpenTest.DefaultAndStrongerAmountsAmplifyEdgesAndClamp
+[       OK ] CpuSharpenTest.DefaultAndStrongerAmountsAmplifyEdgesAndClamp (0 ms)
+[ RUN      ] CpuSharpenTest.PreservesAlphaOnFourChannelBgraAndRejectsInvalidParams
+[       OK ] CpuSharpenTest.PreservesAlphaOnFourChannelBgraAndRejectsInvalidParams (0 ms)
+[----------] 4 tests from CpuSharpenTest (0 ms total)
+
+[----------] 3 tests from CpuSobelTest
+[ RUN      ] CpuSobelTest.ConstantAndSinglePixelImagesProduceZeros
+[       OK ] CpuSobelTest.ConstantAndSinglePixelImagesProduceZeros (0 ms)
+[ RUN      ] CpuSobelTest.DetectsVerticalHorizontalAndDiagonalEdgesWithClamping
+[       OK ] CpuSobelTest.DetectsVerticalHorizontalAndDiagonalEdgesWithClamping (0 ms)
+[ RUN      ] CpuSobelTest.SupportsBgrBgraDegenerateStripsAndPreservesInput
+[       OK ] CpuSobelTest.SupportsBgrBgraDegenerateStripsAndPreservesInput (0 ms)
+[----------] 3 tests from CpuSobelTest (0 ms total)
+
+[----------] 1 test from CpuPipelineTest
+[ RUN      ] CpuPipelineTest.GrayscaleBrightnessContrastMatchesSequentialAndPreservesQuantization
+[       OK ] CpuPipelineTest.GrayscaleBrightnessContrastMatchesSequentialAndPreservesQuantization (0 ms)
+[----------] 1 test from CpuPipelineTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 24 tests from 6 test suites ran. (1 ms total)
+[  PASSED  ] 24 tests.
+
+[exit_code=0]

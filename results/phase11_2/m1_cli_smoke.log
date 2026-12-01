@@ -1,0 +1,29 @@
+Available Backends:
+  - cpu           : available
+  - cuda-baseline : unavailable
+  - cuda-opt      : unavailable
+  - cuda-sep      : unavailable
+  - cuda-shared       : unavailable
+  - cuda-sobel-shared : unavailable
+  - cuda-sharp-opt    : unavailable
+  - cuda-pipeline     : unavailable
+  - cuda-matmul-opt   : unavailable
+
+CUDA Support Compiled: no
+CUDA Device Status   : [BackendUnavailable] CUDA backend is disabled in this build (ENABLE_CUDA=OFF). Compile on an NVIDIA CUDA environment with -DENABLE_CUDA=ON.
+Matrix Multiplication Result (cpu):
+  Shape     : 128x256 * 256x64 -> 128x64
+  C[0][0]   : -23.9688
+  C[last]   : -4.2188
+  Host Time : 2.5466 ms
+  CPU Verify: max_abs_diff=0.0000 (tol=0.0256) -> PASS
+Matrix Multiplication Result (cpu):
+  Shape     : 64x64 * 64x64 -> 64x64
+  C[0][0]   : -6.5156
+  C[last]   : -5.2812
+  Host Time : 0.3327 ms
+Parallel Reduction Result (cpu):
+  Count  : 1025
+  Sum    : 13073.2500
+  Average: 12.7544
+CLI regression checks passed

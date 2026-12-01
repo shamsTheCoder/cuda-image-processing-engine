@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-label="Tesla T4 End-to-End CPU vs Optimized CUDA Speedup">
+<style>
+  .bg { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1; }
+  .panel { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 1; }
+  .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 17px; font-weight: 700; fill: #0f172a; }
+  .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+  .panel-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #1e293b; }
+  .axis-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; fill: #334155; font-weight: 600; }
+  .tick { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10px; fill: #64748b; }
+  .val { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 9.5px; font-weight: 600; fill: #0f172a; }
+  .legend { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; fill: #334155; }
+  .note { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10px; fill: #475569; }
+  .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; }
+  .axis { stroke: #94a3b8; stroke-width: 1.2; }
+</style>
+<rect class="bg" x="0.5" y="0.5" width="959" height="519" rx="10"/>
+
+<text class="title" x="28" y="32">End-to-End Speedup: Single-Thread C++ CPU vs. Fastest CUDA Backend (Tesla T4)</text>
+<text class="subtitle" x="28" y="51">Full process_image() wall-clock median_ms including H2D/D2H transfers &amp; host staging | 3-ch BGR | warmup=3, iter=10 | Log10 scale</text>
+<rect x="28" y="64" width="11" height="11" rx="2" fill="#2563eb"/>
+<text class="legend" x="44" y="73.5">Grayscale (cuda-opt)</text>
+<rect x="182.0" y="64" width="11" height="11" rx="2" fill="#0891b2"/>
+<text class="legend" x="198.0" y="73.5">Brightness/Contrast (cuda-opt)</text>
+<rect x="396.0" y="64" width="11" height="11" rx="2" fill="#16a34a"/>
+<text class="legend" x="412.0" y="73.5">Sobel 3x3 (cuda-sobel-shared)</text>
+<rect x="604.0" y="64" width="11" height="11" rx="2" fill="#7c3aed"/>
+<text class="legend" x="620.0" y="73.5">Gaussian k=7 (cuda-shared)</text>
+<rect x="28" y="82" width="11" height="11" rx="2" fill="#ea580c"/>
+<text class="legend" x="44" y="91.5">Sharpen k=7 (cuda-sharp-opt)</text>
+<rect class="panel" x="85" y="110" width="845" height="358" rx="6"/>
+<line class="grid" x1="85" y1="468.0" x2="930" y2="468.0"/>
+<text class="tick" x="77" y="471.5" text-anchor="end">10x</text>
+<line class="grid" x1="85" y1="422.7" x2="930" y2="422.7"/>
+<text class="tick" x="77" y="426.2" text-anchor="end">20x</text>
+<line class="grid" x1="85" y1="362.7" x2="930" y2="362.7"/>
+<text class="tick" x="77" y="366.2" text-anchor="end">50x</text>
+<line class="grid" x1="85" y1="317.4" x2="930" y2="317.4"/>
+<text class="tick" x="77" y="320.9" text-anchor="end">100x</text>
+<line class="grid" x1="85" y1="272.0" x2="930" y2="272.0"/>
+<text class="tick" x="77" y="275.5" text-anchor="end">200x</text>
+<line class="grid" x1="85" y1="212.1" x2="930" y2="212.1"/>
+<text class="tick" x="77" y="215.6" text-anchor="end">500x</text>
+<line class="grid" x1="85" y1="166.7" x2="930" y2="166.7"/>
+<text class="tick" x="77" y="170.2" text-anchor="end">1000x</text>
+<line class="axis" x1="85" y1="110" x2="85" y2="468"/>
+<line class="axis" x1="85" y1="468" x2="930" y2="468"/>
+<text class="axis-label" transform="rotate(-90 22 289.0)" x="22" y="289.0" text-anchor="middle">End-to-End Speedup (CPU / CUDA median_ms, log scale)</text>
+<text class="axis-label" x="190.6" y="486" text-anchor="middle">640x480</text>
+<rect x="109.1" y="378.4" width="27" height="89.6" rx="3" fill="#2563eb"/>
+<text class="val" x="122.6" y="373.4" text-anchor="middle">39.3x</text>
+<rect x="143.1" y="344.4" width="27" height="123.6" rx="3" fill="#0891b2"/>
+<text class="val" x="156.6" y="339.4" text-anchor="middle">66.2x</text>
+<rect x="177.1" y="229.1" width="27" height="238.9" rx="3" fill="#16a34a"/>
+<text class="val" x="190.6" y="224.1" text-anchor="middle">385x</text>
+<rect x="211.1" y="173.5" width="27" height="294.5" rx="3" fill="#7c3aed"/>
+<text class="val" x="224.6" y="168.5" text-anchor="middle">901x</text>
+<rect x="245.1" y="174.4" width="27" height="293.6" rx="3" fill="#ea580c"/>
+<text class="val" x="258.6" y="169.4" text-anchor="middle">890x</text>
+<text class="axis-label" x="401.9" y="486" text-anchor="middle">1280x720</text>
+<rect x="320.4" y="372.7" width="27" height="95.3" rx="3" fill="#2563eb"/>
+<text class="val" x="333.9" y="367.7" text-anchor="middle">42.9x</text>
+<rect x="354.4" y="341.1" width="27" height="126.9" rx="3" fill="#0891b2"/>
+<text class="val" x="367.9" y="336.1" text-anchor="middle">69.6x</text>
+<rect x="388.4" y="221.4" width="27" height="246.6" rx="3" fill="#16a34a"/>
+<text class="val" x="401.9" y="216.4" text-anchor="middle">433x</text>
+<rect x="422.4" y="171.6" width="27" height="296.4" rx="3" fill="#7c3aed"/>
+<text class="val" x="435.9" y="166.6" text-anchor="middle">928x</text>
+<rect x="456.4" y="169.5" width="27" height="298.5" rx="3" fill="#ea580c"/>
+<text class="val" x="469.9" y="164.5" text-anchor="middle">959x</text>
+<text class="axis-label" x="613.1" y="486" text-anchor="middle">1920x1080</text>
+<rect x="531.6" y="372.0" width="27" height="96.0" rx="3" fill="#2563eb"/>
+<text class="val" x="545.1" y="367.0" text-anchor="middle">43.4x</text>
+<rect x="565.6" y="344.2" width="27" height="123.8" rx="3" fill="#0891b2"/>
+<text class="val" x="579.1" y="339.2" text-anchor="middle">66.4x</text>
+<rect x="599.6" y="244.6" width="27" height="223.4" rx="3" fill="#16a34a"/>
+<text class="val" x="613.1" y="239.6" text-anchor="middle">304x</text>
+<rect x="633.6" y="163.1" width="27" height="304.9" rx="3" fill="#7c3aed"/>
+<text class="val" x="647.1" y="158.1" text-anchor="middle">1057x</text>
+<rect x="667.6" y="163.1" width="27" height="304.9" rx="3" fill="#ea580c"/>
+<text class="val" x="681.1" y="158.1" text-anchor="middle">1057x</text>
+<text class="axis-label" x="824.4" y="486" text-anchor="middle">3840x2160</text>
+<rect x="742.9" y="394.1" width="27" height="73.9" rx="3" fill="#2563eb"/>
+<text class="val" x="756.4" y="389.1" text-anchor="middle">30.9x</text>
+<rect x="776.9" y="366.4" width="27" height="101.6" rx="3" fill="#0891b2"/>
+<text class="val" x="790.4" y="361.4" text-anchor="middle">47.2x</text>
+<rect x="810.9" y="249.5" width="27" height="218.5" rx="3" fill="#16a34a"/>
+<text class="val" x="824.4" y="244.5" text-anchor="middle">282x</text>
+<rect x="844.9" y="173.5" width="27" height="294.5" rx="3" fill="#7c3aed"/>
+<text class="val" x="858.4" y="168.5" text-anchor="middle">902x</text>
+<rect x="878.9" y="176.3" width="27" height="291.7" rx="3" fill="#ea580c"/>
+<text class="val" x="892.4" y="171.3" text-anchor="middle">864x</text>
+<text class="note" x="28" y="506">Sources: Tesla T4 CSVs in results/ (phase10_2, phase10_3_2 gaussian_k7, phase10_3_3 sobel, phase10_3_4 sharpen_k7)</text>
+</svg>

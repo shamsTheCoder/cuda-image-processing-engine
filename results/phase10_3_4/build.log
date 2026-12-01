@@ -1,0 +1,55 @@
+[  2%] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[  4%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/benchmark.cpp.o
+[  6%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/filter_kernels.cpp.o
+[  9%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/image_io.cpp.o
+[ 11%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/processor.cpp.o
+[ 13%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/brightness_contrast.cpp.o
+[ 16%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/gaussian_blur.cpp.o
+[ 18%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/grayscale.cpp.o
+[ 20%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/sharpen.cpp.o
+[ 23%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/sobel.cpp.o
+[ 25%] Linking CXX static library ../../../lib/libgtest.a
+[ 25%] Built target gtest
+[ 27%] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[ 30%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/cuda_device.cu.o
+[ 32%] Linking CXX static library ../../../lib/libgtest_main.a
+[ 32%] Built target gtest_main
+[ 34%] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o
+[ 37%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/cuda_ops.cu.o
+[ 39%] Linking CXX static library ../../../lib/libgmock.a
+[ 39%] Built target gmock
+[ 41%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/brightness_contrast.cu.o
+[ 44%] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o
+[ 46%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/gaussian_blur.cu.o
+[ 48%] Linking CXX static library ../../../lib/libgmock_main.a
+[ 48%] Built target gmock_main
+[ 51%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/gaussian_blur_separable.cu.o
+[ 53%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/gaussian_blur_shared.cu.o
+[ 55%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/grayscale.cu.o
+[ 58%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/sharpen.cu.o
+[ 60%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/sharpen_opt.cu.o
+[ 62%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/sobel.cu.o
+[ 65%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/sobel_shared.cu.o
+[ 67%] Linking CXX static library libimgproc_engine.a
+[ 67%] Built target imgproc_engine
+[ 69%] Building CXX object CMakeFiles/imgproc_cli.dir/app/main.cpp.o
+[ 72%] Building CXX object CMakeFiles/benchmark_runner.dir/app/benchmark_main.cpp.o
+[ 74%] Linking CXX executable app/imgproc_cli
+[ 76%] Linking CXX executable app/benchmark_runner
+[ 76%] Built target imgproc_cli
+[ 79%] Building CXX object tests/CMakeFiles/test_foundation.dir/test_foundation.cpp.o
+[ 79%] Built target benchmark_runner
+[ 81%] Building CXX object tests/CMakeFiles/test_cpu_ops.dir/test_cpu_ops.cpp.o
+[ 83%] Linking CXX executable test_foundation
+[ 86%] Linking CXX executable test_cpu_ops
+[ 86%] Built target test_cpu_ops
+[ 88%] Building CXX object tests/CMakeFiles/test_cuda_parity.dir/test_cuda_parity.cpp.o
+[ 88%] Built target test_foundation
+[ 90%] Building CXX object tests/CMakeFiles/test_benchmark.dir/test_benchmark.cpp.o
+[ 93%] Linking CXX executable test_benchmark
+[ 93%] Built target test_benchmark
+[ 95%] Building CUDA object tests/CMakeFiles/test_cuda_memory.dir/test_cuda_memory.cu.o
+[ 97%] Linking CXX executable test_cuda_parity
+[ 97%] Built target test_cuda_parity
+[100%] Linking CXX executable test_cuda_memory
+[100%] Built target test_cuda_memory

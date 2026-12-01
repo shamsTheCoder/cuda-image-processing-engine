@@ -1,0 +1,64 @@
+=== Cold First Call (fresh process, warmup=0, iterations=1) at 1920x1080 ===
+$ ./build/app/benchmark_runner --op grayscale --backend cuda-baseline  --warmup 0 --iterations 1 --sizes 1920x1080 
+[grayscale | cuda-baseline | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=162.6177, max=162.6177, avg=162.6177, median=162.6177, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=1.5612, Kernel=0.1988, D2H=0.6082, CUDA Total=2.8264
+  Kernel-Only (ms): min=0.1988, max=0.1988, avg=0.1988, median=0.1988, stddev=0.0000
+
+
+$ ./build/app/benchmark_runner --op grayscale --backend cuda-opt  --warmup 0 --iterations 1 --sizes 1920x1080 
+[grayscale | cuda-opt | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=167.0768, max=167.0768, avg=167.0768, median=167.0768, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=0.5244, Kernel=0.1220, D2H=0.1695, CUDA Total=167.0714
+  Kernel-Only (ms): min=0.1220, max=0.1220, avg=0.1220, median=0.1220, stddev=0.0000
+
+
+$ ./build/app/benchmark_runner --op grayscale --backend cuda-opt --no-pinned --warmup 0 --iterations 1 --sizes 1920x1080 
+[grayscale | cuda-opt | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=146.2088, max=146.2088, avg=146.2088, median=146.2088, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=1.5143, Kernel=0.1444, D2H=0.4500, CUDA Total=146.2048
+  Kernel-Only (ms): min=0.1444, max=0.1444, avg=0.1444, median=0.1444, stddev=0.0000
+
+
+$ ./build/app/benchmark_runner --op gaussian-blur --backend cuda-baseline  --warmup 0 --iterations 1 --sizes 1920x1080 --kernel-size 5 --sigma 1.0
+[gaussian | cuda-baseline | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=155.0109, max=155.0109, avg=155.0109, median=155.0109, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=1.5791, Kernel=1.4172, D2H=1.4852, CUDA Total=5.2709
+  Kernel-Only (ms): min=1.4172, max=1.4172, avg=1.4172, median=1.4172, stddev=0.0000
+
+
+$ ./build/app/benchmark_runner --op gaussian-blur --backend cuda-opt  --warmup 0 --iterations 1 --sizes 1920x1080 --kernel-size 5 --sigma 1.0
+[gaussian | cuda-opt | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=152.8726, max=152.8726, avg=152.8726, median=152.8726, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=0.5229, Kernel=1.3572, D2H=0.4800, CUDA Total=152.8598
+  Kernel-Only (ms): min=1.3572, max=1.3572, avg=1.3572, median=1.3572, stddev=0.0000
+
+
+$ ./build/app/benchmark_runner --op gaussian-blur --backend cuda-opt --no-pinned --warmup 0 --iterations 1 --sizes 1920x1080 --kernel-size 5 --sigma 1.0
+[gaussian | cuda-opt | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=135.8191, max=135.8191, avg=135.8191, median=135.8191, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=1.4490, Kernel=1.1556, D2H=1.2069, CUDA Total=135.8089
+  Kernel-Only (ms): min=1.1556, max=1.1556, avg=1.1556, median=1.1556, stddev=0.0000
+
+
+$ ./build/app/benchmark_runner --op sobel --backend cuda-baseline  --warmup 0 --iterations 1 --sizes 1920x1080 
+[sobel | cuda-baseline | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=146.2046, max=146.2046, avg=146.2046, median=146.2046, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=1.6151, Kernel=0.2906, D2H=0.5579, CUDA Total=2.9855
+  Kernel-Only (ms): min=0.2906, max=0.2906, avg=0.2906, median=0.2906, stddev=0.0000
+
+
+$ ./build/app/benchmark_runner --op sobel --backend cuda-opt  --warmup 0 --iterations 1 --sizes 1920x1080 
+[sobel | cuda-opt | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=126.2358, max=126.2358, avg=126.2358, median=126.2358, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=0.5196, Kernel=0.2464, D2H=0.1649, CUDA Total=126.2294
+  Kernel-Only (ms): min=0.2464, max=0.2464, avg=0.2464, median=0.2464, stddev=0.0000
+
+
+$ ./build/app/benchmark_runner --op sobel --backend cuda-opt --no-pinned --warmup 0 --iterations 1 --sizes 1920x1080 
+[sobel | cuda-opt | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=123.3889, max=123.3889, avg=123.3889, median=123.3889, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=1.5192, Kernel=0.2215, D2H=0.4774, CUDA Total=123.3838
+  Kernel-Only (ms): min=0.2215, max=0.2215, avg=0.2215, median=0.2215, stddev=0.0000
+
+

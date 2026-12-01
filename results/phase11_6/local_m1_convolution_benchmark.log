@@ -1,0 +1,51 @@
+Note: CUDA backends unavailable here; running CPU only.
+
+[convolution | cpu | 320x240x3 | K=3x3 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=13.1076, max=13.2872, avg=13.1969, median=13.2012, stddev=0.0628
+  CPU Execution (ms): median=13.2012, avg=13.1969
+
+[convolution | cpu | 1920x1080x3 | K=3x3 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=355.3189, max=362.6029, avg=357.2801, median=357.0511, stddev=2.0187
+  CPU Execution (ms): median=357.0511, avg=357.2801
+
+[convolution | cpu | 3840x2160x3 | K=3x3 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=1428.5423, max=1527.8793, avg=1460.5189, median=1452.2958, stddev=30.8919
+  CPU Execution (ms): median=1452.2958, avg=1460.5189
+
+[convolution | cpu | 320x240x3 | K=5x5 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=31.3975, max=35.2650, avg=32.2842, median=31.6878, stddev=1.2116
+  CPU Execution (ms): median=31.6878, avg=32.2842
+
+[convolution | cpu | 1920x1080x3 | K=5x5 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=850.1682, max=921.9186, avg=870.0919, median=859.3198, stddev=23.6240
+  CPU Execution (ms): median=859.3198, avg=870.0919
+
+[convolution | cpu | 3840x2160x3 | K=5x5 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=3412.7306, max=3554.1599, avg=3462.4279, median=3446.5039, stddev=53.4839
+  CPU Execution (ms): median=3446.5039, avg=3462.4279
+
+[convolution | cpu | 320x240x3 | K=7x7 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=58.0412, max=58.5877, avg=58.3001, median=58.2736, stddev=0.1965
+  CPU Execution (ms): median=58.2736, avg=58.3001
+
+[convolution | cpu | 1920x1080x3 | K=7x7 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=1561.4519, max=1597.2262, avg=1571.4926, median=1568.7450, stddev=10.4149
+  CPU Execution (ms): median=1568.7450, avg=1571.4926
+
+[convolution | cpu | 3840x2160x3 | K=7x7 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=6200.4089, max=6264.3604, avg=6224.2224, median=6219.5797, stddev=18.9226
+  CPU Execution (ms): median=6219.5797, avg=6224.2224
+
+[convolution | cpu | 320x240x3 | K=3x5 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=19.9308, max=26.9213, avg=22.0140, median=20.2809, stddev=2.8757
+  CPU Execution (ms): median=20.2809, avg=22.0140
+
+[convolution | cpu | 1920x1080x3 | K=3x5 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=531.6447, max=547.6405, avg=538.1773, median=536.4064, stddev=4.7153
+  CPU Execution (ms): median=536.4064, avg=538.1773
+
+[convolution | cpu | 3840x2160x3 | K=3x5 | border=clamp] (warmup=3, iters=10)
+  End-to-End (ms): min=2127.5711, max=2164.5732, avg=2135.0308, median=2131.4275, stddev=11.0513
+  CPU Execution (ms): median=2131.4275, avg=2135.0308
+
+Exported 12 convolution benchmark row(s) to results/phase11_6/convolution_benchmarks_m1_cpu.csv

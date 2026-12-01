@@ -1,0 +1,63 @@
+=== NCU sep_k3 ===
+==PROF== Connected to process 11572 (/content/cuda_engine_phase10_3_2/build/app/imgproc_cli)
+==PROF== Profiling "gaussian_blur_horizontal_kernel": 0%....50%....100% - 33 passes
+==PROF== Profiling "gaussian_blur_vertical_kernel": 0%....50%....100% - 33 passes
+GPU Timings (ms): H2D=0.537184, Kernel=13171.1 (Horiz=7106.42, Vert=6064.7), D2H=0.48384, Total=13392.7
+==PROF== Disconnected from process 11572
+==PROF== Report: /content/phase10_3_2_results/ncu_sep_k3_1080p.ncu-rep
+
+=== NCU shared_32x8_k3 ===
+==PROF== Connected to process 11806 (/content/cuda_engine_phase10_3_2/build/app/imgproc_cli)
+==PROF== Profiling "gaussian_blur_horizontal_shared_kernel": 0%....50%....100% - 33 passes
+==PROF== Profiling "gaussian_blur_vertical_shared_kernel": 0%....50%....100% - 33 passes
+GPU Timings (ms): H2D=0.53808, Kernel=13673 (Horiz=7542.27, Vert=6130.69), D2H=0.480864, Total=13895
+==PROF== Disconnected from process 11806
+==PROF== Report: /content/phase10_3_2_results/ncu_shared_32x8_k3_1080p.ncu-rep
+
+=== NCU sep_k5 ===
+==PROF== Connected to process 12043 (/content/cuda_engine_phase10_3_2/build/app/imgproc_cli)
+==PROF== Profiling "gaussian_blur_horizontal_kernel": 0%....50%....100% - 33 passes
+==PROF== Profiling "gaussian_blur_vertical_kernel": 0%....50%....100% - 33 passes
+GPU Timings (ms): H2D=0.542528, Kernel=13477.8 (Horiz=7297.75, Vert=6180.05), D2H=0.485664, Total=13704.7
+==PROF== Disconnected from process 12043
+==PROF== Report: /content/phase10_3_2_results/ncu_sep_k5_1080p.ncu-rep
+
+=== NCU shared_32x8_k5 ===
+==PROF== Connected to process 12281 (/content/cuda_engine_phase10_3_2/build/app/imgproc_cli)
+==PROF== Profiling "gaussian_blur_horizontal_shared_kernel": 0%....50%....100% - 33 passes
+==PROF== Profiling "gaussian_blur_vertical_shared_kernel": 0%....50%....100% - 33 passes
+GPU Timings (ms): H2D=0.539392, Kernel=13362.4 (Horiz=7194.04, Vert=6168.32), D2H=0.48624, Total=13612.9
+==PROF== Disconnected from process 12281
+==PROF== Report: /content/phase10_3_2_results/ncu_shared_32x8_k5_1080p.ncu-rep
+
+=== NCU sep_k7 ===
+==PROF== Connected to process 12515 (/content/cuda_engine_phase10_3_2/build/app/imgproc_cli)
+==PROF== Profiling "gaussian_blur_horizontal_kernel": 0%....50%....100% - 33 passes
+==PROF== Profiling "gaussian_blur_vertical_kernel": 0%....50%....100% - 33 passes
+GPU Timings (ms): H2D=0.542144, Kernel=13586.7 (Horiz=7492.55, Vert=6094.16), D2H=0.486688, Total=13812.5
+==PROF== Disconnected from process 12515
+==PROF== Report: /content/phase10_3_2_results/ncu_sep_k7_1080p.ncu-rep
+
+=== NCU shared_32x8_k7 ===
+==PROF== Connected to process 12752 (/content/cuda_engine_phase10_3_2/build/app/imgproc_cli)
+==PROF== Profiling "gaussian_blur_horizontal_shared_kernel": 0%....50%....100% - 33 passes
+==PROF== Profiling "gaussian_blur_vertical_shared_kernel": 0%....50%....100% - 33 passes
+GPU Timings (ms): H2D=0.541472, Kernel=13753.3 (Horiz=7368.04, Vert=6385.28), D2H=0.483328, Total=13977.6
+==PROF== Disconnected from process 12752
+==PROF== Report: /content/phase10_3_2_results/ncu_shared_32x8_k7_1080p.ncu-rep
+
+=== NCU shared_16x16_k7 ===
+==PROF== Connected to process 12990 (/content/cuda_engine_phase10_3_2/build/app/imgproc_cli)
+==PROF== Profiling "gaussian_blur_horizontal_shared_kernel": 0%....50%....100% - 33 passes
+==PROF== Profiling "gaussian_blur_vertical_shared_kernel": 0%....50%....100% - 33 passes
+GPU Timings (ms): H2D=0.5416, Kernel=13381.5 (Horiz=7234.55, Vert=6146.98), D2H=0.483552, Total=13603.6
+==PROF== Disconnected from process 12990
+==PROF== Report: /content/phase10_3_2_results/ncu_shared_16x16_k7_1080p.ncu-rep
+
+=== NCU shared_32x16_k7 ===
+==PROF== Connected to process 13227 (/content/cuda_engine_phase10_3_2/build/app/imgproc_cli)
+==PROF== Profiling "gaussian_blur_horizontal_shared_kernel": 0%....50%....100% - 33 passes
+==PROF== Profiling "gaussian_blur_vertical_shared_kernel": 0%....50%....100% - 33 passes
+GPU Timings (ms): H2D=0.537536, Kernel=13347.3 (Horiz=7234.07, Vert=6113.21), D2H=0.485728, Total=13573
+==PROF== Disconnected from process 13227
+==PROF== Report: /content/phase10_3_2_results/ncu_shared_32x16_k7_1080p.ncu-rep

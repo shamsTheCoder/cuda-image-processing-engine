@@ -1,0 +1,53 @@
+=== NCU sharpen_opt_k5_1080p ===
+==PROF== Connected to process 15785 (/content/cuda_engine_phase10_3_4/build/app/imgproc_cli)
+==PROF== Profiling "sharpen_baseline_kernel" - 0: 0%....50%....100% - 19 passes
+GPU Timings (ms): H2D=0.537152, Kernel=4825.31, D2H=0.482432, Total=5050.55
+==PROF== Disconnected from process 15785
+==PROF== Report: /tmp/ncu_sharpen_opt_k5_1080p.ncu-rep
+
+=== NCU sharpen_opt_k7_1080p ===
+==PROF== Connected to process 15938 (/content/cuda_engine_phase10_3_4/build/app/imgproc_cli)
+==PROF== Profiling "sharpen_baseline_kernel" - 0: 0%....50%....100% - 19 passes
+GPU Timings (ms): H2D=0.542208, Kernel=4927.63, D2H=0.490112, Total=5155.85
+==PROF== Disconnected from process 15938
+==PROF== Report: /tmp/ncu_sharpen_opt_k7_1080p.ncu-rep
+
+=== NCU sharp_opt_32x8_k3_1080p ===
+==PROF== Connected to process 16091 (/content/cuda_engine_phase10_3_4/build/app/imgproc_cli)
+==PROF== Profiling "sharpen_horizontal_shared_ker..." - 0: 0%....50%....100% - 19 passes
+==PROF== Profiling "sharpen_vertical_fused_shared..." - 1: 0%....50%....100% - 19 passes
+GPU Timings (ms): H2D=0.544896, Kernel=7705.55 (Horiz=4361.46, Vert=3344.09), D2H=0.498816, Total=8113.86
+==PROF== Disconnected from process 16091
+==PROF== Report: /tmp/ncu_sharp_opt_32x8_k3_1080p.ncu-rep
+
+=== NCU sharp_opt_16x16_k5_1080p ===
+==PROF== Connected to process 16275 (/content/cuda_engine_phase10_3_4/build/app/imgproc_cli)
+==PROF== Profiling "sharpen_horizontal_shared_ker..." - 0: 0%....50%....100% - 19 passes
+==PROF== Profiling "sharpen_vertical_fused_shared..." - 1: 0%....50%....100% - 19 passes
+GPU Timings (ms): H2D=0.54256, Kernel=7800.74 (Horiz=4417.33, Vert=3383.41), D2H=0.492512, Total=8022.14
+==PROF== Disconnected from process 16275
+==PROF== Report: /tmp/ncu_sharp_opt_16x16_k5_1080p.ncu-rep
+
+=== NCU sharp_opt_32x8_k5_1080p ===
+==PROF== Connected to process 16459 (/content/cuda_engine_phase10_3_4/build/app/imgproc_cli)
+==PROF== Profiling "sharpen_horizontal_shared_ker..." - 0: 0%....50%....100% - 19 passes
+==PROF== Profiling "sharpen_vertical_fused_shared..." - 1: 0%....50%....100% - 19 passes
+GPU Timings (ms): H2D=0.540576, Kernel=8091.8 (Horiz=4658.88, Vert=3432.92), D2H=0.491168, Total=8317.74
+==PROF== Disconnected from process 16459
+==PROF== Report: /tmp/ncu_sharp_opt_32x8_k5_1080p.ncu-rep
+
+=== NCU sharp_opt_32x16_k5_1080p ===
+==PROF== Connected to process 16646 (/content/cuda_engine_phase10_3_4/build/app/imgproc_cli)
+==PROF== Profiling "sharpen_horizontal_shared_ker..." - 0: 0%....50%....100% - 19 passes
+==PROF== Profiling "sharpen_vertical_fused_shared..." - 1: 0%....50%....100% - 19 passes
+GPU Timings (ms): H2D=0.550272, Kernel=8104.18 (Horiz=4690.32, Vert=3413.86), D2H=0.48736, Total=8334.37
+==PROF== Disconnected from process 16646
+==PROF== Report: /tmp/ncu_sharp_opt_32x16_k5_1080p.ncu-rep
+
+=== NCU sharp_opt_32x8_k7_1080p ===
+==PROF== Connected to process 16830 (/content/cuda_engine_phase10_3_4/build/app/imgproc_cli)
+==PROF== Profiling "sharpen_horizontal_shared_ker..." - 0: 0%....50%....100% - 19 passes
+==PROF== Profiling "sharpen_vertical_fused_shared..." - 1: 0%....50%....100% - 19 passes
+GPU Timings (ms): H2D=0.551168, Kernel=7891.59 (Horiz=4345.71, Vert=3545.88), D2H=0.4976, Total=8118.88
+==PROF== Disconnected from process 16830
+==PROF== Report: /tmp/ncu_sharp_opt_32x8_k7_1080p.ncu-rep

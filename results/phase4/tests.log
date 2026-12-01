@@ -1,0 +1,133 @@
+
+=== STEP 7: Run CTest ===
+Internal ctest changing into directory: /content/cuda-image-processing-engine/build
+Test project /content/cuda-image-processing-engine/build
+      Start  1: ImageBufferTest.CreatesValidBufferAndComputesSizes
+ 1/21 Test  #1: ImageBufferTest.CreatesValidBufferAndComputesSizes .........................   Passed    0.08 sec
+      Start  2: ImageBufferTest.RejectsInvalidDimensionsAndChannels
+ 2/21 Test  #2: ImageBufferTest.RejectsInvalidDimensionsAndChannels ........................   Passed    0.08 sec
+      Start  3: ImageBufferTest.DetectsDataSizeMismatch
+ 3/21 Test  #3: ImageBufferTest.DetectsDataSizeMismatch ....................................   Passed    0.08 sec
+      Start  4: ImageIoTest.ConvertsNonContinuousOpenCvRoiCorrectly
+ 4/21 Test  #4: ImageIoTest.ConvertsNonContinuousOpenCvRoiCorrectly ........................   Passed    0.08 sec
+      Start  5: ImageIoTest.RejectsUnsupportedMatDepth
+ 5/21 Test  #5: ImageIoTest.RejectsUnsupportedMatDepth .....................................   Passed    0.11 sec
+      Start  6: ImageIoTest.SavesAndLoadsPngRoundTrip
+ 6/21 Test  #6: ImageIoTest.SavesAndLoadsPngRoundTrip ......................................   Passed    0.21 sec
+      Start  7: BackendDetectionTest.CpuIsAlwaysAvailableAndCudaMatchesBuildConfig
+ 7/21 Test  #7: BackendDetectionTest.CpuIsAlwaysAvailableAndCudaMatchesBuildConfig .........   Passed    0.26 sec
+      Start  8: ProcessorDispatchTest.ValidatesInputsAndHandlesUnimplementedOpsCleanly
+ 8/21 Test  #8: ProcessorDispatchTest.ValidatesInputsAndHandlesUnimplementedOpsCleanly .....   Passed    0.11 sec
+      Start  9: EnumParsingTest.ParsesValidStringsAndRejectsUnknown
+ 9/21 Test  #9: EnumParsingTest.ParsesValidStringsAndRejectsUnknown ........................   Passed    0.11 sec
+      Start 10: CpuGrayscaleTest.ConvertsPurePrimaryColorsWithBt601BgrOrder
+10/21 Test #10: CpuGrayscaleTest.ConvertsPurePrimaryColorsWithBt601BgrOrder ................   Passed    0.00 sec
+      Start 11: CpuGrayscaleTest.HandlesSinglePixelImage
+11/21 Test #11: CpuGrayscaleTest.HandlesSinglePixelImage ...................................   Passed    0.01 sec
+      Start 12: CpuGrayscaleTest.HandlesOddDimensionsWithVaryingPixels
+12/21 Test #12: CpuGrayscaleTest.HandlesOddDimensionsWithVaryingPixels .....................   Passed    0.00 sec
+      Start 13: CpuGrayscaleTest.PassesThroughSingleChannelImageUnchanged
+13/21 Test #13: CpuGrayscaleTest.PassesThroughSingleChannelImageUnchanged ..................   Passed    0.00 sec
+      Start 14: CpuGrayscaleTest.PreservesAlphaChannelOnFourChannelInput
+14/21 Test #14: CpuGrayscaleTest.PreservesAlphaChannelOnFourChannelInput ...................   Passed    0.00 sec
+      Start 15: CpuGrayscaleTest.RejectsInvalidInputsCleanly
+15/21 Test #15: CpuGrayscaleTest.RejectsInvalidInputsCleanly ...............................   Passed    0.00 sec
+      Start 16: CudaGrayscaleParityTest.PrimaryColorsMatchCpu
+16/21 Test #16: CudaGrayscaleParityTest.PrimaryColorsMatchCpu ..............................   Passed    0.44 sec
+      Start 17: CudaGrayscaleParityTest.SinglePixel1x1MatchesCpu
+17/21 Test #17: CudaGrayscaleParityTest.SinglePixel1x1MatchesCpu ...........................   Passed    0.34 sec
+      Start 18: CudaGrayscaleParityTest.OddDimensionsMatchCpu
+18/21 Test #18: CudaGrayscaleParityTest.OddDimensionsMatchCpu ..............................   Passed    0.33 sec
+      Start 19: CudaGrayscaleParityTest.LargerImageMatchesCpu
+19/21 Test #19: CudaGrayscaleParityTest.LargerImageMatchesCpu ..............................   Passed    0.65 sec
+      Start 20: CudaGrayscaleParityTest.TimingMetricsArePopulated
+20/21 Test #20: CudaGrayscaleParityTest.TimingMetricsArePopulated ..........................   Passed    0.30 sec
+      Start 21: CudaGrayscaleParityTest.RejectsUnsupportedChannelsAndInvalidInputCleanly
+21/21 Test #21: CudaGrayscaleParityTest.RejectsUnsupportedChannelsAndInvalidInputCleanly ...   Passed    0.07 sec
+
+100% tests passed, 0 tests failed out of 21
+
+Total Test time (real) =   3.32 sec
+
+=== STEP 7b: Direct GoogleTest verification (confirm CUDA parity tests are not skipped) ===
+Running main() from /content/cuda-image-processing-engine/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 9 tests from 5 test suites.
+[----------] Global test environment set-up.
+[----------] 3 tests from ImageBufferTest
+[ RUN      ] ImageBufferTest.CreatesValidBufferAndComputesSizes
+[       OK ] ImageBufferTest.CreatesValidBufferAndComputesSizes (0 ms)
+[ RUN      ] ImageBufferTest.RejectsInvalidDimensionsAndChannels
+[       OK ] ImageBufferTest.RejectsInvalidDimensionsAndChannels (0 ms)
+[ RUN      ] ImageBufferTest.DetectsDataSizeMismatch
+[       OK ] ImageBufferTest.DetectsDataSizeMismatch (0 ms)
+[----------] 3 tests from ImageBufferTest (0 ms total)
+
+[----------] 3 tests from ImageIoTest
+[ RUN      ] ImageIoTest.ConvertsNonContinuousOpenCvRoiCorrectly
+[       OK ] ImageIoTest.ConvertsNonContinuousOpenCvRoiCorrectly (0 ms)
+[ RUN      ] ImageIoTest.RejectsUnsupportedMatDepth
+[       OK ] ImageIoTest.RejectsUnsupportedMatDepth (0 ms)
+[ RUN      ] ImageIoTest.SavesAndLoadsPngRoundTrip
+[       OK ] ImageIoTest.SavesAndLoadsPngRoundTrip (3 ms)
+[----------] 3 tests from ImageIoTest (3 ms total)
+
+[----------] 1 test from BackendDetectionTest
+[ RUN      ] BackendDetectionTest.CpuIsAlwaysAvailableAndCudaMatchesBuildConfig
+[       OK ] BackendDetectionTest.CpuIsAlwaysAvailableAndCudaMatchesBuildConfig (53 ms)
+[----------] 1 test from BackendDetectionTest (53 ms total)
+
+[----------] 1 test from ProcessorDispatchTest
+[ RUN      ] ProcessorDispatchTest.ValidatesInputsAndHandlesUnimplementedOpsCleanly
+[       OK ] ProcessorDispatchTest.ValidatesInputsAndHandlesUnimplementedOpsCleanly (0 ms)
+[----------] 1 test from ProcessorDispatchTest (0 ms total)
+
+[----------] 1 test from EnumParsingTest
+[ RUN      ] EnumParsingTest.ParsesValidStringsAndRejectsUnknown
+[       OK ] EnumParsingTest.ParsesValidStringsAndRejectsUnknown (0 ms)
+[----------] 1 test from EnumParsingTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 5 test suites ran. (57 ms total)
+[  PASSED  ] 9 tests.
+Running main() from /content/cuda-image-processing-engine/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from CpuGrayscaleTest
+[ RUN      ] CpuGrayscaleTest.ConvertsPurePrimaryColorsWithBt601BgrOrder
+[       OK ] CpuGrayscaleTest.ConvertsPurePrimaryColorsWithBt601BgrOrder (0 ms)
+[ RUN      ] CpuGrayscaleTest.HandlesSinglePixelImage
+[       OK ] CpuGrayscaleTest.HandlesSinglePixelImage (0 ms)
+[ RUN      ] CpuGrayscaleTest.HandlesOddDimensionsWithVaryingPixels
+[       OK ] CpuGrayscaleTest.HandlesOddDimensionsWithVaryingPixels (0 ms)
+[ RUN      ] CpuGrayscaleTest.PassesThroughSingleChannelImageUnchanged
+[       OK ] CpuGrayscaleTest.PassesThroughSingleChannelImageUnchanged (0 ms)
+[ RUN      ] CpuGrayscaleTest.PreservesAlphaChannelOnFourChannelInput
+[       OK ] CpuGrayscaleTest.PreservesAlphaChannelOnFourChannelInput (0 ms)
+[ RUN      ] CpuGrayscaleTest.RejectsInvalidInputsCleanly
+[       OK ] CpuGrayscaleTest.RejectsInvalidInputsCleanly (0 ms)
+[----------] 6 tests from CpuGrayscaleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 6 tests.
+Running main() from /content/cuda-image-processing-engine/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from CudaGrayscaleParityTest
+[ RUN      ] CudaGrayscaleParityTest.PrimaryColorsMatchCpu
+[       OK ] CudaGrayscaleParityTest.PrimaryColorsMatchCpu (201 ms)
+[ RUN      ] CudaGrayscaleParityTest.SinglePixel1x1MatchesCpu
+[       OK ] CudaGrayscaleParityTest.SinglePixel1x1MatchesCpu (0 ms)
+[ RUN      ] CudaGrayscaleParityTest.OddDimensionsMatchCpu
+[       OK ] CudaGrayscaleParityTest.OddDimensionsMatchCpu (13 ms)
+[ RUN      ] CudaGrayscaleParityTest.LargerImageMatchesCpu
+[       OK ] CudaGrayscaleParityTest.LargerImageMatchesCpu (235 ms)
+[ RUN      ] CudaGrayscaleParityTest.TimingMetricsArePopulated
+[       OK ] CudaGrayscaleParityTest.TimingMetricsArePopulated (7 ms)
+[ RUN      ] CudaGrayscaleParityTest.RejectsUnsupportedChannelsAndInvalidInputCleanly
+[       OK ] CudaGrayscaleParityTest.RejectsUnsupportedChannelsAndInvalidInputCleanly (0 ms)
+[----------] 6 tests from CudaGrayscaleParityTest (458 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (459 ms total)
+[  PASSED  ] 6 tests.

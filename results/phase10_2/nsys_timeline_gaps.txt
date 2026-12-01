@@ -1,0 +1,35 @@
+=== nsys_base_grayscale_1080p ===
+total_kernels=13, total_memcpys=26
+  iter_tail[0] stream=7: H2D=1078.20us -> (gap=28.06us) -> Kern=90.30us -> (gap=19.07us) -> D2H=163.13us
+  iter_tail[1] stream=7: H2D=1108.50us -> (gap=28.16us) -> Kern=90.50us -> (gap=19.07us) -> D2H=163.74us
+  iter_tail[2] stream=7: H2D=1104.28us -> (gap=27.94us) -> Kern=90.91us -> (gap=18.78us) -> D2H=163.04us
+=== nsys_opt_grayscale_1080p ===
+total_kernels=13, total_memcpys=26
+  iter_tail[0] stream=13: H2D=508.35us -> (gap=15.74us) -> Kern=96.35us -> (gap=14.59us) -> D2H=159.07us
+  iter_tail[1] stream=13: H2D=508.48us -> (gap=8.90us) -> Kern=95.52us -> (gap=12.16us) -> D2H=159.17us
+  iter_tail[2] stream=13: H2D=507.74us -> (gap=15.42us) -> Kern=96.09us -> (gap=13.82us) -> D2H=159.01us
+=== nsys_opt_nopinned_grayscale_1080p ===
+total_kernels=13, total_memcpys=26
+  iter_tail[0] stream=13: H2D=1163.83us -> (gap=10.43us) -> Kern=86.37us -> (gap=12.35us) -> D2H=163.29us
+  iter_tail[1] stream=13: H2D=1168.37us -> (gap=8.32us) -> Kern=86.17us -> (gap=12.54us) -> D2H=164.13us
+  iter_tail[2] stream=13: H2D=1080.72us -> (gap=8.93us) -> Kern=86.11us -> (gap=12.64us) -> D2H=163.36us
+=== nsys_base_gaussian_1080p ===
+total_kernels=13, total_memcpys=39
+  iter_tail[0] stream=7: H2D=0.70us -> (gap=28.45us) -> Kern=1780.30us -> (gap=47.13us) -> D2H=986.10us
+  iter_tail[1] stream=7: H2D=0.67us -> (gap=30.05us) -> Kern=1779.79us -> (gap=27.33us) -> D2H=968.66us
+  iter_tail[2] stream=7: H2D=0.70us -> (gap=28.93us) -> Kern=1778.44us -> (gap=19.04us) -> D2H=965.24us
+=== nsys_opt_gaussian_1080p ===
+total_kernels=13, total_memcpys=39
+  iter_tail[0] stream=13: H2D=2.62us -> (gap=10.97us) -> Kern=2192.23us -> (gap=6.66us) -> D2H=474.68us
+  iter_tail[1] stream=13: H2D=2.66us -> (gap=13.50us) -> Kern=2190.70us -> (gap=7.87us) -> D2H=473.82us
+  iter_tail[2] stream=13: H2D=2.66us -> (gap=13.34us) -> Kern=2191.11us -> (gap=6.75us) -> D2H=473.98us
+=== nsys_base_sobel_1080p ===
+total_kernels=13, total_memcpys=26
+  iter_tail[0] stream=7: H2D=1085.91us -> (gap=27.17us) -> Kern=328.99us -> (gap=18.62us) -> D2H=163.29us
+  iter_tail[1] stream=7: H2D=1069.88us -> (gap=27.65us) -> Kern=329.44us -> (gap=19.07us) -> D2H=163.42us
+  iter_tail[2] stream=7: H2D=1114.10us -> (gap=28.35us) -> Kern=329.21us -> (gap=19.52us) -> D2H=163.39us
+=== nsys_opt_sobel_1080p ===
+total_kernels=13, total_memcpys=26
+  iter_tail[0] stream=13: H2D=513.31us -> (gap=14.08us) -> Kern=343.64us -> (gap=6.91us) -> D2H=159.07us
+  iter_tail[1] stream=13: H2D=512.60us -> (gap=15.17us) -> Kern=343.52us -> (gap=8.10us) -> D2H=159.13us
+  iter_tail[2] stream=13: H2D=513.05us -> (gap=14.78us) -> Kern=343.36us -> (gap=7.20us) -> D2H=159.10us

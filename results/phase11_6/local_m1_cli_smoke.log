@@ -1,0 +1,71 @@
+=== --list-backends ===
+Available Backends:
+  - cpu           : available
+  - cuda-baseline : unavailable
+  - cuda-opt      : unavailable
+  - cuda-sep      : unavailable
+  - cuda-shared       : unavailable
+  - cuda-sobel-shared : unavailable
+  - cuda-sharp-opt    : unavailable
+  - cuda-pipeline     : unavailable
+  - cuda-matmul-opt    : unavailable
+  - cuda-scan-baseline : unavailable
+  - cuda-scan-opt           : unavailable
+  - cuda-histogram-baseline : unavailable
+  - cuda-histogram-opt      : unavailable
+  - cuda-histogram-advanced : unavailable
+  - cuda-convolution-baseline : unavailable
+  - cuda-convolution-shared   : unavailable
+
+CUDA Support Compiled: no
+CUDA Device Status   : [BackendUnavailable] CUDA backend is disabled in this build (ENABLE_CUDA=OFF). Compile on an NVIDIA CUDA environment with -DENABLE_CUDA=ON.
+=== convolution cpu 128x128x3 kernel 3x3 clamp --verify ===
+2D Convolution Result (cpu):
+  Image         : 128x128x3
+  Kernel        : 3x3 anchor=(1,1)
+  Border        : clamp
+  PreserveAlpha : true
+  Out[0]        : 3
+  Out[last]     : 68
+  Host Time     : 2.6666 ms
+  CPU Verify    : max_abs_diff=0 (tol=1, alpha_mismatches=0) -> PASS
+=== convolution cpu 65x33x4 kernel 3x5 reflect preserve alpha --verify ===
+2D Convolution Result (cpu):
+  Image         : 65x33x4
+  Kernel        : 3x5 anchor=(1,2)
+  Border        : reflect
+  PreserveAlpha : true
+  Out[0]        : 7
+  Out[last]     : 191
+  Host Time     : 0.6898 ms
+  CPU Verify    : max_abs_diff=0 (tol=1, alpha_mismatches=0) -> PASS
+=== convolution cpu custom asymmetric weights + non-center anchor border zero ===
+2D Convolution Result (cpu):
+  Image         : 17x13x1
+  Kernel        : 3x3 anchor=(0,0)
+  Border        : zero
+  PreserveAlpha : true
+  Out[0]        : 0
+  Out[last]     : 128
+  Host Time     : 0.0232 ms
+  CPU Verify    : max_abs_diff=0 (tol=1, alpha_mismatches=0) -> PASS
+=== convolution cuda-convolution-baseline stub check (expect BackendUnavailable rc=1) ===
+Error [BackendUnavailable]: CUDA backend is disabled in this build (ENABLE_CUDA=OFF). Compile on an NVIDIA CUDA environment with -DENABLE_CUDA=ON.
+exit=1
+=== convolution cuda-convolution-shared stub check (expect BackendUnavailable rc=1) ===
+Error [BackendUnavailable]: CUDA backend is disabled in this build (ENABLE_CUDA=OFF). Compile on an NVIDIA CUDA environment with -DENABLE_CUDA=ON.
+exit=1
+=== benchmark_runner --op convolution --backend cuda-convolution-shared (expect unavailable rc=1) ===
+Error: Backend 'cuda-convolution-shared' is unavailable in this environment.
+exit=1
+=== regression sobel cpu PNG roundtrip ===
+256-Bin Histogram Result (cpu):
+  Distribution  : uniform
+  Input Count   : 1024
+  Output Bins   : 256
+  Sum of Bins   : 1024
+  Non-Zero Bins : 248
+  Peak Bin      : 163 (count=11)
+  Host Time     : 0.0070 ms
+  Sample Bins   : [0]=5 [1]=5 [2]=4 [3]=4 [4]=5 [5]=6 [6]=3 [7]=5 [8]=4 [9]=4 [10]=4 [11]=5 [12]=3 [13]=3 [14]=2 [15]=4 ... (232 more non-zero bins; pass --all-bins to view all 256)
+  CPU Verify    : exact_match=true (mismatches=0) -> PASS

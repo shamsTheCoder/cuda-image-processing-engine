@@ -1,0 +1,175 @@
+$ nvidia-smi
+Sat Nov 28 16:21:52 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.82.07              Driver Version: 580.82.07      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |
+| N/A   44C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+$ nvcc --version && cmake --version
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+cmake version 3.31.10
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+
+$ tar -xzf /content/project_phase9.tar.gz -C /content/cuda_engine_phase9
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.macl'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.macl'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+
+$ cmake -S . -B build -DENABLE_CUDA=ON -DBUILD_TESTS=ON -DCMAKE_CUDA_ARCHITECTURES=75
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenCV: /usr (found version "4.6.0") found components: core imgcodecs
+-- OpenCV version: 4.6.0
+-- OpenCV modules: opencv_core;opencv_imgcodecs
+-- The CUDA compiler identification is NVIDIA 13.0.88 with host compiler GNU 13.3.0
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: /usr/local/cuda/bin/nvcc - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Found CUDAToolkit: /usr/local/cuda/targets/x86_64-linux/include;/usr/local/cuda/targets/x86_64-linux/include/cccl (found version "13.0.88")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- CUDA backend: ENABLED (architectures: 75)
+-- The C compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (5.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /content/cuda_engine_phase9/build
+
+$ cmake --build build -j4
+[  2%] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[  5%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/filter_kernels.cpp.o
+[  8%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/benchmark.cpp.o
+[ 10%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/image_io.cpp.o
+[ 13%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/processor.cpp.o
+[ 16%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/brightness_contrast.cpp.o
+[ 18%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/gaussian_blur.cpp.o
+[ 21%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/grayscale.cpp.o
+[ 24%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/sharpen.cpp.o
+[ 27%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/sobel.cpp.o
+[ 29%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/cuda_device.cu.o
+[ 32%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/cuda_ops.cu.o
+[ 35%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/brightness_contrast.cu.o
+[ 37%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/gaussian_blur.cu.o
+[ 40%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/grayscale.cu.o
+[ 43%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/sharpen.cu.o
+[ 45%] Linking CXX static library ../../../lib/libgtest.a
+[ 45%] Built target gtest
+[ 48%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/sobel.cu.o
+[ 51%] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[ 54%] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o
+[ 56%] Linking CXX static library ../../../lib/libgtest_main.a
+[ 56%] Built target gtest_main
+[ 59%] Linking CXX static library libimgproc_engine.a
+[ 59%] Built target imgproc_engine
+[ 62%] Building CXX object CMakeFiles/imgproc_cli.dir/app/main.cpp.o
+[ 64%] Building CXX object CMakeFiles/benchmark_runner.dir/app/benchmark_main.cpp.o
+[ 67%] Building CXX object tests/CMakeFiles/test_foundation.dir/test_foundation.cpp.o
+[ 70%] Linking CXX executable app/imgproc_cli
+[ 72%] Linking CXX static library ../../../lib/libgmock.a
+[ 72%] Built target gmock
+[ 75%] Building CXX object tests/CMakeFiles/test_cpu_ops.dir/test_cpu_ops.cpp.o
+[ 78%] Linking CXX executable app/benchmark_runner
+[ 78%] Built target imgproc_cli
+[ 81%] Building CXX object tests/CMakeFiles/test_cuda_parity.dir/test_cuda_parity.cpp.o
+[ 81%] Built target benchmark_runner
+[ 83%] Building CXX object tests/CMakeFiles/test_benchmark.dir/test_benchmark.cpp.o
+[ 86%] Linking CXX executable test_foundation
+[ 86%] Built target test_foundation
+[ 89%] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o
+[ 91%] Linking CXX executable test_cuda_parity
+[ 91%] Built target test_cuda_parity
+[ 94%] Linking CXX executable test_cpu_ops
+[ 94%] Built target test_cpu_ops
+[ 97%] Linking CXX executable test_benchmark
+[100%] Linking CXX static library ../../../lib/libgmock_main.a
+[100%] Built target gmock_main
+[100%] Built target test_benchmark
+

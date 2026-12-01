@@ -1,0 +1,8 @@
+=== nsys_sep_k5_1080p ===
+total_kernels=26, total_memcpys=39
+  pair[-4] streams=(13,13): Horiz=503.71us -> gap=7.07us -> Vert=463.64us
+  pair[-2] streams=(13,13): Horiz=503.64us -> gap=6.75us -> Vert=464.15us
+=== nsys_sep_k7_1080p ===
+total_kernels=26, total_memcpys=39
+  pair[-4] streams=(13,13): Horiz=502.94us -> gap=6.78us -> Vert=486.52us
+  pair[-2] streams=(13,13): Horiz=502.78us -> gap=6.11us -> Vert=486.11us

@@ -1,0 +1,38 @@
+=== Run CPU vs CUDA Grayscale Benchmarks ===
+[grayscale | cpu | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=9.1926, max=9.8048, avg=9.4595, median=9.4731, stddev=0.2043
+  CPU Execution (ms): median=9.4731, avg=9.4595
+[grayscale | cuda-baseline | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.5868, max=0.6645, avg=0.6171, median=0.6079, stddev=0.0262
+  CUDA Breakdown (median ms): H2D=0.2573, Kernel=0.0158, D2H=0.1006, CUDA Total=0.5568
+  Kernel-Only (ms): min=0.0151, max=0.0164, avg=0.0158, median=0.0158, stddev=0.0005
+  Comparison (640x480): End-to-End CPU/GPU ratio=15.58x, Kernel-Only CPU/GPU ratio=600.48x
+
+[grayscale | cpu | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=27.8402, max=41.7776, avg=31.2084, median=29.6690, stddev=4.3278
+  CPU Execution (ms): median=29.6690, avg=31.2084
+[grayscale | cuda-baseline | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=1.3960, max=1.5253, avg=1.4432, median=1.4261, stddev=0.0489
+  CUDA Breakdown (median ms): H2D=0.6254, Kernel=0.0264, D2H=0.2799, CUDA Total=1.2787
+  Kernel-Only (ms): min=0.0260, max=0.0276, avg=0.0266, median=0.0264, stddev=0.0005
+  Comparison (1280x720): End-to-End CPU/GPU ratio=20.80x, Kernel-Only CPU/GPU ratio=1121.78x
+
+[grayscale | cpu | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=62.5818, max=72.9628, avg=65.3004, median=63.7929, stddev=3.6021
+  CPU Execution (ms): median=63.7929, avg=65.3004
+[grayscale | cuda-baseline | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.5473, max=2.7256, avg=2.6013, median=2.5925, stddev=0.0526
+  CUDA Breakdown (median ms): H2D=1.2862, Kernel=0.0956, D2H=0.5259, CUDA Total=2.2814
+  Kernel-Only (ms): min=0.0949, max=0.1058, avg=0.0966, median=0.0956, stddev=0.0033
+  Comparison (1920x1080): End-to-End CPU/GPU ratio=24.61x, Kernel-Only CPU/GPU ratio=667.40x
+
+[grayscale | cpu | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=256.0919, max=275.5486, avg=264.4518, median=261.6102, stddev=6.9903
+  CPU Execution (ms): median=261.6102, avg=264.4518
+[grayscale | cuda-baseline | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=9.4987, max=10.0157, avg=9.6631, median=9.5883, stddev=0.1717
+  CUDA Breakdown (median ms): H2D=5.3494, Kernel=0.3868, D2H=1.9080, CUDA Total=8.3656
+  Kernel-Only (ms): min=0.3858, max=0.3888, avg=0.3870, median=0.3868, stddev=0.0010
+  Comparison (3840x2160): End-to-End CPU/GPU ratio=27.28x, Kernel-Only CPU/GPU ratio=676.43x
+
+Exported 8 benchmark row(s) to /content/phase5_logs/benchmark_grayscale_t4.csv

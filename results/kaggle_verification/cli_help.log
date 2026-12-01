@@ -1,0 +1,54 @@
+$ ./build/app/imgproc_cli --help
+
+CUDA Image Processing Engine CLI
+
+Usage:
+  ./build/app/imgproc_cli --list-backends
+  ./build/app/imgproc_cli --op <operation> --backend <backend> --input <path> --output <path> [options]
+  ./build/app/imgproc_cli --op reduction --backend <cpu|cuda-baseline|cuda-opt> [--count <N> | --values <csv>]
+  ./build/app/imgproc_cli --op matmul --backend <cpu|cuda-baseline|cuda-matmul-opt> --m <M> --k <K> --n <N> [--verify]
+  ./build/app/imgproc_cli --op scan --backend <cpu|cuda-scan-baseline|cuda-scan-opt> [--count <N> | --values <csv>] [--verify]
+  ./build/app/imgproc_cli --op histogram --backend <cpu|cuda-histogram-baseline|cuda-histogram-opt|cuda-histogram-advanced> [--count <N> | --values <csv>] [--distribution <uniform|skewed|constant>] [--all-bins] [--verify]
+  ./build/app/imgproc_cli --op convolution --backend <cpu|cuda-convolution-baseline|cuda-convolution-shared> [--input <path> --output <path> | --size <WxH> --channels <C>] [--conv-size <WxH>] [--conv-weights <csv>] [--anchor <x,y>] [--border <clamp|zero|reflect>] [--no-preserve-alpha] [--verify]
+  ./build/app/imgproc_cli --op resize --backend <cpu|cuda-resize-baseline|cuda-resize-opt> [--input <path> --output <path> | --size <WxH> --channels <C>] --dst-size <WxH> [--interp <nearest|bilinear|bicubic>] [--preserve-alpha] [--verify]
+
+Options:
+  --list-backends       Show available processing backends and detected CUDA GPUs
+  --op <name>           Operation: grayscale | gaussian | sharpen | sobel | brightness-contrast |
+                                   grayscale-brightness-contrast | reduction | matmul | scan | histogram | convolution | resize
+  --backend <name>      Backend: cpu | cuda-baseline | cuda-opt | cuda-sep | cuda-shared |
+                                   cuda-sobel-shared | cuda-sharp-opt | cuda-pipeline |
+                                   cuda-matmul-opt | cuda-scan-baseline | cuda-scan-opt |
+                                   cuda-histogram-baseline | cuda-histogram-opt |
+                                   cuda-histogram-advanced | cuda-convolution-baseline |
+                                   cuda-convolution-shared | cuda-resize-baseline |
+                                   cuda-resize-opt (default: cpu)
+  --input <path>        Input image file path
+  --output <path>       Output image file path
+  --count <N>           Array size for reduction/histogram (default: 1048576) or scan (default: 1024)
+  --values <csv>        Comma-separated float (reduction), int32 (scan), or uint8 [0..255] (histogram) values
+  --distribution <mode> Input distribution for deterministic histogram: uniform | skewed | constant (default: uniform)
+  --all-bins            Print all 256 bins for --op histogram (default: compact summary)
+  --m <int>             Rows of matrix A / C for matmul (default: 128)
+  --k <int>             Shared inner dimension of A and B for matmul (default: 128)
+  --n <int>             Columns of matrix B / C for matmul (default: 128)
+  --verify              Verify matmul, scan, histogram, or convolution output against CPU reference
+  --size <WxH>          Synthetic image dimensions for --op convolution without --input (default: 128x128)
+  --channels <1|3|4>    Channel count for synthetic --op convolution (default: 3)
+  --conv-size <WxH>     Odd kernel dimensions for --op convolution (default: 3x3)
+  --conv-weights <csv>  Row-major floats for --op convolution (default: normalized deterministic kernel)
+  --anchor <x,y>        Convolution anchor or -1,-1 for center (default: -1,-1)
+  --border <mode>       Border mode for convolution: clamp | zero | reflect (default: clamp)
+  --no-preserve-alpha   Convolve alpha channel on 4-channel BGRA instead of copying it unchanged
+  --dst-size <WxH>      Target output dimensions for --op resize
+  --interp <mode>       Interpolation mode for --op resize: nearest | bilinear | bicubic (default: bilinear)
+  --preserve-alpha      Sample BGRA alpha via nearest-neighbor during --op resize (default: interpolate all 4 channels)
+  --brightness <float>  Brightness offset for brightness-contrast (default: 0.0)
+  --contrast <float>    Contrast multiplier >= 0 for brightness-contrast (default: 1.0)
+  --kernel-size <int>   Odd kernel size {3, 5, 7} for gaussian/sharpen (default: 5)
+  --sigma <float>       Positive standard deviation for gaussian/sharpen (default: 1.0)
+  --tile <mode>         Shared-memory tile: auto | 16x16 | 32x8 | 32x16 (default: auto)
+  --amount <float>      Sharpening strength >= 0 for sharpen (default: 1.0)
+  -h, --help            Show this help message
+
+[exit_code=0]

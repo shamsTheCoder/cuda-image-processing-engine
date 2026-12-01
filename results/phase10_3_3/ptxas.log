@@ -1,0 +1,56 @@
+=== Sobel Baseline PTXAS ===
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN6engine4cuda40_GLOBAL__N__ce99fb1b_8_sobel_cu_09a0f90521sobel_baseline_kernelEPKhPhiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda40_GLOBAL__N__ce99fb1b_8_sobel_cu_09a0f90521sobel_baseline_kernelEPKhPhiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers, 380 bytes cmem[0]
+ptxas info    : Compile time = 31.572 ms
+
+=== Sobel Shared PTXAS ===
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi32ELi8ELi4EEEvPKhPhii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi32ELi8ELi4EEEvPKhPhii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 43 registers, used 1 barriers, 1400 bytes smem, 376 bytes cmem[0]
+ptxas info    : Compile time = 17.717 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi32ELi8ELi3EEEvPKhPhii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi32ELi8ELi3EEEvPKhPhii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 1400 bytes smem, 376 bytes cmem[0]
+ptxas info    : Compile time = 17.380 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi32ELi8ELi1EEEvPKhPhii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi32ELi8ELi1EEEvPKhPhii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 44 registers, used 1 barriers, 1400 bytes smem, 376 bytes cmem[0]
+ptxas info    : Compile time = 14.809 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi32ELi16ELi4EEEvPKhPhii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi32ELi16ELi4EEEvPKhPhii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 43 registers, used 1 barriers, 2520 bytes smem, 376 bytes cmem[0]
+ptxas info    : Compile time = 16.265 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi32ELi16ELi3EEEvPKhPhii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi32ELi16ELi3EEEvPKhPhii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 2520 bytes smem, 376 bytes cmem[0]
+ptxas info    : Compile time = 16.796 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi32ELi16ELi1EEEvPKhPhii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi32ELi16ELi1EEEvPKhPhii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 44 registers, used 1 barriers, 2520 bytes smem, 376 bytes cmem[0]
+ptxas info    : Compile time = 15.106 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi16ELi16ELi4EEEvPKhPhii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi16ELi16ELi4EEEvPKhPhii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 43 registers, used 1 barriers, 1368 bytes smem, 376 bytes cmem[0]
+ptxas info    : Compile time = 16.035 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi16ELi16ELi3EEEvPKhPhii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi16ELi16ELi3EEEvPKhPhii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 1368 bytes smem, 376 bytes cmem[0]
+ptxas info    : Compile time = 17.007 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi16ELi16ELi1EEEvPKhPhii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda48_GLOBAL__N__4d400f26_15_sobel_shared_cu_fb46cdc719sobel_shared_kernelILi16ELi16ELi1EEEvPKhPhii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 44 registers, used 1 barriers, 1368 bytes smem, 376 bytes cmem[0]
+ptxas info    : Compile time = 21.327 ms
+

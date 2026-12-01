@@ -1,0 +1,346 @@
+=== nvidia-smi (exit=0) ===
+Sat Nov 28 16:27:22 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.82.07              Driver Version: 580.82.07      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |
+| N/A   46C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+=== nvidia-smi-query (exit=0) ===
+name, driver_version, compute_cap, memory.total [MiB], clocks.max.sm [MHz], clocks.max.memory [MHz], pcie.link.gen.max, pcie.link.width.max
+Tesla T4, 580.82.07, 7.5, 15360 MiB, 1590 MHz, 5001 MHz, 3, 16
+
+=== nvcc (exit=0) ===
+/usr/local/cuda/bin/nvcc
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+
+=== cpuinfo (exit=0) ===
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           46 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  2
+On-line CPU(s) list:                     0,1
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Xeon(R) CPU @ 2.00GHz
+CPU family:                              6
+Model:                                   85
+Thread(s) per core:                      2
+Core(s) per socket:                      1
+Socket(s):                               1
+Stepping:                                3
+BogoMIPS:                                4000.35
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm mpx avx512f avx512dq rdseed adx smap clflushopt clwb avx512cd avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves arat md_clear arch_capabilities
+Hypervisor vendor:                       KVM
+Virtualization type:                     full
+L1d cache:                               32 KiB (1 instance)
+L1i cache:                               32 KiB (1 instance)
+L2 cache:                                1 MiB (1 instance)
+L3 cache:                                38.5 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0,1
+Vulnerability Gather data sampling:      Not affected
+
+=== os-release (exit=0) ===
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.4 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+
+=== which-profilers (exit=0) ===
+/usr/local/bin/nsys
+/usr/local/cuda/bin/ncu
+
+=== find-profilers (exit=0) ===
+/usr/local/bin/nsys
+/usr/local/cuda-13.0/bin/ncu
+/opt/nvidia/nsight-compute/2025.3.1/ncu
+
+=== nsys-version (exit=0) ===
+NVIDIA Nsight Systems version 2025.3.1.0
+
+=== ncu-version (exit=0) ===
+NVIDIA (R) Nsight Compute Command Line Profiler
+Copyright (c) 2018-2025 NVIDIA Corporation
+Version 2025.3.1.0 (build 36398880) (public-release)
+
+=== apt-check (exit=0) ===
+nsight-systems:
+  Installed: (none)
+  Candidate: (none)
+  Version table:
+     2022.4.2.50~12.0.1-4build4 -1
+        500 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages
+nsight-compute:
+  Installed: (none)
+  Candidate: (none)
+  Version table:
+     2022.4.1.6~12.0.1-4build4 -1
+        500 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages
+cuda-nsight-systems-13-0:
+  Installed: (none)
+  Candidate: 13.0.3-1
+  Version table:
+     13.0.3-1 600
+        600 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  Packages
+     13.0.2-1 600
+        600 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  Packages
+     13.0.1-1 600
+        600 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  Packages
+     13.0.0-1 600
+        600 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  Packages
+cuda-nsight-compute-13-0:
+  Installed: 13.0.3-1
+  Candidate: 13.0.3-1
+  Version table:
+ *** 13.0.3-1 600
+        600 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  Packages
+        100 /var/lib/dpkg/status
+     13.0.2-1 600
+        600 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  Packages
+     13.0.1-1 600
+        600 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  Packages
+     13.0.0-1 600
+        600 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  Packages
+
+=== nsys-smoke-test (exit=0) ===
+GPU Timings (ms): H2D=0.31008, Kernel=0.15904, D2H=0.112448, Total=1.69336
+Collecting data...
+Generating '/tmp/nsys-report-2d6f.qdstrm'
+
+[1/8] [0%                          ] nsys_smoke.nsys-rep
+[1/8] [0%                          ] nsys_smoke.nsys-rep
+[1/8] [==21%                       ] nsys_smoke.nsys-rep
+[1/8] [===22%                      ] nsys_smoke.nsys-rep
+[1/8] [===24%                      ] nsys_smoke.nsys-rep
+[1/8] [====25%                     ] nsys_smoke.nsys-rep
+[1/8] [====26%                     ] nsys_smoke.nsys-rep
+[1/8] [====27%                     ] nsys_smoke.nsys-rep
+[1/8] [====28%                     ] nsys_smoke.nsys-rep
+[1/8] [=====29%                    ] nsys_smoke.nsys-rep
+[1/8] [=====30%                    ] nsys_smoke.nsys-rep
+[1/8] [=====31%                    ] nsys_smoke.nsys-rep
+[1/8] [=====32%                    ] nsys_smoke.nsys-rep
+[1/8] [======33%                   ] nsys_smoke.nsys-rep
+[1/8] [======34%                   ] nsys_smoke.nsys-rep
+[1/8] [=======36%                  ] nsys_smoke.nsys-rep
+[1/8] [=========45%                ] nsys_smoke.nsys-rep
+[1/8] [==========49%               ] nsys_smoke.nsys-rep
+[1/8] [===========50%              ] nsys_smoke.nsys-rep
+[1/8] [============55%             ] nsys_smoke.nsys-rep
+[1/8] [=================74%        ] nsys_smoke.nsys-rep
+[1/8] [========================100%] nsys_smoke.nsys-rep
+[1/8] [========================100%] nsys_smoke.nsys-rep
+
+[2/8] [0%                          ] nsys_smoke.sqlite
+[2/8] [1%                          ] nsys_smoke.sqlite
+[2/8] [2%                          ] nsys_smoke.sqlite
+[2/8] [3%                          ] nsys_smoke.sqlite
+[2/8] [4%                          ] nsys_smoke.sqlite
+[2/8] [5%                          ] nsys_smoke.sqlite
+[2/8] [6%                          ] nsys_smoke.sqlite
+[2/8] [7%                          ] nsys_smoke.sqlite
+[2/8] [8%                          ] nsys_smoke.sqlite
+[2/8] [9%                          ] nsys_smoke.sqlite
+[2/8] [10%                         ] nsys_smoke.sqlite
+[2/8] [11%                         ] nsys_smoke.sqlite
+[2/8] [12%                         ] nsys_smoke.sqlite
+[2/8] [13%                         ] nsys_smoke.sqlite
+[2/8] [14%                         ] nsys_smoke.sqlite
+[2/8] [=15%                        ] nsys_smoke.sqlite
+[2/8] [=16%                        ] nsys_smoke.sqlite
+[2/8] [=17%                        ] nsys_smoke.sqlite
+[2/8] [==18%                       ] nsys_smoke.sqlite
+[2/8] [==19%                       ] nsys_smoke.sqlite
+[2/8] [==20%                       ] nsys_smoke.sqlite
+[2/8] [==21%                       ] nsys_smoke.sqlite
+[2/8] [===22%                      ] nsys_smoke.sqlite
+[2/8] [===23%                      ] nsys_smoke.sqlite
+[2/8] [===24%                      ] nsys_smoke.sqlite
+[2/8] [====25%                     ] nsys_smoke.sqlite
+[2/8] [====26%                     ] nsys_smoke.sqlite
+[2/8] [====27%                     ] nsys_smoke.sqlite
+[2/8] [====28%                     ] nsys_smoke.sqlite
+[2/8] [=====29%                    ] nsys_smoke.sqlite
+[2/8] [=====30%                    ] nsys_smoke.sqlite
+[2/8] [=====31%                    ] nsys_smoke.sqlite
+[2/8] [=====32%                    ] nsys_smoke.sqlite
+[2/8] [======33%                   ] nsys_smoke.sqlite
+[2/8] [======34%                   ] nsys_smoke.sqlite
+[2/8] [======35%                   ] nsys_smoke.sqlite
+[2/8] [=======36%                  ] nsys_smoke.sqlite
+[2/8] [=======37%                  ] nsys_smoke.sqlite
+[2/8] [=======38%                  ] nsys_smoke.sqlite
+[2/8] [=======39%                  ] nsys_smoke.sqlite
+[2/8] [========40%                 ] nsys_smoke.sqlite
+[2/8] [========41%                 ] nsys_smoke.sqlite
+[2/8] [========42%                 ] nsys_smoke.sqlite
+[2/8] [=========43%                ] nsys_smoke.sqlite
+[2/8] [=========44%                ] nsys_smoke.sqlite
+[2/8] [=========45%                ] nsys_smoke.sqlite
+[2/8] [=========46%                ] nsys_smoke.sqlite
+[2/8] [==========47%               ] nsys_smoke.sqlite
+[2/8] [==========48%               ] nsys_smoke.sqlite
+[2/8] [==========49%               ] nsys_smoke.sqlite
+[2/8] [===========50%              ] nsys_smoke.sqlite
+[2/8] [===========51%              ] nsys_smoke.sqlite
+[2/8] [===========52%              ] nsys_smoke.sqlite
+[2/8] [===========53%              ] nsys_smoke.sqlite
+[2/8] [============54%             ] nsys_smoke.sqlite
+[2/8] [============55%             ] nsys_smoke.sqlite
+[2/8] [============56%             ] nsys_smoke.sqlite
+[2/8] [============57%             ] nsys_smoke.sqlite
+[2/8] [=============58%            ] nsys_smoke.sqlite
+[2/8] [=============59%            ] nsys_smoke.sqlite
+[2/8] [=============60%            ] nsys_smoke.sqlite
+[2/8] [==============61%           ] nsys_smoke.sqlite
+[2/8] [==============62%           ] nsys_smoke.sqlite
+[2/8] [==============63%           ] nsys_smoke.sqlite
+[2/8] [==============64%           ] nsys_smoke.sqlite
+[2/8] [===============65%          ] nsys_smoke.sqlite
+[2/8] [===============66%          ] nsys_smoke.sqlite
+[2/8] [===============67%          ] nsys_smoke.sqlite
+[2/8] [================68%         ] nsys_smoke.sqlite
+[2/8] [================69%         ] nsys_smoke.sqlite
+[2/8] [================70%         ] nsys_smoke.sqlite
+[2/8] [================71%         ] nsys_smoke.sqlite
+[2/8] [=================72%        ] nsys_smoke.sqlite
+[2/8] [=================73%        ] nsys_smoke.sqlite
+[2/8] [=================74%        ] nsys_smoke.sqlite
+[2/8] [==================75%       ] nsys_smoke.sqlite
+[2/8] [==================76%       ] nsys_smoke.sqlite
+[2/8] [==================77%       ] nsys_smoke.sqlite
+[2/8] [==================78%       ] nsys_smoke.sqlite
+[2/8] [===================79%      ] nsys_smoke.sqlite
+[2/8] [===================80%      ] nsys_smoke.sqlite
+[2/8] [===================81%      ] nsys_smoke.sqlite
+[2/8] [===================82%      ] nsys_smoke.sqlite
+[2/8] [====================83%     ] nsys_smoke.sqlite
+[2/8] [====================84%     ] nsys_smoke.sqlite
+[2/8] [====================85%     ] nsys_smoke.sqlite
+[2/8] [=====================86%    ] nsys_smoke.sqlite
+[2/8] [=====================87%    ] nsys_smoke.sqlite
+[2/8] [=====================88%    ] nsys_smoke.sqlite
+[2/8] [=====================89%    ] nsys_smoke.sqlite
+[2/8] [======================90%   ] nsys_smoke.sqlite
+[2/8] [======================91%   ] nsys_smoke.sqlite
+[2/8] [======================92%   ] nsys_smoke.sqlite
+[2/8] [=======================93%  ] nsys_smoke.sqlite
+[2/8] [=======================94%  ] nsys_smoke.sqlite
+[2/8] [=======================95%  ] nsys_smoke.sqlite
+[2/8] [=======================96%  ] nsys_smoke.sqlite
+[2/8] [========================97% ] nsys_smoke.sqlite
+[2/8] [========================98% ] nsys_smoke.sqlite
+[2/8] [========================99% ] nsys_smoke.sqlite
+[2/8] [========================100%] nsys_smoke.sqlite
+[2/8] [========================100%] nsys_smoke.sqlite
+SKIPPED: /tmp/nsys_smoke.sqlite does not contain NV Tools Extension (NVTX) data.
+[3/8] Executing 'nvtx_sum' stats report
+[4/8] Executing 'osrt_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)     Med (ns)    Min (ns)   Max (ns)    StdDev (ns)        Name     
+ --------  ---------------  ---------  ------------  -----------  --------  -----------  ------------  --------------
+     73.2      497,800,343         13  38,292,334.1  3,436,292.0    95,567  339,368,930  92,576,299.7  poll          
+     26.1      177,330,691        496     357,521.6     15,957.5     1,335   17,612,152   1,183,131.5  ioctl         
+      0.3        1,910,187         29      65,868.5     11,493.0     8,331    1,336,577     245,149.4  mmap64        
+      0.2        1,263,796          9     140,421.8     52,028.0    20,920      524,004     183,146.9  sem_timedwait 
+      0.1          405,470         47       8,627.0      8,112.0     2,078       16,846       3,233.6  open64        
+      0.1          345,248         39       8,852.5      4,199.0     1,065       81,023      15,459.4  fopen         
+      0.0          270,044          2     135,022.0    135,022.0   132,195      137,849       3,998.0  pthread_create
+      0.0          158,289         14      11,306.4      6,905.0     2,591       60,893      14,695.6  mmap          
+      0.0          150,440         12      12,536.7     13,756.0     3,856       24,367       7,358.4  write         
+      0.0           65,152         25       2,606.1      1,872.0     1,014        8,743       1,921.3  fclose        
+      0.0           43,326          1      43,326.0     43,326.0    43,326       43,326           0.0  fgets         
+      0.0           39,849          5       7,969.8      5,664.0     1,767       23,139       8,730.7  fwrite        
+      0.0           34,122          6       5,687.0      6,204.0     1,611       10,201       3,002.0  open          
+      0.0           23,739          1      23,739.0     23,739.0    23,739       23,739           0.0  fflush        
+      0.0           23,362         14       1,668.7      1,596.5     1,163        2,750         469.9  read          
+      0.0           20,670          8       2,583.8      2,482.0     1,095        5,860       1,594.2  close         
+      0.0           20,591          3       6,863.7      3,865.0     2,072       14,654       6,805.9  pipe2         
+      0.0           19,166          2       9,583.0      9,583.0     7,026       12,140       3,616.1  socket        
+      0.0           18,021          3       6,007.0      5,914.0     3,899        8,208       2,156.0  munmap        
+      0.0           16,012          3       5,337.3      1,815.0     1,671       12,526       6,226.0  fread         
+      0.0            9,657          2       4,828.5      4,828.5     1,859        7,798       4,199.5  fopen64       
+      0.0            9,533          2       4,766.5      4,766.5     4,083        5,450         966.6  stat64        
+      0.0            9,393          1       9,393.0      9,393.0     9,393        9,393           0.0  connect       
+      0.0            3,225          3       1,075.0      1,079.0     1,057        1,089          16.4  fcntl         
+      0.0            3,117          1       3,117.0      3,117.0     3,117        3,117           0.0  listen        
+      0.0            1,394          1       1,394.0      1,394.0     1,394        1,394           0.0  bind          
+
+[5/8] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)      Med (ns)    Min (ns)   Max (ns)     StdDev (ns)                Name             
+ --------  ---------------  ---------  ------------  ------------  --------  -----------  -------------  ------------------------------
+     99.1      190,898,998          2  95,449,499.0  95,449,499.0     6,733  190,892,265  134,976,454.1  cudaEventCreate               
+      0.4          788,974          6     131,495.7       3,319.5     2,065      773,642      314,587.9  cudaEventRecord               
+      0.2          331,455          2     165,727.5     165,727.5   110,414      221,041       78,225.1  cudaMemcpy                    
+      0.1          172,194          2      86,097.0      86,097.0     5,310      166,884      114,250.1  cudaMalloc                    
+      0.1          115,008          2      57,504.0      57,504.0    11,598      103,410       64,920.9  cudaFree                      
+      0.0           92,452          3      30,817.3      10,081.0     5,735       76,636       39,739.6  cudaEventSynchronize          
+      0.0           83,753          1      83,753.0      83,753.0    83,753       83,753            0.0  cudaLaunchKernel              
+      0.0           50,030          1      50,030.0      50,030.0    50,030       50,030            0.0  cuLibraryLoadData             
+      0.0            2,236          2       1,118.0       1,118.0       420        1,816          987.1  cudaEventDestroy              
+      0.0              938          1         938.0         938.0       938          938            0.0  cuLibraryGetKernel            
+      0.0              703          1         703.0         703.0       703          703            0.0  cuModuleGetLoadingMode        
+      0.0              703          1         703.0         703.0       703          703            0.0  cuKernelGetName               
+      0.0              300          1         300.0         300.0       300          300            0.0  cudaGetDeviceProperties_v12000
+
+[6/8] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)                                                  Name                                                
+ --------  ---------------  ---------  --------  --------  --------  --------  -----------  ----------------------------------------------------------------------------------------------------
+    100.0           11,264          1  11,264.0  11,264.0    11,264    11,264          0.0  engine::cuda::<unnamed>::grayscale_bgr_baseline_kernel(const unsigned char *, unsigned char *, int,…
+
+[7/8] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)           Operation          
+ --------  ---------------  -----  --------  --------  --------  --------  -----------  ----------------------------
+     75.3           77,118      1  77,118.0  77,118.0    77,118    77,118          0.0  [CUDA memcpy Host-to-Device]
+     24.7           25,247      1  25,247.0  25,247.0    25,247    25,247          0.0  [CUDA memcpy Device-to-Host]
+
+[8/8] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+      0.922      1     0.922     0.922     0.922     0.922        0.000  [CUDA memcpy Host-to-Device]
+      0.307      1     0.307     0.307     0.307     0.307        0.000  [CUDA memcpy Device-to-Host]
+
+Generated:
+	/tmp/nsys_smoke.nsys-rep
+	/tmp/nsys_smoke.sqlite
+
+=== ncu-smoke-test (exit=0) ===
+==PROF== Connected to process 20471 (/content/cuda_engine_phase9/build/app/imgproc_cli)
+==PROF== Profiling "grayscale_bgr_baseline_kernel" - 0: 0%....50%....100% - 6 passes
+GPU Timings (ms): H2D=0.307776, Kernel=2130.5, D2H=0.168288, Total=2131.41
+==PROF== Disconnected from process 20471
+[20471] imgproc_cli@127.0.0.1
+  unnamed>::grayscale_bgr_baseline_kernel(const unsigned char *, unsigned char *, int, int) (40, 30, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 7.5
+    Section: Command line profiler metrics
+    ------------------------------------------------ ----------- ------------
+    Metric Name                                      Metric Unit Metric Value
+    ------------------------------------------------ ----------- ------------
+    sm__throughput.avg.pct_of_peak_sustained_elapsed           %        43.24
+    ------------------------------------------------ ----------- ------------
+
+

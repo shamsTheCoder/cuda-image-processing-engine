@@ -1,0 +1,24 @@
+-- OpenCV version: 5.1.0
+-- OpenCV modules: opencv_core;opencv_imgcodecs
+-- CUDA backend: DISABLED (using CPU-only + graceful CUDA stub)
+-- Configuring done (0.6s)
+-- Generating done (0.1s)
+-- Build files have been written to: <local-M1-workspace>/build
+[  3%] Built target gtest
+[ 11%] Built target gtest_main
+[ 11%] Built target gmock
+[ 15%] Built target gmock_main
+[ 58%] Built target imgproc_engine
+[ 73%] Built target test_foundation
+[ 73%] Built target test_cpu_ops
+[ 73%] Built target benchmark_runner
+[ 73%] Built target imgproc_cli
+[ 83%] Building CXX object tests/CMakeFiles/test_cuda_parity.dir/test_cuda_parity.cpp.o
+[ 86%] Built target test_benchmark
+[ 86%] Built target test_matrix
+[ 86%] Built target test_reduction
+[ 98%] Built target test_scan
+[ 98%] Built target test_convolution
+[ 98%] Built target test_histogram
+[100%] Linking CXX executable test_cuda_parity
+[100%] Built target test_cuda_parity

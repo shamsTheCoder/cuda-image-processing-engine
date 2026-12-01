@@ -1,0 +1,39 @@
+$ ./build/app/benchmark_runner --op sobel --backend all --warmup 3 --iterations 10 --sizes 640x480,1280x720,1920x1080,3840x2160 --csv /content/phase9_logs/benchmark_sobel_t4.csv
+[sobel | cpu | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=87.1869, max=100.7368, avg=91.2985, median=90.8523, stddev=3.8976
+  CPU Execution (ms): median=90.8523, avg=91.2985
+[sobel | cuda-baseline | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.6453, max=0.7105, avg=0.6702, median=0.6635, stddev=0.0228
+  CUDA Breakdown (median ms): H2D=0.2581, Kernel=0.0589, D2H=0.0969, CUDA Total=0.6136
+  Kernel-Only (ms): min=0.0579, max=0.0665, avg=0.0594, median=0.0589, stddev=0.0026
+  Comparison (640x480): End-to-End Speedup (CPU / GPU)=136.94x, GPU Kernel Share of CUDA Total=9.59%
+
+[sobel | cpu | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=261.3242, max=397.7025, avg=295.1654, median=268.6367, stddev=53.3956
+  CPU Execution (ms): median=268.6367, avg=295.1654
+[sobel | cuda-baseline | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=1.6346, max=1.6777, avg=1.6550, median=1.6549, stddev=0.0108
+  CUDA Breakdown (median ms): H2D=0.6045, Kernel=0.1817, D2H=0.2806, CUDA Total=1.5155
+  Kernel-Only (ms): min=0.1806, max=0.1828, avg=0.1818, median=0.1817, stddev=0.0007
+  Comparison (1280x720): End-to-End Speedup (CPU / GPU)=162.33x, GPU Kernel Share of CUDA Total=11.99%
+
+[sobel | cpu | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=601.8118, max=623.8052, avg=616.8262, median=619.8028, stddev=6.6263
+  CPU Execution (ms): median=619.8028, avg=616.8262
+[sobel | cuda-baseline | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.8824, max=3.1778, avg=2.9909, median=2.9837, stddev=0.0862
+  CUDA Breakdown (median ms): H2D=1.3344, Kernel=0.4064, D2H=0.5286, CUDA Total=2.6690
+  Kernel-Only (ms): min=0.4059, max=0.4091, avg=0.4066, median=0.4064, stddev=0.0009
+  Comparison (1920x1080): End-to-End Speedup (CPU / GPU)=207.73x, GPU Kernel Share of CUDA Total=15.23%
+
+[sobel | cpu | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2420.3862, max=3327.5182, avg=2628.7480, median=2486.5229, stddev=317.3340
+  CPU Execution (ms): median=2486.5229, avg=2628.7480
+[sobel | cuda-baseline | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=10.3657, max=11.1578, avg=10.5723, median=10.4958, stddev=0.2324
+  CUDA Breakdown (median ms): H2D=5.2204, Kernel=1.5024, D2H=1.8654, CUDA Total=9.2617
+  Kernel-Only (ms): min=1.5009, max=1.5102, avg=1.5030, median=1.5024, stddev=0.0027
+  Comparison (3840x2160): End-to-End Speedup (CPU / GPU)=236.91x, GPU Kernel Share of CUDA Total=16.22%
+
+Exported 8 benchmark row(s) to /content/phase9_logs/benchmark_sobel_t4.csv
+

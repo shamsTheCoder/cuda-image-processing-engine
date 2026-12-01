@@ -1,0 +1,43 @@
+=== Cold-Start Comparison (1920x1080, k=5, sigma=1.0, amount=1.5, warmup=0, iters=1) ===
+[sharpen | cuda-baseline | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=121.5441, max=121.5441, avg=121.5441, median=121.5441, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=1.5769, Kernel=1.0310, D2H=1.4704, CUDA Total=4.7613
+  Kernel-Only (ms): min=1.0310, max=1.0310, avg=1.0310, median=1.0310, stddev=0.0000
+
+[sharpen | cuda-opt | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=130.7726, max=130.7726, avg=130.7726, median=130.7726, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=0.5297, Kernel=0.9618, D2H=0.4825, CUDA Total=130.7532
+  Kernel-Only (ms): min=0.9618, max=0.9618, avg=0.9618, median=0.9618, stddev=0.0000
+
+[sharpen | cuda-sharp-opt | 1920x1080x3] (warmup=0, iters=1)
+  End-to-End (ms): min=128.7711, max=128.7711, avg=128.7711, median=128.7711, stddev=0.0000
+  CUDA Breakdown (median ms): H2D=0.5281, Kernel=0.6135, D2H=0.4883, CUDA Total=128.7579
+  Kernel-Only (ms): min=0.6135, max=0.6135, avg=0.6135, median=0.6135, stddev=0.0000
+  Separable Passes (ms): Horizontal median=0.3503 (stddev=0.0000), Vertical median=0.2631 (stddev=0.0000)
+
+=== Pinned vs --no-pinned (cuda-sharp-opt, k=5, sigma=1.0, amount=1.5, 1080p & 4K) ===
+[sharpen | cuda-sharp-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.7458, max=2.8987, avg=2.8045, median=2.8012, stddev=0.0455
+  CUDA Breakdown (median ms): H2D=0.5205, Kernel=0.6285, D2H=0.4816, CUDA Total=2.7932
+  Kernel-Only (ms): min=0.6239, max=0.6316, avg=0.6283, median=0.6285, stddev=0.0028
+  Separable Passes (ms): Horizontal median=0.3145 (stddev=0.0027), Vertical median=0.3148 (stddev=0.0008)
+
+[sharpen | cuda-sharp-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=15.5401, max=15.8517, avg=15.6913, median=15.6826, stddev=0.0998
+  CUDA Breakdown (median ms): H2D=2.0376, Kernel=2.5200, D2H=1.9051, CUDA Total=15.6703
+  Kernel-Only (ms): min=2.5063, max=2.5715, avg=2.5237, median=2.5200, stddev=0.0184
+  Separable Passes (ms): Horizontal median=1.2599 (stddev=0.0082), Vertical median=1.2593 (stddev=0.0207)
+
+--- --no-pinned ---
+[sharpen | cuda-sharp-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=4.1032, max=6.3101, avg=4.4160, median=4.2194, stddev=0.6676
+  CUDA Breakdown (median ms): H2D=1.3073, Kernel=0.7132, D2H=1.2770, CUDA Total=4.2121
+  Kernel-Only (ms): min=0.7110, max=0.7155, avg=0.7133, median=0.7132, stddev=0.0012
+  Separable Passes (ms): Horizontal median=0.3420 (stddev=0.0007), Vertical median=0.3708 (stddev=0.0008)
+
+[sharpen | cuda-sharp-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=16.2917, max=24.6895, avg=17.6395, median=17.0373, stddev=2.5074
+  CUDA Breakdown (median ms): H2D=5.2866, Kernel=2.9888, D2H=5.1282, CUDA Total=17.0304
+  Kernel-Only (ms): min=2.9877, max=2.9901, avg=2.9890, median=2.9888, stddev=0.0008
+  Separable Passes (ms): Horizontal median=1.4410 (stddev=0.0010), Vertical median=1.5483 (stddev=0.0010)
+

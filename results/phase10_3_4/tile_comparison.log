@@ -1,0 +1,169 @@
+=== Tile Sweep (k=5, sigma=1.0, amount=1.5) ===
+[sharpen | cuda-opt | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.4673, max=0.5394, avg=0.4921, median=0.4813, stddev=0.0281
+  CUDA Breakdown (median ms): H2D=0.0849, Kernel=0.1491, D2H=0.0736, CUDA Total=0.4746
+  Kernel-Only (ms): min=0.1478, max=0.1525, avg=0.1496, median=0.1491, stddev=0.0014
+
+[sharpen | cuda-opt | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=1.3391, max=1.3712, avg=1.3529, median=1.3513, stddev=0.0105
+  CUDA Breakdown (median ms): H2D=0.2363, Kernel=0.4158, D2H=0.2192, CUDA Total=1.3435
+  Kernel-Only (ms): min=0.4140, max=0.4185, avg=0.4159, median=0.4158, stddev=0.0015
+
+[sharpen | cuda-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=3.0291, max=3.2080, avg=3.1036, median=3.1006, stddev=0.0535
+  CUDA Breakdown (median ms): H2D=0.5173, Kernel=0.9542, D2H=0.4850, CUDA Total=3.0924
+  Kernel-Only (ms): min=0.9506, max=0.9600, avg=0.9549, median=0.9542, stddev=0.0034
+
+[sharpen | cuda-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=16.5624, max=16.9263, avg=16.6884, median=16.6644, stddev=0.1224
+  CUDA Breakdown (median ms): H2D=2.0314, Kernel=3.6117, D2H=1.9049, CUDA Total=16.6518
+  Kernel-Only (ms): min=3.5545, max=3.6674, avg=3.6107, median=3.6117, stddev=0.0559
+
+Exported 4 benchmark row(s) to /tmp/tc_opt_k5.csv
+--- k=5 tile=16x16 ---
+[sharpen | cuda-sharp-opt | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.4217, max=0.4357, avg=0.4301, median=0.4319, stddev=0.0049
+  CUDA Breakdown (median ms): H2D=0.0863, Kernel=0.0952, D2H=0.0778, CUDA Total=0.4259
+  Kernel-Only (ms): min=0.0927, max=0.0995, avg=0.0959, median=0.0952, stddev=0.0025
+  Separable Passes (ms): Horizontal median=0.0461 (stddev=0.0026), Vertical median=0.0492 (stddev=0.0004)
+
+[sharpen | cuda-sharp-opt | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=1.2014, max=1.3063, avg=1.2305, median=1.2221, stddev=0.0320
+  CUDA Breakdown (median ms): H2D=0.2372, Kernel=0.2710, D2H=0.2163, CUDA Total=1.2145
+  Kernel-Only (ms): min=0.2694, max=0.2761, avg=0.2715, median=0.2710, stddev=0.0023
+  Separable Passes (ms): Horizontal median=0.1351 (stddev=0.0022), Vertical median=0.1354 (stddev=0.0005)
+
+[sharpen | cuda-sharp-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.7594, max=3.0224, avg=2.8788, median=2.8686, stddev=0.0802
+  CUDA Breakdown (median ms): H2D=0.5178, Kernel=0.5893, D2H=0.4834, CUDA Total=2.8587
+  Kernel-Only (ms): min=0.5861, max=0.5945, avg=0.5893, median=0.5893, stddev=0.0025
+  Separable Passes (ms): Horizontal median=0.2962 (stddev=0.0025), Vertical median=0.2930 (stddev=0.0004)
+
+[sharpen | cuda-sharp-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=15.4271, max=16.3956, avg=15.7091, median=15.5282, stddev=0.3498
+  CUDA Breakdown (median ms): H2D=2.0364, Kernel=2.3757, D2H=1.9054, CUDA Total=15.5164
+  Kernel-Only (ms): min=2.3703, max=2.3826, avg=2.3763, median=2.3757, stddev=0.0042
+  Separable Passes (ms): Horizontal median=1.1989 (stddev=0.0042), Vertical median=1.1776 (stddev=0.0008)
+
+Exported 4 benchmark row(s) to /tmp/tc_k5_16x16.csv
+--- k=5 tile=32x8 ---
+[sharpen | cuda-sharp-opt | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.4112, max=0.4291, avg=0.4178, median=0.4156, stddev=0.0070
+  CUDA Breakdown (median ms): H2D=0.0850, Kernel=0.0925, D2H=0.0749, CUDA Total=0.4105
+  Kernel-Only (ms): min=0.0865, max=0.0937, avg=0.0909, median=0.0925, stddev=0.0030
+  Separable Passes (ms): Horizontal median=0.0476 (stddev=0.0030), Vertical median=0.0446 (stddev=0.0006)
+
+[sharpen | cuda-sharp-opt | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=1.1772, max=1.2473, avg=1.2075, median=1.2069, stddev=0.0202
+  CUDA Breakdown (median ms): H2D=0.2350, Kernel=0.2587, D2H=0.2163, CUDA Total=1.2002
+  Kernel-Only (ms): min=0.2529, max=0.2619, avg=0.2579, median=0.2587, stddev=0.0031
+  Separable Passes (ms): Horizontal median=0.1381 (stddev=0.0029), Vertical median=0.1189 (stddev=0.0008)
+
+[sharpen | cuda-sharp-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.6364, max=2.8152, avg=2.6965, median=2.6845, stddev=0.0493
+  CUDA Breakdown (median ms): H2D=0.5164, Kernel=0.5647, D2H=0.4807, CUDA Total=2.6767
+  Kernel-Only (ms): min=0.5626, max=0.5661, avg=0.5645, median=0.5647, stddev=0.0015
+  Separable Passes (ms): Horizontal median=0.3053 (stddev=0.0013), Vertical median=0.2593 (stddev=0.0005)
+
+[sharpen | cuda-sharp-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=15.0116, max=15.2784, avg=15.1545, median=15.1660, stddev=0.0817
+  CUDA Breakdown (median ms): H2D=2.0295, Kernel=2.2750, D2H=1.9056, CUDA Total=15.1539
+  Kernel-Only (ms): min=2.2365, max=2.3228, avg=2.2797, median=2.2750, stddev=0.0399
+  Separable Passes (ms): Horizontal median=1.2271 (stddev=0.0109), Vertical median=1.0492 (stddev=0.0309)
+
+Exported 4 benchmark row(s) to /tmp/tc_k5_32x8.csv
+--- k=5 tile=32x16 ---
+[sharpen | cuda-sharp-opt | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.4602, max=0.4909, avg=0.4703, median=0.4666, stddev=0.0107
+  CUDA Breakdown (median ms): H2D=0.0908, Kernel=0.1260, D2H=0.0759, CUDA Total=0.4598
+  Kernel-Only (ms): min=0.1210, max=0.1279, avg=0.1255, median=0.1260, stddev=0.0020
+  Separable Passes (ms): Horizontal median=0.0624 (stddev=0.0021), Vertical median=0.0632 (stddev=0.0006)
+
+[sharpen | cuda-sharp-opt | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=1.2708, max=1.3089, avg=1.2882, median=1.2849, stddev=0.0145
+  CUDA Breakdown (median ms): H2D=0.2417, Kernel=0.3357, D2H=0.2200, CUDA Total=1.2727
+  Kernel-Only (ms): min=0.3324, max=0.3410, avg=0.3363, median=0.3357, stddev=0.0029
+  Separable Passes (ms): Horizontal median=0.1628 (stddev=0.0029), Vertical median=0.1721 (stddev=0.0004)
+
+[sharpen | cuda-sharp-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.9721, max=3.3569, avg=3.1158, median=3.1003, stddev=0.1242
+  CUDA Breakdown (median ms): H2D=0.5242, Kernel=0.7101, D2H=0.4836, CUDA Total=3.0891
+  Kernel-Only (ms): min=0.7081, max=0.7169, avg=0.7105, median=0.7101, stddev=0.0025
+  Separable Passes (ms): Horizontal median=0.3421 (stddev=0.0023), Vertical median=0.3681 (stddev=0.0005)
+
+[sharpen | cuda-sharp-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=15.7074, max=16.6120, avg=16.1052, median=15.9945, stddev=0.3098
+  CUDA Breakdown (median ms): H2D=2.0465, Kernel=2.8760, D2H=1.9042, CUDA Total=15.9822
+  Kernel-Only (ms): min=2.8652, max=2.9136, avg=2.8855, median=2.8760, stddev=0.0187
+  Separable Passes (ms): Horizontal median=1.3917 (stddev=0.0111), Vertical median=1.4854 (stddev=0.0079)
+
+Exported 4 benchmark row(s) to /tmp/tc_k5_32x16.csv
+--- k=5 tile=auto ---
+[sharpen | cuda-sharp-opt | 640x480x3] (warmup=3, iters=10)
+  End-to-End (ms): min=0.4803, max=0.4969, avg=0.4921, median=0.4942, stddev=0.0055
+  CUDA Breakdown (median ms): H2D=0.0884, Kernel=0.1436, D2H=0.0804, CUDA Total=0.4874
+  Kernel-Only (ms): min=0.1415, max=0.1461, avg=0.1441, median=0.1436, stddev=0.0014
+  Separable Passes (ms): Horizontal median=0.0699 (stddev=0.0013), Vertical median=0.0737 (stddev=0.0003)
+
+[sharpen | cuda-sharp-opt | 1280x720x3] (warmup=3, iters=10)
+  End-to-End (ms): min=1.3373, max=1.4363, avg=1.3889, median=1.3856, stddev=0.0318
+  CUDA Breakdown (median ms): H2D=0.2424, Kernel=0.3941, D2H=0.2181, CUDA Total=1.3751
+  Kernel-Only (ms): min=0.3928, max=0.3972, avg=0.3944, median=0.3941, stddev=0.0013
+  Separable Passes (ms): Horizontal median=0.1922 (stddev=0.0014), Vertical median=0.2014 (stddev=0.0006)
+
+[sharpen | cuda-sharp-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=2.9743, max=3.1396, avg=3.0238, median=3.0151, stddev=0.0511
+  CUDA Breakdown (median ms): H2D=0.5212, Kernel=0.8599, D2H=0.4848, CUDA Total=3.0055
+  Kernel-Only (ms): min=0.8528, max=0.8614, avg=0.8587, median=0.8599, stddev=0.0032
+  Separable Passes (ms): Horizontal median=0.4204 (stddev=0.0032), Vertical median=0.4385 (stddev=0.0008)
+
+[sharpen | cuda-sharp-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=16.8500, max=18.1650, avg=17.3422, median=17.2483, stddev=0.3922
+  CUDA Breakdown (median ms): H2D=2.0483, Kernel=3.3456, D2H=1.9032, CUDA Total=17.2321
+  Kernel-Only (ms): min=3.3406, max=3.4554, avg=3.3866, median=3.3456, stddev=0.0567
+  Separable Passes (ms): Horizontal median=1.6252 (stddev=0.0294), Vertical median=1.7204 (stddev=0.0273)
+
+Exported 4 benchmark row(s) to /tmp/tc_k5_auto.csv
+=== Tile Sweep (k=7, sigma=1.6, amount=1.5, 1080p & 4K) ===
+--- k=7 tile=16x16 ---
+[sharpen | cuda-sharp-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=3.2380, max=3.3770, avg=3.3039, median=3.2907, stddev=0.0500
+  CUDA Breakdown (median ms): H2D=0.5235, Kernel=1.1387, D2H=0.4846, CUDA Total=3.2824
+  Kernel-Only (ms): min=1.1358, max=1.1437, avg=1.1389, median=1.1387, stddev=0.0025
+  Separable Passes (ms): Horizontal median=0.5428 (stddev=0.0025), Vertical median=0.5960 (stddev=0.0005)
+
+[sharpen | cuda-sharp-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=17.0071, max=17.3822, avg=17.1712, median=17.1552, stddev=0.1103
+  CUDA Breakdown (median ms): H2D=2.0381, Kernel=4.1721, D2H=1.9044, CUDA Total=17.1432
+  Kernel-Only (ms): min=4.1075, max=4.1784, avg=4.1546, median=4.1721, stddev=0.0319
+  Separable Passes (ms): Horizontal median=1.9571 (stddev=0.0183), Vertical median=2.2159 (stddev=0.0136)
+
+Exported 2 benchmark row(s) to /tmp/tc_k7_16x16.csv
+--- k=7 tile=32x8 ---
+[sharpen | cuda-sharp-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=3.0452, max=3.1924, avg=3.1023, median=3.0954, stddev=0.0473
+  CUDA Breakdown (median ms): H2D=0.5210, Kernel=0.9122, D2H=0.4845, CUDA Total=3.0866
+  Kernel-Only (ms): min=0.9098, max=0.9139, avg=0.9120, median=0.9122, stddev=0.0016
+  Separable Passes (ms): Horizontal median=0.4349 (stddev=0.0012), Vertical median=0.4772 (stddev=0.0008)
+
+[sharpen | cuda-sharp-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=16.3566, max=16.7166, avg=16.5818, median=16.6092, stddev=0.0972
+  CUDA Breakdown (median ms): H2D=2.0378, Kernel=3.5690, D2H=1.9039, CUDA Total=16.5977
+  Kernel-Only (ms): min=3.3533, max=3.5718, avg=3.5475, median=3.5690, stddev=0.0682
+  Separable Passes (ms): Horizontal median=1.6896 (stddev=0.0354), Vertical median=1.8794 (stddev=0.0329)
+
+Exported 2 benchmark row(s) to /tmp/tc_k7_32x8.csv
+--- k=7 tile=32x16 ---
+[sharpen | cuda-sharp-opt | 1920x1080x3] (warmup=3, iters=10)
+  End-to-End (ms): min=3.0601, max=3.1344, avg=3.0985, median=3.1033, stddev=0.0303
+  CUDA Breakdown (median ms): H2D=0.5224, Kernel=0.9456, D2H=0.4842, CUDA Total=3.0948
+  Kernel-Only (ms): min=0.9450, max=0.9484, avg=0.9459, median=0.9456, stddev=0.0010
+  Separable Passes (ms): Horizontal median=0.4497 (stddev=0.0016), Vertical median=0.4956 (stddev=0.0007)
+
+[sharpen | cuda-sharp-opt | 3840x2160x3] (warmup=3, iters=10)
+  End-to-End (ms): min=16.6621, max=16.9754, avg=16.7850, median=16.7967, stddev=0.1114
+  CUDA Breakdown (median ms): H2D=2.0414, Kernel=3.7270, D2H=1.9069, CUDA Total=16.7844
+  Kernel-Only (ms): min=3.7243, max=3.7307, avg=3.7272, median=3.7270, stddev=0.0022
+  Separable Passes (ms): Horizontal median=1.7663 (stddev=0.0016), Vertical median=1.9620 (stddev=0.0013)
+
+Exported 2 benchmark row(s) to /tmp/tc_k7_32x16.csv

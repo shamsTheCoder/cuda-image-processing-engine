@@ -1,0 +1,161 @@
+$ ./build/app/benchmark_runner --op histogram --backend all --counts 1048576,16777216 --distribution all --warmup 3 --iterations 10 --csv '/kaggle/working/kaggle_verification/benchmarks/bench_histogram_t4.csv'
+
+[histogram | cpu | uniform | N=1048576] (warmup=3, iters=10)
+  Throughput: 134.75 Melem/s, Effective Bandwidth=0.1350 GB/s
+  End-to-End (ms): min=7.5656, max=8.1287, avg=7.8366, median=7.7814, stddev=0.2070
+  CPU Execution (ms): median=7.7814, avg=7.8366
+[histogram | cuda-histogram-baseline | uniform | N=1048576] (warmup=3, iters=10)
+  Throughput: 1049.12 Melem/s, Effective Bandwidth=1.0512 GB/s
+  End-to-End (ms): min=0.9905, max=1.0463, avg=1.0049, median=0.9995, stddev=0.0168
+  CUDA Breakdown (median ms): H2D=0.2982, Kernel=0.4225, D2H=0.0152, CUDA Total=0.9905
+  Kernel-Only (ms): min=0.4208, max=0.4234, avg=0.4222, median=0.4225, stddev=0.0010
+[histogram | cuda-histogram-opt | uniform | N=1048576] (warmup=3, iters=10)
+  Throughput: 3584.79 Melem/s, Effective Bandwidth=3.5918 GB/s
+  End-to-End (ms): min=0.2780, max=0.3342, avg=0.2978, median=0.2925, stddev=0.0192
+  CUDA Breakdown (median ms): H2D=0.0948, Kernel=0.0860, D2H=0.0100, CUDA Total=0.2890
+  Kernel-Only (ms): min=0.0806, max=0.0900, avg=0.0855, median=0.0860, stddev=0.0034
+[histogram | cuda-histogram-advanced | uniform | N=1048576] (warmup=3, iters=10)
+  Throughput: 3505.69 Melem/s, Effective Bandwidth=3.5125 GB/s
+  End-to-End (ms): min=0.2883, max=0.3416, avg=0.3044, median=0.2991, stddev=0.0163
+  CUDA Breakdown (median ms): H2D=0.0939, Kernel=0.0898, D2H=0.0067, CUDA Total=0.2945
+  Kernel-Only (ms): min=0.0860, max=0.0924, avg=0.0891, median=0.0898, stddev=0.0026
+  Comparison (uniform, N=1048576, cuda-histogram-baseline): CPU/GPU E2E Speedup=7.79x
+  Comparison (uniform, N=1048576, cuda-histogram-opt): CPU/GPU E2E Speedup=26.60x
+  Comparison (uniform, N=1048576, cuda-histogram-advanced): CPU/GPU E2E Speedup=26.02x
+  cuda-histogram-opt vs cuda-histogram-baseline (uniform, N=1048576): E2E=3.42x, CUDA Total=3.43x, Kernel=4.91x
+  cuda-histogram-advanced vs cuda-histogram-baseline (uniform, N=1048576): E2E=3.34x, CUDA Total=3.36x, Kernel=4.71x
+  cuda-histogram-advanced vs cuda-histogram-opt (uniform, N=1048576): E2E=0.98x, CUDA Total=0.98x, Kernel=0.96x
+
+[histogram | cpu | uniform | N=16777216] (warmup=3, iters=10)
+  Throughput: 130.00 Melem/s, Effective Bandwidth=0.1300 GB/s
+  End-to-End (ms): min=127.2123, max=130.7736, avg=128.9169, median=129.0577, stddev=1.1186
+  CPU Execution (ms): median=129.0577, avg=128.9169
+[histogram | cuda-histogram-baseline | uniform | N=16777216] (warmup=3, iters=10)
+  Throughput: 1515.08 Melem/s, Effective Bandwidth=1.5153 GB/s
+  End-to-End (ms): min=10.7234, max=11.2075, avg=11.0296, median=11.0735, stddev=0.1732
+  CUDA Breakdown (median ms): H2D=3.8501, Kernel=6.5080, D2H=0.0247, CUDA Total=11.0526
+  Kernel-Only (ms): min=6.5020, max=6.5109, avg=6.5072, median=6.5080, stddev=0.0031
+[histogram | cuda-histogram-opt | uniform | N=16777216] (warmup=3, iters=10)
+  Throughput: 3315.79 Melem/s, Effective Bandwidth=3.3162 GB/s
+  End-to-End (ms): min=4.6682, max=5.4093, avg=5.0249, median=5.0598, stddev=0.2094
+  CUDA Breakdown (median ms): H2D=1.3946, Kernel=0.9846, D2H=0.0084, CUDA Total=5.0528
+  Kernel-Only (ms): min=0.9776, max=1.3748, avg=1.0232, median=0.9846, stddev=0.1237
+[histogram | cuda-histogram-advanced | uniform | N=16777216] (warmup=3, iters=10)
+  Throughput: 3388.00 Melem/s, Effective Bandwidth=3.3884 GB/s
+  End-to-End (ms): min=4.8039, max=5.6778, avg=5.0485, median=4.9520, stddev=0.2690
+  CUDA Breakdown (median ms): H2D=1.3992, Kernel=1.2097, D2H=0.0089, CUDA Total=4.9455
+  Kernel-Only (ms): min=1.1511, max=1.2152, avg=1.2046, median=1.2097, stddev=0.0191
+  Comparison (uniform, N=16777216, cuda-histogram-baseline): CPU/GPU E2E Speedup=11.65x
+  Comparison (uniform, N=16777216, cuda-histogram-opt): CPU/GPU E2E Speedup=25.51x
+  Comparison (uniform, N=16777216, cuda-histogram-advanced): CPU/GPU E2E Speedup=26.06x
+  cuda-histogram-opt vs cuda-histogram-baseline (uniform, N=16777216): E2E=2.19x, CUDA Total=2.19x, Kernel=6.61x
+  cuda-histogram-advanced vs cuda-histogram-baseline (uniform, N=16777216): E2E=2.24x, CUDA Total=2.23x, Kernel=5.38x
+  cuda-histogram-advanced vs cuda-histogram-opt (uniform, N=16777216): E2E=1.02x, CUDA Total=1.02x, Kernel=0.81x
+
+[histogram | cpu | skewed | N=1048576] (warmup=3, iters=10)
+  Throughput: 130.83 Melem/s, Effective Bandwidth=0.1311 GB/s
+  End-to-End (ms): min=7.9468, max=8.1374, avg=8.0284, median=8.0150, stddev=0.0713
+  CPU Execution (ms): median=8.0150, avg=8.0284
+[histogram | cuda-histogram-baseline | skewed | N=1048576] (warmup=3, iters=10)
+  Throughput: 500.45 Melem/s, Effective Bandwidth=0.5014 GB/s
+  End-to-End (ms): min=2.0729, max=2.1381, avg=2.0974, median=2.0953, stddev=0.0232
+  CUDA Breakdown (median ms): H2D=0.3007, Kernel=1.5158, D2H=0.0165, CUDA Total=2.0833
+  Kernel-Only (ms): min=1.5142, max=1.5401, avg=1.5180, median=1.5158, stddev=0.0078
+[histogram | cuda-histogram-opt | skewed | N=1048576] (warmup=3, iters=10)
+  Throughput: 815.55 Melem/s, Effective Bandwidth=0.8171 GB/s
+  End-to-End (ms): min=1.2545, max=1.3407, avg=1.2888, median=1.2857, stddev=0.0259
+  CUDA Breakdown (median ms): H2D=0.0969, Kernel=1.0695, D2H=0.0073, CUDA Total=1.2773
+  Kernel-Only (ms): min=1.0495, max=1.1074, avg=1.0737, median=1.0695, stddev=0.0191
+[histogram | cuda-histogram-advanced | skewed | N=1048576] (warmup=3, iters=10)
+  Throughput: 4339.77 Melem/s, Effective Bandwidth=4.3482 GB/s
+  End-to-End (ms): min=0.2373, max=0.2500, avg=0.2424, median=0.2416, stddev=0.0042
+  CUDA Breakdown (median ms): H2D=0.0930, Kernel=0.0377, D2H=0.0114, CUDA Total=0.2379
+  Kernel-Only (ms): min=0.0320, max=0.0398, avg=0.0363, median=0.0377, stddev=0.0034
+  Comparison (skewed, N=1048576, cuda-histogram-baseline): CPU/GPU E2E Speedup=3.83x
+  Comparison (skewed, N=1048576, cuda-histogram-opt): CPU/GPU E2E Speedup=6.23x
+  Comparison (skewed, N=1048576, cuda-histogram-advanced): CPU/GPU E2E Speedup=33.17x
+  cuda-histogram-opt vs cuda-histogram-baseline (skewed, N=1048576): E2E=1.63x, CUDA Total=1.63x, Kernel=1.42x
+  cuda-histogram-advanced vs cuda-histogram-baseline (skewed, N=1048576): E2E=8.67x, CUDA Total=8.76x, Kernel=40.25x
+  cuda-histogram-advanced vs cuda-histogram-opt (skewed, N=1048576): E2E=5.32x, CUDA Total=5.37x, Kernel=28.40x
+
+[histogram | cpu | skewed | N=16777216] (warmup=3, iters=10)
+  Throughput: 128.69 Melem/s, Effective Bandwidth=0.1287 GB/s
+  End-to-End (ms): min=129.5683, max=132.1083, avg=130.4999, median=130.3715, stddev=0.7892
+  CPU Execution (ms): median=130.3715, avg=130.4999
+[histogram | cuda-histogram-baseline | skewed | N=16777216] (warmup=3, iters=10)
+  Throughput: 587.64 Melem/s, Effective Bandwidth=0.5877 GB/s
+  End-to-End (ms): min=17.8847, max=28.7194, avg=26.9034, median=28.5502, stddev=3.6918
+  CUDA Breakdown (median ms): H2D=3.8471, Kernel=24.0100, D2H=0.0295, CUDA Total=28.5294
+  Kernel-Only (ms): min=13.5556, max=24.0178, avg=22.3733, median=24.0100, stddev=3.6141
+[histogram | cuda-histogram-opt | skewed | N=16777216] (warmup=3, iters=10)
+  Throughput: 1164.16 Melem/s, Effective Bandwidth=1.1643 GB/s
+  End-to-End (ms): min=13.7988, max=14.5829, avg=14.2556, median=14.4115, stddev=0.3289
+  CUDA Breakdown (median ms): H2D=1.3993, Kernel=9.3473, D2H=0.0061, CUDA Total=14.3950
+  Kernel-Only (ms): min=9.3439, max=9.3835, avg=9.3567, median=9.3473, stddev=0.0150
+[histogram | cuda-histogram-advanced | skewed | N=16777216] (warmup=3, iters=10)
+  Throughput: 3964.59 Melem/s, Effective Bandwidth=3.9651 GB/s
+  End-to-End (ms): min=4.1693, max=4.6494, avg=4.2959, median=4.2318, stddev=0.1554
+  CUDA Breakdown (median ms): H2D=1.3989, Kernel=0.2762, D2H=0.0040, CUDA Total=4.2250
+  Kernel-Only (ms): min=0.2693, max=0.2771, avg=0.2747, median=0.2762, stddev=0.0027
+  Comparison (skewed, N=16777216, cuda-histogram-baseline): CPU/GPU E2E Speedup=4.57x
+  Comparison (skewed, N=16777216, cuda-histogram-opt): CPU/GPU E2E Speedup=9.05x
+  Comparison (skewed, N=16777216, cuda-histogram-advanced): CPU/GPU E2E Speedup=30.81x
+  cuda-histogram-opt vs cuda-histogram-baseline (skewed, N=16777216): E2E=1.98x, CUDA Total=1.98x, Kernel=2.57x
+  cuda-histogram-advanced vs cuda-histogram-baseline (skewed, N=16777216): E2E=6.75x, CUDA Total=6.75x, Kernel=86.92x
+  cuda-histogram-advanced vs cuda-histogram-opt (skewed, N=16777216): E2E=3.41x, CUDA Total=3.41x, Kernel=33.84x
+
+[histogram | cpu | constant | N=1048576] (warmup=3, iters=10)
+  Throughput: 131.18 Melem/s, Effective Bandwidth=0.1314 GB/s
+  End-to-End (ms): min=7.6375, max=8.2504, avg=7.9435, median=7.9934, stddev=0.1806
+  CPU Execution (ms): median=7.9934, avg=7.9435
+[histogram | cuda-histogram-baseline | constant | N=1048576] (warmup=3, iters=10)
+  Throughput: 720.62 Melem/s, Effective Bandwidth=0.7220 GB/s
+  End-to-End (ms): min=1.4388, max=1.4794, avg=1.4571, median=1.4551, stddev=0.0126
+  CUDA Breakdown (median ms): H2D=0.3043, Kernel=0.8812, D2H=0.0142, CUDA Total=1.4452
+  Kernel-Only (ms): min=0.8799, max=0.8824, avg=0.8812, median=0.8812, stddev=0.0009
+[histogram | cuda-histogram-opt | constant | N=1048576] (warmup=3, iters=10)
+  Throughput: 1204.01 Melem/s, Effective Bandwidth=1.2064 GB/s
+  End-to-End (ms): min=0.8576, max=0.8956, avg=0.8722, median=0.8709, stddev=0.0127
+  CUDA Breakdown (median ms): H2D=0.1281, Kernel=0.6291, D2H=0.0073, CUDA Total=0.8668
+  Kernel-Only (ms): min=0.6152, max=0.6552, avg=0.6306, median=0.6291, stddev=0.0116
+[histogram | cuda-histogram-advanced | constant | N=1048576] (warmup=3, iters=10)
+  Throughput: 4032.90 Melem/s, Effective Bandwidth=4.0408 GB/s
+  End-to-End (ms): min=0.2443, max=0.3367, avg=0.2655, median=0.2600, stddev=0.0265
+  CUDA Breakdown (median ms): H2D=0.1227, Kernel=0.0216, D2H=0.0079, CUDA Total=0.2557
+  Kernel-Only (ms): min=0.0204, max=0.0249, avg=0.0222, median=0.0216, stddev=0.0019
+  Comparison (constant, N=1048576, cuda-histogram-baseline): CPU/GPU E2E Speedup=5.49x
+  Comparison (constant, N=1048576, cuda-histogram-opt): CPU/GPU E2E Speedup=9.18x
+  Comparison (constant, N=1048576, cuda-histogram-advanced): CPU/GPU E2E Speedup=30.74x
+  cuda-histogram-opt vs cuda-histogram-baseline (constant, N=1048576): E2E=1.67x, CUDA Total=1.67x, Kernel=1.40x
+  cuda-histogram-advanced vs cuda-histogram-baseline (constant, N=1048576): E2E=5.60x, CUDA Total=5.65x, Kernel=40.80x
+  cuda-histogram-advanced vs cuda-histogram-opt (constant, N=1048576): E2E=3.35x, CUDA Total=3.39x, Kernel=29.13x
+
+[histogram | cpu | constant | N=16777216] (warmup=3, iters=10)
+  Throughput: 129.07 Melem/s, Effective Bandwidth=0.1291 GB/s
+  End-to-End (ms): min=127.5273, max=152.9787, avg=132.2502, median=129.9819, stddev=7.4217
+  CPU Execution (ms): median=129.9819, avg=132.2502
+[histogram | cuda-histogram-baseline | constant | N=16777216] (warmup=3, iters=10)
+  Throughput: 674.44 Melem/s, Effective Bandwidth=0.6745 GB/s
+  End-to-End (ms): min=20.4257, max=29.2788, avg=24.7988, median=24.8757, stddev=4.4064
+  CUDA Breakdown (median ms): H2D=3.7619, Kernel=20.5568, D2H=0.0213, CUDA Total=24.8618
+  Kernel-Only (ms): min=16.0969, max=24.5636, avg=20.3765, median=20.5568, stddev=4.4138
+[histogram | cuda-histogram-opt | constant | N=16777216] (warmup=3, iters=10)
+  Throughput: 1103.44 Melem/s, Effective Bandwidth=1.1036 GB/s
+  End-to-End (ms): min=14.7269, max=16.4555, avg=15.3654, median=15.2044, stddev=0.5769
+  CUDA Breakdown (median ms): H2D=1.9317, Kernel=9.7553, D2H=0.0093, CUDA Total=15.1933
+  Kernel-Only (ms): min=9.6717, max=11.2314, avg=10.0667, median=9.7553, stddev=0.6175
+[histogram | cuda-histogram-advanced | constant | N=16777216] (warmup=3, iters=10)
+  Throughput: 3059.04 Melem/s, Effective Bandwidth=3.0594 GB/s
+  End-to-End (ms): min=4.9172, max=5.8327, avg=5.4282, median=5.4845, stddev=0.3694
+  CUDA Breakdown (median ms): H2D=1.9431, Kernel=0.2658, D2H=0.0081, CUDA Total=5.4746
+  Kernel-Only (ms): min=0.2637, max=0.2706, avg=0.2666, median=0.2658, stddev=0.0023
+  Comparison (constant, N=16777216, cuda-histogram-baseline): CPU/GPU E2E Speedup=5.23x
+  Comparison (constant, N=16777216, cuda-histogram-opt): CPU/GPU E2E Speedup=8.55x
+  Comparison (constant, N=16777216, cuda-histogram-advanced): CPU/GPU E2E Speedup=23.70x
+  cuda-histogram-opt vs cuda-histogram-baseline (constant, N=16777216): E2E=1.64x, CUDA Total=1.64x, Kernel=2.11x
+  cuda-histogram-advanced vs cuda-histogram-baseline (constant, N=16777216): E2E=4.54x, CUDA Total=4.54x, Kernel=77.33x
+  cuda-histogram-advanced vs cuda-histogram-opt (constant, N=16777216): E2E=2.77x, CUDA Total=2.78x, Kernel=36.70x
+
+Exported 24 histogram benchmark row(s) to /kaggle/working/kaggle_verification/benchmarks/bench_histogram_t4.csv
+
+[exit_code=0]

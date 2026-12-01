@@ -1,0 +1,38 @@
+=== Configure CUDA build ===
+-- OpenCV version: 4.6.0
+-- OpenCV modules: opencv_core;opencv_imgcodecs
+-- CUDA backend: ENABLED (architectures: 75)
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /content/cuda-image-processing-engine/build
+=== Compile (-j2) ===
+[  6%] Built target gtest
+[ 15%] Built target gtest_main
+[ 15%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/filter_kernels.cpp.o
+[ 21%] Built target gmock
+[ 24%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/processor.cpp.o
+[ 27%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/brightness_contrast.cpp.o
+[ 33%] Built target gmock_main
+[ 36%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/gaussian_blur.cpp.o
+[ 39%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/grayscale.cpp.o
+[ 42%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/cuda_ops.cu.o
+[ 45%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/gaussian_blur.cu.o
+[ 48%] Linking CXX static library libimgproc_engine.a
+[ 63%] Built target imgproc_engine
+[ 66%] Building CXX object CMakeFiles/imgproc_cli.dir/app/main.cpp.o
+[ 69%] Building CXX object CMakeFiles/benchmark_runner.dir/app/benchmark_main.cpp.o
+[ 72%] Linking CXX executable app/imgproc_cli
+[ 75%] Linking CXX executable app/benchmark_runner
+[ 75%] Built target imgproc_cli
+[ 78%] Building CXX object tests/CMakeFiles/test_foundation.dir/test_foundation.cpp.o
+[ 78%] Built target benchmark_runner
+[ 81%] Building CXX object tests/CMakeFiles/test_cpu_ops.dir/test_cpu_ops.cpp.o
+[ 84%] Linking CXX executable test_foundation
+[ 87%] Linking CXX executable test_cpu_ops
+[ 87%] Built target test_cpu_ops
+[ 90%] Building CXX object tests/CMakeFiles/test_cuda_parity.dir/test_cuda_parity.cpp.o
+[ 90%] Built target test_foundation
+[ 93%] Linking CXX executable test_benchmark
+[ 96%] Built target test_benchmark
+[100%] Linking CXX executable test_cuda_parity
+[100%] Built target test_cuda_parity

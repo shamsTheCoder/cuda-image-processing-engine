@@ -1,0 +1,12 @@
+=== Nsight Systems 1080p Sharpen Timeline Summary ===
+
+[sharpen_baseline] total_kernels=13, cudaMalloc_calls=39
+  kernel sharpen_baseline_kernel: launches=13, median=2454.91 us, min=2452.93 us, max=2457.22 us
+
+[sharpen_opt] total_kernels=13, cudaMalloc_calls=6
+  kernel sharpen_baseline_kernel: launches=13, median=2393.25 us, min=2391.65 us, max=2394.79 us
+
+[sharpen_sharp_opt_32x8] total_kernels=26, cudaMalloc_calls=7
+  kernel sharpen_horizontal_shared_kernel: launches=13, median=493.27 us, min=492.35 us, max=494.30 us
+  kernel sharpen_vertical_fused_shared_kernel: launches=13, median=518.94 us, min=518.20 us, max=520.18 us
+  inter_pass_gap (H->V): count=13, median=6.27 us, min=6.05 us

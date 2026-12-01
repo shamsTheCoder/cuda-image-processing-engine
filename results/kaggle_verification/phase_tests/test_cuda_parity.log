@@ -1,0 +1,125 @@
+$ /tmp/cuda_engine_src/build/tests/test_cuda_parity
+
+Running main() from /tmp/cuda_engine_src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 41 tests from 11 test suites.
+[----------] Global test environment set-up.
+[----------] 6 tests from CudaGrayscaleParityTest
+[ RUN      ] CudaGrayscaleParityTest.PrimaryColorsMatchCpu
+[       OK ] CudaGrayscaleParityTest.PrimaryColorsMatchCpu (343 ms)
+[ RUN      ] CudaGrayscaleParityTest.SinglePixel1x1MatchesCpu
+[       OK ] CudaGrayscaleParityTest.SinglePixel1x1MatchesCpu (0 ms)
+[ RUN      ] CudaGrayscaleParityTest.OddDimensionsMatchCpu
+[       OK ] CudaGrayscaleParityTest.OddDimensionsMatchCpu (12 ms)
+[ RUN      ] CudaGrayscaleParityTest.LargerImageMatchesCpu
+[       OK ] CudaGrayscaleParityTest.LargerImageMatchesCpu (298 ms)
+[ RUN      ] CudaGrayscaleParityTest.TimingMetricsArePopulated
+[       OK ] CudaGrayscaleParityTest.TimingMetricsArePopulated (5 ms)
+[ RUN      ] CudaGrayscaleParityTest.RejectsUnsupportedChannelsAndInvalidInputCleanly
+[       OK ] CudaGrayscaleParityTest.RejectsUnsupportedChannelsAndInvalidInputCleanly (0 ms)
+[----------] 6 tests from CudaGrayscaleParityTest (660 ms total)
+
+[----------] 5 tests from CudaBrightnessContrastParityTest
+[ RUN      ] CudaBrightnessContrastParityTest.IdentityAndExtremeClampingMatchCpu
+[       OK ] CudaBrightnessContrastParityTest.IdentityAndExtremeClampingMatchCpu (1 ms)
+[ RUN      ] CudaBrightnessContrastParityTest.SinglePixel1x1MatchesCpu
+[       OK ] CudaBrightnessContrastParityTest.SinglePixel1x1MatchesCpu (0 ms)
+[ RUN      ] CudaBrightnessContrastParityTest.OddDimensionsAndMultiChannelMatchCpu
+[       OK ] CudaBrightnessContrastParityTest.OddDimensionsAndMultiChannelMatchCpu (30 ms)
+[ RUN      ] CudaBrightnessContrastParityTest.FullHdMatchesCpuAndPopulatesTimings
+[       OK ] CudaBrightnessContrastParityTest.FullHdMatchesCpuAndPopulatesTimings (709 ms)
+[ RUN      ] CudaBrightnessContrastParityTest.RejectsInvalidParamsAndInputsCleanly
+[       OK ] CudaBrightnessContrastParityTest.RejectsInvalidParamsAndInputsCleanly (0 ms)
+[----------] 5 tests from CudaBrightnessContrastParityTest (741 ms total)
+
+[----------] 4 tests from CudaGaussianBlurParityTest
+[ RUN      ] CudaGaussianBlurParityTest.ThreeFiveAndSevenKernelsMatchCpu
+[       OK ] CudaGaussianBlurParityTest.ThreeFiveAndSevenKernelsMatchCpu (26 ms)
+[ RUN      ] CudaGaussianBlurParityTest.SinglePixelSmallerThanKernelAndMultiChannelMatchCpu
+[       OK ] CudaGaussianBlurParityTest.SinglePixelSmallerThanKernelAndMultiChannelMatchCpu (5 ms)
+[ RUN      ] CudaGaussianBlurParityTest.FullHdMatchesCpuAndPopulatesTimings
+[       OK ] CudaGaussianBlurParityTest.FullHdMatchesCpuAndPopulatesTimings (2510 ms)
+[ RUN      ] CudaGaussianBlurParityTest.RejectsInvalidParamsCleanly
+[       OK ] CudaGaussianBlurParityTest.RejectsInvalidParamsCleanly (0 ms)
+[----------] 4 tests from CudaGaussianBlurParityTest (2542 ms total)
+
+[----------] 4 tests from CudaSharpenParityTest
+[ RUN      ] CudaSharpenParityTest.ZeroDefaultAndStrongerAmountsMatchCpu
+[       OK ] CudaSharpenParityTest.ZeroDefaultAndStrongerAmountsMatchCpu (12 ms)
+[ RUN      ] CudaSharpenParityTest.ConstantSinglePixelOddAndMultiChannelMatchCpu
+[       OK ] CudaSharpenParityTest.ConstantSinglePixelOddAndMultiChannelMatchCpu (3 ms)
+[ RUN      ] CudaSharpenParityTest.FullHdMatchesCpuAndPopulatesTimings
+[       OK ] CudaSharpenParityTest.FullHdMatchesCpuAndPopulatesTimings (2534 ms)
+[ RUN      ] CudaSharpenParityTest.RejectsInvalidParamsCleanly
+[       OK ] CudaSharpenParityTest.RejectsInvalidParamsCleanly (0 ms)
+[----------] 4 tests from CudaSharpenParityTest (2551 ms total)
+
+[----------] 4 tests from CudaSobelParityTest
+[ RUN      ] CudaSobelParityTest.GrayscaleBgrAndBgraMatchCpu
+[       OK ] CudaSobelParityTest.GrayscaleBgrAndBgraMatchCpu (4 ms)
+[ RUN      ] CudaSobelParityTest.ConstantSinglePixelAndDegenerateDimensionsMatchCpu
+[       OK ] CudaSobelParityTest.ConstantSinglePixelAndDegenerateDimensionsMatchCpu (1 ms)
+[ RUN      ] CudaSobelParityTest.FullHdMatchesCpuAndPopulatesTimings
+[       OK ] CudaSobelParityTest.FullHdMatchesCpuAndPopulatesTimings (892 ms)
+[ RUN      ] CudaSobelParityTest.RejectsInvalidInputsCleanly
+[       OK ] CudaSobelParityTest.RejectsInvalidInputsCleanly (0 ms)
+[----------] 4 tests from CudaSobelParityTest (898 ms total)
+
+[----------] 3 tests from CudaOptMemoryTest
+[ RUN      ] CudaOptMemoryTest.ReusesBuffersAcrossRepeatedGrowAndShrinkCallsWithExactParity
+[       OK ] CudaOptMemoryTest.ReusesBuffersAcrossRepeatedGrowAndShrinkCallsWithExactParity (19 ms)
+[ RUN      ] CudaOptMemoryTest.AlternatesAllOperationsAndMatchesFullHdBaseline
+[       OK ] CudaOptMemoryTest.AlternatesAllOperationsAndMatchesFullHdBaseline (114 ms)
+[ RUN      ] CudaOptMemoryTest.RespectsBoundedPinnedLimitAndPageableFallbackAndSupportsIndependentThreadContexts
+[       OK ] CudaOptMemoryTest.RespectsBoundedPinnedLimitAndPageableFallbackAndSupportsIndependentThreadContexts (3 ms)
+[----------] 3 tests from CudaOptMemoryTest (137 ms total)
+
+[----------] 3 tests from CudaSeparableGaussianTest
+[ RUN      ] CudaSeparableGaussianTest.MatchesCpuBaselineAndOptAcrossKernelSizesAndSigmas
+[       OK ] CudaSeparableGaussianTest.MatchesCpuBaselineAndOptAcrossKernelSizesAndSigmas (52 ms)
+[ RUN      ] CudaSeparableGaussianTest.HandlesAllChannelsSmallOddBoundaryAndConstantImages
+[       OK ] CudaSeparableGaussianTest.HandlesAllChannelsSmallOddBoundaryAndConstantImages (10 ms)
+[ RUN      ] CudaSeparableGaussianTest.ReusesIntermediateBufferOnRepeatedAndVariedSizesAndMatchesFullHd
+[       OK ] CudaSeparableGaussianTest.ReusesIntermediateBufferOnRepeatedAndVariedSizesAndMatchesFullHd (3477 ms)
+[----------] 3 tests from CudaSeparableGaussianTest (3540 ms total)
+
+[----------] 3 tests from CudaSharedGaussianTest
+[ RUN      ] CudaSharedGaussianTest.MatchesAllBackendsAcrossKernelsSigmasAndTileConfigs
+[       OK ] CudaSharedGaussianTest.MatchesAllBackendsAcrossKernelsSigmasAndTileConfigs (236 ms)
+[ RUN      ] CudaSharedGaussianTest.HandlesAllChannelsTinyOddPartialTilesConstantAndBorderImages
+[       OK ] CudaSharedGaussianTest.HandlesAllChannelsTinyOddPartialTilesConstantAndBorderImages (113 ms)
+[ RUN      ] CudaSharedGaussianTest.ReusesIntermediateBufferAndMatchesFullHdAcrossTiles
+[       OK ] CudaSharedGaussianTest.ReusesIntermediateBufferAndMatchesFullHdAcrossTiles (15427 ms)
+[----------] 3 tests from CudaSharedGaussianTest (15777 ms total)
+
+[----------] 3 tests from CudaSobelSharedTest
+[ RUN      ] CudaSobelSharedTest.MatchesCpuBaselineAndOptAcrossChannelsOddTinyAndPartialTiles
+[       OK ] CudaSobelSharedTest.MatchesCpuBaselineAndOptAcrossChannelsOddTinyAndPartialTiles (81 ms)
+[ RUN      ] CudaSobelSharedTest.HandlesEdgesBoundariesConstantAndContrastPatternsAcrossTiles
+[       OK ] CudaSobelSharedTest.HandlesEdgesBoundariesConstantAndContrastPatternsAcrossTiles (17 ms)
+[ RUN      ] CudaSobelSharedTest.ReusesBuffersAndMatchesFullHdAcrossTiles
+[       OK ] CudaSobelSharedTest.ReusesBuffersAndMatchesFullHdAcrossTiles (4653 ms)
+[----------] 3 tests from CudaSobelSharedTest (4752 ms total)
+
+[----------] 3 tests from CudaSharpOptTest
+[ RUN      ] CudaSharpOptTest.MatchesCpuBaselineAndOptAcrossKernelsSigmasAmountsAndTiles
+[       OK ] CudaSharpOptTest.MatchesCpuBaselineAndOptAcrossKernelsSigmasAmountsAndTiles (609 ms)
+[ RUN      ] CudaSharpOptTest.HandlesAllChannelsTinyOddPartialTilesConstantAndBorderImages
+[       OK ] CudaSharpOptTest.HandlesAllChannelsTinyOddPartialTilesConstantAndBorderImages (210 ms)
+[ RUN      ] CudaSharpOptTest.ReusesBuffersAndMatchesFullHdAcrossTiles
+[       OK ] CudaSharpOptTest.ReusesBuffersAndMatchesFullHdAcrossTiles (13543 ms)
+[----------] 3 tests from CudaSharpOptTest (14363 ms total)
+
+[----------] 3 tests from CudaPipelineTest
+[ RUN      ] CudaPipelineTest.MatchesSequentialCpuAndCudaAcrossConfigsAndDimensions
+[       OK ] CudaPipelineTest.MatchesSequentialCpuAndCudaAcrossConfigsAndDimensions (244 ms)
+[ RUN      ] CudaPipelineTest.SupportsBgraAndGrayscalePreservingAlphaAndEdgeDims
+[       OK ] CudaPipelineTest.SupportsBgraAndGrayscalePreservingAlphaAndEdgeDims (218 ms)
+[ RUN      ] CudaPipelineTest.ReusesBuffersWithoutIntermediateAllocAndHandlesResetAndErrors
+[       OK ] CudaPipelineTest.ReusesBuffersWithoutIntermediateAllocAndHandlesResetAndErrors (335 ms)
+[----------] 3 tests from CudaPipelineTest (798 ms total)
+
+[----------] Global test environment tear-down
+[==========] 41 tests from 11 test suites ran. (46766 ms total)
+[  PASSED  ] 41 tests.
+
+[exit_code=0]

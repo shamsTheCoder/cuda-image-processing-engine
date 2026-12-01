@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="505" viewBox="0 0 960 505" role="img" aria-label="Tesla T4 1080p End-to-End Time Breakdown">
+<style>
+  .bg { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1; }
+  .panel { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 1; }
+  .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 17px; font-weight: 700; fill: #0f172a; }
+  .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+  .panel-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #1e293b; }
+  .axis-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; fill: #334155; font-weight: 600; }
+  .tick { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10px; fill: #64748b; }
+  .val { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 9.5px; font-weight: 600; fill: #0f172a; }
+  .legend { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; fill: #334155; }
+  .note { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10px; fill: #475569; }
+  .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; }
+  .axis { stroke: #94a3b8; stroke-width: 1.2; }
+</style>
+<rect class="bg" x="0.5" y="0.5" width="959" height="504" rx="10"/>
+
+<text class="title" x="28" y="32">End-to-End Time Breakdown at 1920x1080 BGR (Tesla T4, ms)</text>
+<text class="subtitle" x="28" y="51">Baseline (cudaMalloc/cudaFree + pageable memcpy) vs. ExecutionContext Pinned/Reusable Pipelines</text>
+<rect x="28" y="64" width="11" height="11" rx="2" fill="#2563eb"/>
+<text class="legend" x="44" y="73.5">H2D DMA (h2d_ms)</text>
+<rect x="158.0" y="64" width="11" height="11" rx="2" fill="#16a34a"/>
+<text class="legend" x="174.0" y="73.5">GPU Kernel (kernel_ms)</text>
+<rect x="324.0" y="64" width="11" height="11" rx="2" fill="#f59e0b"/>
+<text class="legend" x="340.0" y="73.5">D2H DMA (d2h_ms)</text>
+<rect x="454.0" y="64" width="11" height="11" rx="2" fill="#64748b"/>
+<text class="legend" x="470.0" y="73.5">Host Staging, Alloc &amp; Sync Overhead</text>
+<rect class="panel" x="240" y="92" width="690" height="361" rx="6"/>
+<line class="grid" x1="240.0" y1="92" x2="240.0" y2="453"/>
+<text class="tick" x="240.0" y="469" text-anchor="middle">0 ms</text>
+<line class="grid" x1="331.7" y1="92" x2="331.7" y2="453"/>
+<text class="tick" x="331.7" y="469" text-anchor="middle">2 ms</text>
+<line class="grid" x1="423.3" y1="92" x2="423.3" y2="453"/>
+<text class="tick" x="423.3" y="469" text-anchor="middle">4 ms</text>
+<line class="grid" x1="515.0" y1="92" x2="515.0" y2="453"/>
+<text class="tick" x="515.0" y="469" text-anchor="middle">6 ms</text>
+<line class="grid" x1="606.7" y1="92" x2="606.7" y2="453"/>
+<text class="tick" x="606.7" y="469" text-anchor="middle">8 ms</text>
+<line class="grid" x1="698.3" y1="92" x2="698.3" y2="453"/>
+<text class="tick" x="698.3" y="469" text-anchor="middle">10 ms</text>
+<line class="axis" x1="240" y1="92" x2="240" y2="453"/>
+<line class="axis" x1="240" y1="453" x2="930" y2="453"/>
+<text class="axis-label" x="232" y="114.0" text-anchor="end">Grayscale (cuda-baseline)</text>
+<rect x="240.0" y="100.0" width="60.4" height="20" fill="#2563eb"/>
+<rect x="300.4" y="100.0" width="4.8" height="20" fill="#16a34a"/>
+<rect x="305.3" y="100.0" width="22.0" height="20" fill="#f59e0b"/>
+<rect x="327.3" y="100.0" width="30.8" height="20" fill="#64748b"/>
+<text class="val" x="364.0" y="114.0">2.57 ms (kern 0.11)</text>
+<text class="axis-label" x="232" y="150.2" text-anchor="end">Grayscale (cuda-opt)</text>
+<rect x="240.0" y="136.2" width="23.6" height="20" fill="#2563eb"/>
+<rect x="263.6" y="136.2" width="4.7" height="20" fill="#16a34a"/>
+<rect x="268.3" y="136.2" width="7.4" height="20" fill="#f59e0b"/>
+<rect x="275.7" y="136.2" width="33.9" height="20" fill="#64748b"/>
+<text class="val" x="315.6" y="150.2">1.52 ms (kern 0.10)</text>
+<text class="axis-label" x="232" y="186.2" text-anchor="end">Brightness/Contrast (cuda-baseline)</text>
+<rect x="240.0" y="172.2" width="59.1" height="20" fill="#2563eb"/>
+<rect x="299.1" y="172.2" width="8.0" height="20" fill="#16a34a"/>
+<rect x="307.1" y="172.2" width="58.2" height="20" fill="#f59e0b"/>
+<rect x="365.3" y="172.2" width="69.1" height="20" fill="#64748b"/>
+<text class="val" x="440.3" y="186.2">4.24 ms (kern 0.17)</text>
+<text class="axis-label" x="232" y="222.4" text-anchor="end">Brightness/Contrast (cuda-opt)</text>
+<rect x="240.0" y="208.4" width="23.9" height="20" fill="#2563eb"/>
+<rect x="263.9" y="208.4" width="7.9" height="20" fill="#16a34a"/>
+<rect x="271.8" y="208.4" width="22.1" height="20" fill="#f59e0b"/>
+<rect x="293.9" y="208.4" width="54.7" height="20" fill="#64748b"/>
+<text class="val" x="354.6" y="222.4">2.37 ms (kern 0.17)</text>
+<text class="axis-label" x="232" y="258.5" text-anchor="end">Sobel 3x3 (cuda-baseline)</text>
+<rect x="240.0" y="244.5" width="66.2" height="20" fill="#2563eb"/>
+<rect x="306.2" y="244.5" width="19.0" height="20" fill="#16a34a"/>
+<rect x="325.2" y="244.5" width="24.8" height="20" fill="#f59e0b"/>
+<rect x="350.1" y="244.5" width="36.9" height="20" fill="#64748b"/>
+<text class="val" x="392.9" y="258.5">3.21 ms (kern 0.41)</text>
+<text class="axis-label" x="232" y="294.6" text-anchor="end">Sobel 3x3 (cuda-sobel-shared)</text>
+<rect x="240.0" y="280.6" width="24.1" height="20" fill="#2563eb"/>
+<rect x="264.1" y="280.6" width="8.9" height="20" fill="#16a34a"/>
+<rect x="273.0" y="280.6" width="7.9" height="20" fill="#f59e0b"/>
+<rect x="280.9" y="280.6" width="69.1" height="20" fill="#64748b"/>
+<text class="val" x="356.0" y="294.6">2.40 ms (kern 0.19)</text>
+<text class="axis-label" x="232" y="330.7" text-anchor="end">Gaussian k=7 (cuda-baseline)</text>
+<rect x="240.0" y="316.7" width="60.5" height="20" fill="#2563eb"/>
+<rect x="300.5" y="316.7" width="212.6" height="20" fill="#16a34a"/>
+<rect x="513.1" y="316.7" width="65.6" height="20" fill="#f59e0b"/>
+<rect x="578.7" y="316.7" width="76.7" height="20" fill="#64748b"/>
+<text class="val" x="661.4" y="330.7">9.06 ms (kern 4.64)</text>
+<text class="axis-label" x="232" y="366.8" text-anchor="end">Gaussian k=7 (cuda-shared)</text>
+<rect x="240.0" y="352.8" width="24.4" height="20" fill="#2563eb"/>
+<rect x="264.4" y="352.8" width="31.9" height="20" fill="#16a34a"/>
+<rect x="296.3" y="352.8" width="22.2" height="20" fill="#f59e0b"/>
+<rect x="318.5" y="352.8" width="64.3" height="20" fill="#64748b"/>
+<text class="val" x="388.8" y="366.8">3.12 ms (kern 0.70)</text>
+<text class="axis-label" x="232" y="402.9" text-anchor="end">Sharpen k=7 (cuda-baseline)</text>
+<rect x="240.0" y="388.9" width="61.1" height="20" fill="#2563eb"/>
+<rect x="301.1" y="388.9" width="214.3" height="20" fill="#16a34a"/>
+<rect x="515.4" y="388.9" width="59.3" height="20" fill="#f59e0b"/>
+<rect x="574.7" y="388.9" width="76.3" height="20" fill="#64748b"/>
+<text class="val" x="657.0" y="402.9">8.97 ms (kern 4.68)</text>
+<text class="axis-label" x="232" y="439.0" text-anchor="end">Sharpen k=7 (cuda-sharp-opt)</text>
+<rect x="240.0" y="425.0" width="25.1" height="20" fill="#2563eb"/>
+<rect x="265.1" y="425.0" width="50.9" height="20" fill="#16a34a"/>
+<rect x="316.0" y="425.0" width="22.2" height="20" fill="#f59e0b"/>
+<rect x="338.2" y="425.0" width="50.7" height="20" fill="#64748b"/>
+<text class="val" x="394.9" y="439.0">3.25 ms (kern 1.11)</text>
+<text class="note" x="28" y="491">Sources: Tesla T4 CSVs (phase10_2, phase10_3_2, phase10_3_3, phase10_3_4) at 1920x1080 BGR, warmup=3, iter=10.</text>
+</svg>

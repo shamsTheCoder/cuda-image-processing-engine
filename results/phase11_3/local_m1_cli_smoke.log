@@ -1,0 +1,52 @@
+=== 1. --list-backends ===
+Available Backends:
+  - cpu           : available
+  - cuda-baseline : unavailable
+  - cuda-opt      : unavailable
+  - cuda-sep      : unavailable
+  - cuda-shared       : unavailable
+  - cuda-sobel-shared : unavailable
+  - cuda-sharp-opt    : unavailable
+  - cuda-pipeline     : unavailable
+  - cuda-matmul-opt    : unavailable
+  - cuda-scan-baseline : unavailable
+  - cuda-scan-opt      : unavailable
+
+CUDA Support Compiled: no
+CUDA Device Status   : [BackendUnavailable] CUDA backend is disabled in this build (ENABLE_CUDA=OFF). Compile on an NVIDIA CUDA environment with -DENABLE_CUDA=ON.
+=== 2. --op scan --backend cpu --count 1024 --verify ===
+Inclusive Prefix Sum Result (cpu):
+  Count     : 1024
+  Out[0]    : -1
+  Out[last] : 1532
+  Host Time : 0.0276 ms
+  CPU Verify: exact_match=true (mismatches=0) -> PASS
+=== 3. --op scan --backend cpu --values 1,2,3,4,5 --verify ===
+Inclusive Prefix Sum Result (cpu):
+  Count     : 5
+  Out[0]    : 1
+  Out[last] : 15
+  Host Time : 0.0034 ms
+  CPU Verify: exact_match=true (mismatches=0) -> PASS
+=== 4. --op scan --backend cpu --count 0 --verify ===
+Inclusive Prefix Sum Result (cpu):
+  Count     : 0
+  Host Time : 0.0014 ms
+  CPU Verify: exact_match=true (mismatches=0) -> PASS
+=== 5. --op scan overflow error check (expected non-zero exit) ===
+Error [InvalidArgument]: Integer overflow detected during inclusive prefix sum at index 1 (exceeds int32_t range).
+exit_code=1
+=== 6. --op scan --backend cuda-scan-opt stub check (expected non-zero exit) ===
+Error [BackendUnavailable]: CUDA backend is disabled in this build (ENABLE_CUDA=OFF). Compile on an NVIDIA CUDA environment with -DENABLE_CUDA=ON.
+exit_code=1
+=== 7. Regression CLI --op matmul & --op reduction ===
+Matrix Multiplication Result (cpu):
+  Shape     : 64x64 * 64x64 -> 64x64
+  C[0][0]   : -6.5156
+  C[last]   : -5.2812
+  Host Time : 0.3509 ms
+  CPU Verify: max_abs_diff=0.0000 (tol=0.0064) -> PASS
+Parallel Reduction Result (cpu):
+  Count  : 65536
+  Sum    : 835560.7500
+  Average: 12.7496

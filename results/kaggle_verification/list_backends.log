@@ -1,0 +1,28 @@
+$ ./build/app/imgproc_cli --list-backends
+
+Available Backends:
+  - cpu           : available
+  - cuda-baseline : available
+  - cuda-opt      : available
+  - cuda-sep      : available
+  - cuda-shared       : available
+  - cuda-sobel-shared : available
+  - cuda-sharp-opt    : available
+  - cuda-pipeline     : available
+  - cuda-matmul-opt    : available
+  - cuda-scan-baseline : available
+  - cuda-scan-opt           : available
+  - cuda-histogram-baseline : available
+  - cuda-histogram-opt      : available
+  - cuda-histogram-advanced : available
+  - cuda-convolution-baseline : available
+  - cuda-convolution-shared   : available
+  - cuda-resize-baseline      : available
+  - cuda-resize-opt           : available
+
+CUDA Support Compiled: yes
+Detected CUDA Devices (2):
+  [0] Tesla T4 | CC 7.5 | SMs: 40 | VRAM: 14.5622 GiB
+  [1] Tesla T4 | CC 7.5 | SMs: 40 | VRAM: 14.5622 GiB
+
+[exit_code=0]

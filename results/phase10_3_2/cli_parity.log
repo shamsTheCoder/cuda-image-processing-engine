@@ -1,0 +1,72 @@
+=== --list-backends ===
+Available Backends:
+  - cpu           : available
+  - cuda-baseline : available
+  - cuda-opt      : available
+  - cuda-sep      : available
+  - cuda-shared   : available
+
+CUDA Support Compiled: yes
+Detected CUDA Devices (1):
+  [0] Tesla T4 | CC 7.5 | SMs: 40 | VRAM: 14.5632 GiB
+
+=== k=3 backend=cpu tile=auto ===
+
+=== k=3 backend=cuda-baseline tile=auto ===
+GPU Timings (ms): H2D=0.86384, Kernel=0.301088, D2H=0.869408, Total=2.81664
+=== k=3 backend=cuda-opt tile=auto ===
+GPU Timings (ms): H2D=0.245312, Kernel=0.22432, D2H=0.216096, Total=129.205
+=== k=3 backend=cuda-sep tile=auto ===
+GPU Timings (ms): H2D=0.247232, Kernel=0.259776 (Horiz=0.156992, Vert=0.102784), D2H=0.224448, Total=129.687
+=== k=3 backend=cuda-shared tile=auto ===
+GPU Timings (ms): H2D=0.245952, Kernel=0.503232 (Horiz=0.386496, Vert=0.116736), D2H=0.222976, Total=148.132
+=== k=3 backend=cuda-shared tile=16x16 ===
+GPU Timings (ms): H2D=0.243008, Kernel=0.518624 (Horiz=0.395744, Vert=0.12288), D2H=0.222112, Total=152.372
+=== k=3 backend=cuda-shared tile=32x8 ===
+GPU Timings (ms): H2D=0.245088, Kernel=0.520576 (Horiz=0.409984, Vert=0.110592), D2H=0.223776, Total=145.01
+=== k=3 backend=cuda-shared tile=32x16 ===
+GPU Timings (ms): H2D=0.24704, Kernel=0.658624 (Horiz=0.537792, Vert=0.120832), D2H=0.225632, Total=157.721
+PARITY k=3 cuda-shared(auto): max_diff_cpu=0, max_diff_base=0, max_diff_opt=0, max_diff_sep=0, diff_bytes_vs_sep=0/2764800
+PARITY k=3 cuda-shared(16x16): max_diff_cpu=0, max_diff_base=0, max_diff_opt=0, max_diff_sep=0, diff_bytes_vs_sep=0/2764800
+PARITY k=3 cuda-shared(32x8): max_diff_cpu=0, max_diff_base=0, max_diff_opt=0, max_diff_sep=0, diff_bytes_vs_sep=0/2764800
+PARITY k=3 cuda-shared(32x16): max_diff_cpu=0, max_diff_base=0, max_diff_opt=0, max_diff_sep=0, diff_bytes_vs_sep=0/2764800
+=== k=5 backend=cpu tile=auto ===
+
+=== k=5 backend=cuda-baseline tile=auto ===
+GPU Timings (ms): H2D=0.825344, Kernel=1.03472, D2H=0.949664, Total=3.80226
+=== k=5 backend=cuda-opt tile=auto ===
+GPU Timings (ms): H2D=0.245056, Kernel=0.812352, D2H=0.220992, Total=168.458
+=== k=5 backend=cuda-sep tile=auto ===
+GPU Timings (ms): H2D=0.27088, Kernel=0.346368 (Horiz=0.200192, Vert=0.146176), D2H=0.218784, Total=164.799
+=== k=5 backend=cuda-shared tile=auto ===
+GPU Timings (ms): H2D=0.245696, Kernel=0.594432 (Horiz=0.452384, Vert=0.142048), D2H=0.220896, Total=157.591
+=== k=5 backend=cuda-shared tile=16x16 ===
+GPU Timings (ms): H2D=0.248416, Kernel=0.771904 (Horiz=0.618272, Vert=0.153632), D2H=0.221344, Total=155.468
+=== k=5 backend=cuda-shared tile=32x8 ===
+GPU Timings (ms): H2D=0.248608, Kernel=0.675392 (Horiz=0.541088, Vert=0.134304), D2H=0.227904, Total=148.874
+=== k=5 backend=cuda-shared tile=32x16 ===
+GPU Timings (ms): H2D=0.24208, Kernel=0.65376 (Horiz=0.505056, Vert=0.148704), D2H=0.224192, Total=146.521
+PARITY k=5 cuda-shared(auto): max_diff_cpu=0, max_diff_base=0, max_diff_opt=0, max_diff_sep=0, diff_bytes_vs_sep=0/2764800
+PARITY k=5 cuda-shared(16x16): max_diff_cpu=0, max_diff_base=0, max_diff_opt=0, max_diff_sep=0, diff_bytes_vs_sep=0/2764800
+PARITY k=5 cuda-shared(32x8): max_diff_cpu=0, max_diff_base=0, max_diff_opt=0, max_diff_sep=0, diff_bytes_vs_sep=0/2764800
+PARITY k=5 cuda-shared(32x16): max_diff_cpu=0, max_diff_base=0, max_diff_opt=0, max_diff_sep=0, diff_bytes_vs_sep=0/2764800
+=== k=7 backend=cpu tile=auto ===
+
+=== k=7 backend=cuda-baseline tile=auto ===
+GPU Timings (ms): H2D=0.757408, Kernel=1.7449, D2H=0.733184, Total=4.04263
+=== k=7 backend=cuda-opt tile=auto ===
+GPU Timings (ms): H2D=0.243552, Kernel=1.33094, D2H=0.232224, Total=168.108
+=== k=7 backend=cuda-sep tile=auto ===
+GPU Timings (ms): H2D=0.2424, Kernel=0.443456 (Horiz=0.246368, Vert=0.197088), D2H=0.216416, Total=161.663
+=== k=7 backend=cuda-shared tile=auto ===
+GPU Timings (ms): H2D=0.246816, Kernel=0.647072 (Horiz=0.475904, Vert=0.171168), D2H=0.218528, Total=172.504
+=== k=7 backend=cuda-shared tile=16x16 ===
+GPU Timings (ms): H2D=0.268448, Kernel=0.74544 (Horiz=0.555072, Vert=0.190368), D2H=0.217888, Total=155.131
+=== k=7 backend=cuda-shared tile=32x8 ===
+GPU Timings (ms): H2D=0.244832, Kernel=0.597728 (Horiz=0.434848, Vert=0.16288), D2H=0.21712, Total=157.584
+=== k=7 backend=cuda-shared tile=32x16 ===
+GPU Timings (ms): H2D=0.258272, Kernel=0.729408 (Horiz=0.549984, Vert=0.179424), D2H=0.233312, Total=148.639
+PARITY k=7 cuda-shared(auto): max_diff_cpu=0, max_diff_base=0, max_diff_opt=0, max_diff_sep=0, diff_bytes_vs_sep=0/2764800
+PARITY k=7 cuda-shared(16x16): max_diff_cpu=0, max_diff_base=0, max_diff_opt=0, max_diff_sep=0, diff_bytes_vs_sep=0/2764800
+PARITY k=7 cuda-shared(32x8): max_diff_cpu=0, max_diff_base=0, max_diff_opt=0, max_diff_sep=0, diff_bytes_vs_sep=0/2764800
+PARITY k=7 cuda-shared(32x16): max_diff_cpu=0, max_diff_base=0, max_diff_opt=0, max_diff_sep=0, diff_bytes_vs_sep=0/2764800

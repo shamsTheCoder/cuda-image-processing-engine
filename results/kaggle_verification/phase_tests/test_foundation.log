@@ -1,0 +1,43 @@
+$ /tmp/cuda_engine_src/build/tests/test_foundation
+
+Running main() from /tmp/cuda_engine_src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 9 tests from 5 test suites.
+[----------] Global test environment set-up.
+[----------] 3 tests from ImageBufferTest
+[ RUN      ] ImageBufferTest.CreatesValidBufferAndComputesSizes
+[       OK ] ImageBufferTest.CreatesValidBufferAndComputesSizes (0 ms)
+[ RUN      ] ImageBufferTest.RejectsInvalidDimensionsAndChannels
+[       OK ] ImageBufferTest.RejectsInvalidDimensionsAndChannels (0 ms)
+[ RUN      ] ImageBufferTest.DetectsDataSizeMismatch
+[       OK ] ImageBufferTest.DetectsDataSizeMismatch (0 ms)
+[----------] 3 tests from ImageBufferTest (0 ms total)
+
+[----------] 3 tests from ImageIoTest
+[ RUN      ] ImageIoTest.ConvertsNonContinuousOpenCvRoiCorrectly
+[       OK ] ImageIoTest.ConvertsNonContinuousOpenCvRoiCorrectly (0 ms)
+[ RUN      ] ImageIoTest.RejectsUnsupportedMatDepth
+[       OK ] ImageIoTest.RejectsUnsupportedMatDepth (0 ms)
+[ RUN      ] ImageIoTest.SavesAndLoadsPngRoundTrip
+[       OK ] ImageIoTest.SavesAndLoadsPngRoundTrip (6 ms)
+[----------] 3 tests from ImageIoTest (6 ms total)
+
+[----------] 1 test from BackendDetectionTest
+[ RUN      ] BackendDetectionTest.CpuIsAlwaysAvailableAndCudaMatchesBuildConfig
+[       OK ] BackendDetectionTest.CpuIsAlwaysAvailableAndCudaMatchesBuildConfig (171 ms)
+[----------] 1 test from BackendDetectionTest (171 ms total)
+
+[----------] 1 test from ProcessorDispatchTest
+[ RUN      ] ProcessorDispatchTest.ValidatesInputsAndHandlesUnimplementedOpsCleanly
+[       OK ] ProcessorDispatchTest.ValidatesInputsAndHandlesUnimplementedOpsCleanly (192 ms)
+[----------] 1 test from ProcessorDispatchTest (192 ms total)
+
+[----------] 1 test from EnumParsingTest
+[ RUN      ] EnumParsingTest.ParsesValidStringsAndRejectsUnknown
+[       OK ] EnumParsingTest.ParsesValidStringsAndRejectsUnknown (0 ms)
+[----------] 1 test from EnumParsingTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 5 test suites ran. (370 ms total)
+[  PASSED  ] 9 tests.
+
+[exit_code=0]

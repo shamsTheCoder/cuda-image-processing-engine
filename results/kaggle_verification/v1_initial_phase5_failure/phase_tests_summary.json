@@ -1,0 +1,90 @@
+[
+  {
+    "binary": "test_benchmark",
+    "rc": 0,
+    "total": 16,
+    "passed": 16,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "binary": "test_convolution",
+    "rc": 1,
+    "total": 15,
+    "passed": 14,
+    "failed": 2,
+    "skipped": 0
+  },
+  {
+    "binary": "test_cpu_ops",
+    "rc": 0,
+    "total": 24,
+    "passed": 24,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "binary": "test_cuda_memory",
+    "rc": 0,
+    "total": 3,
+    "passed": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "binary": "test_cuda_parity",
+    "rc": 0,
+    "total": 41,
+    "passed": 41,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "binary": "test_foundation",
+    "rc": 0,
+    "total": 9,
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "binary": "test_histogram",
+    "rc": 0,
+    "total": 9,
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "binary": "test_matrix",
+    "rc": 0,
+    "total": 6,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "binary": "test_reduction",
+    "rc": 0,
+    "total": 7,
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "binary": "test_resize",
+    "rc": 0,
+    "total": 8,
+    "passed": 8,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "binary": "test_scan",
+    "rc": 0,
+    "total": 9,
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0
+  }
+]

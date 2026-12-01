@@ -1,0 +1,97 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN6engine4cuda43_GLOBAL__N__df7af25c_10_sharpen_cu_1d8c992623sharpen_baseline_kernelEPKhPhPKfiiiif' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda43_GLOBAL__N__df7af25c_10_sharpen_cu_1d8c992623sharpen_baseline_kernelEPKhPhPKfiiiif
+    16 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 61 registers, used 0 barriers, 16 bytes cumulative stack size, 396 bytes cmem[0]
+ptxas info    : Compile time = 24.526 ms
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi32ELi8ELi4EEEvPKfPKhPhS4_iiif' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi32ELi8ELi4EEEvPKfPKhPhS4_iiif
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 32 bytes cumulative stack size, 400 bytes cmem[0]
+ptxas info    : Compile time = 40.652 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi32ELi8ELi3EEEvPKfPKhPhS4_iiif' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi32ELi8ELi3EEEvPKfPKhPhS4_iiif
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 32 bytes cumulative stack size, 400 bytes cmem[0]
+ptxas info    : Compile time = 39.683 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi32ELi8ELi1EEEvPKfPKhPhS4_iiif' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi32ELi8ELi1EEEvPKfPKhPhS4_iiif
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 32 bytes cumulative stack size, 400 bytes cmem[0]
+ptxas info    : Compile time = 30.305 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi32ELi16ELi4EEEvPKfPKhPhS4_iiif' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi32ELi16ELi4EEEvPKfPKhPhS4_iiif
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 32 bytes cumulative stack size, 400 bytes cmem[0]
+ptxas info    : Compile time = 38.491 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi32ELi16ELi3EEEvPKfPKhPhS4_iiif' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi32ELi16ELi3EEEvPKfPKhPhS4_iiif
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 32 bytes cumulative stack size, 400 bytes cmem[0]
+ptxas info    : Compile time = 39.651 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi32ELi16ELi1EEEvPKfPKhPhS4_iiif' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi32ELi16ELi1EEEvPKfPKhPhS4_iiif
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 32 bytes cumulative stack size, 400 bytes cmem[0]
+ptxas info    : Compile time = 29.992 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi16ELi16ELi4EEEvPKfPKhPhS4_iiif' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi16ELi16ELi4EEEvPKfPKhPhS4_iiif
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 32 bytes cumulative stack size, 400 bytes cmem[0]
+ptxas info    : Compile time = 40.261 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi16ELi16ELi3EEEvPKfPKhPhS4_iiif' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi16ELi16ELi3EEEvPKfPKhPhS4_iiif
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 32 bytes cumulative stack size, 400 bytes cmem[0]
+ptxas info    : Compile time = 41.350 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi16ELi16ELi1EEEvPKfPKhPhS4_iiif' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a36sharpen_vertical_fused_shared_kernelILi16ELi16ELi1EEEvPKfPKhPhS4_iiif
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 32 bytes cumulative stack size, 400 bytes cmem[0]
+ptxas info    : Compile time = 41.108 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi32ELi8ELi4EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi32ELi8ELi4EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 49 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 29.701 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi32ELi8ELi3EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi32ELi8ELi3EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 52 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 32.621 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi32ELi8ELi1EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi32ELi8ELi1EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 20.532 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi32ELi16ELi4EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi32ELi16ELi4EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 49 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 29.731 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi32ELi16ELi3EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi32ELi16ELi3EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 52 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 30.773 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi32ELi16ELi1EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi32ELi16ELi1EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 20.366 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi16ELi16ELi4EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi16ELi16ELi4EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 49 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 29.766 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi16ELi16ELi3EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi16ELi16ELi3EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 52 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 30.884 ms
+ptxas info    : Compiling entry function '_ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi16ELi16ELi1EEEvPKhPfPKfiii' for 'sm_75'
+ptxas info    : Function properties for _ZN6engine4cuda47_GLOBAL__N__986fe3e3_14_sharpen_opt_cu_8557916a32sharpen_horizontal_shared_kernelILi16ELi16ELi1EEEvPKhPfPKfiii
+    32 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 32 bytes cumulative stack size, 388 bytes cmem[0]
+ptxas info    : Compile time = 20.305 ms

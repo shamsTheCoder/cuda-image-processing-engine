@@ -1,0 +1,1520 @@
+================ sharpen_opt_k5_1080p ================
+[15785] imgproc_cli@127.0.0.1
+  unnamed>::sharpen_baseline_kernel(const unsigned char *, unsigned char *, const float *, int, int, int, int, float) (120, 68, 1)x(16, 16, 1), Context 1, Stream 13, Device 0, CC 7.5
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         4.99
+    SM Frequency                    Mhz       585.00
+    Elapsed Cycles                cycle    1,435,404
+    Memory Throughput                 %        59.35
+    DRAM Throughput                   %         4.27
+    Duration                         ms         2.45
+    L1/TEX Cache Throughput           %        98.17
+    L2 Cache Throughput               %        32.55
+    SM Active Cycles              cycle 1,430,751.15
+    Compute (SM) Throughput           %        59.35
+    ----------------------- ----------- ------------
+
+    OPT   This workload exhibits low compute throughput and memory bandwidth utilization relative to the peak           
+          performance of this device. Achieved compute throughput and/or memory bandwidth below 60.0% of peak           
+          typically indicate latency issues. Look at Scheduler Statistics and Warp State Statistics for potential       
+          reasons.                                                                                                      
+
+    Section: GPU Speed Of Light Roofline Chart
+    INF   The ratio of peak float (FP32) to double (FP64) performance on this device is 32:1. The workload achieved 4%  
+          of this device's FP32 peak performance and 0% of its FP64 peak performance. See the Profiling Guide           
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#roofline) for more details on roofline      
+          analysis.                                                                                                     
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         1.60
+    Executed Ipc Elapsed  inst/cycle         1.59
+    Issue Slots Busy               %        39.81
+    Issued Ipc Active     inst/cycle         1.60
+    SM Busy                        %        39.81
+    -------------------- ----------- ------------
+
+    INF   ALU is the highest-utilized pipeline (27.9%) based on elapsed cycles in the workload, taking into account the 
+          rates of its different instructions. It executes integer and logic operations. It is well-utilized, but       
+          should not be a bottleneck.                                                                                   
+
+    Section: Memory Workload Analysis
+    -------------------------------------- ----------- ------------
+    Metric Name                            Metric Unit Metric Value
+    -------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                0
+    Local Memory Spilling Request Overhead           %            0
+    Memory Throughput                          Gbyte/s        13.64
+    Mem Busy                                         %        49.08
+    Max Bandwidth                                    %        59.35
+    L1/TEX Hit Rate                                  %        98.38
+    L2 Hit Rate                                      %        98.46
+    Mem Pipes Busy                                   %        59.35
+    -------------------------------------- ----------- ------------
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   256
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                  8,160
+    Registers Per Thread             register/thread              61
+    Shared Memory Configuration Size           Kbyte           32.77
+    Driver Shared Memory Per Block        byte/block               0
+    Dynamic Shared Memory Per Block       byte/block               0
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM              40
+    Stack Size                                                 1,024
+    Threads                                   thread       2,088,960
+    # TPCs                                                        20
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                                  51
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            4
+    Block Limit Shared Mem                block           16
+    Block Limit Warps                     block            4
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        95.68
+    Achieved Active Warps Per SM           warp        30.62
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle      523,070
+    Total DRAM Elapsed Cycles        cycle   98,017,280
+    Average L1 Active Cycles         cycle 1,430,751.15
+    Total L1 Elapsed Cycles          cycle   57,428,728
+    Average L2 Active Cycles         cycle 2,029,623.47
+    Total L2 Elapsed Cycles          cycle   67,108,704
+    Average SM Active Cycles         cycle 1,430,751.15
+    Total SM Elapsed Cycles          cycle   57,428,728
+    Average SMSP Active Cycles       cycle 1,430,253.12
+    Total SMSP Elapsed Cycles        cycle  229,714,912
+    -------------------------- ----------- ------------
+
+    Section: Source Counters
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Branch Instructions Ratio           %         0.09
+    Branch Instructions              inst    8,489,280
+    Branch Efficiency                   %          100
+    Avg. Divergent Branches      branches            0
+    ------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 71.62%                                                                                          
+          This kernel has uncoalesced global accesses resulting in a total of 19552368 excessive sectors (74% of the    
+          total 26421168 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source       
+          locations. The CUDA Programming Guide                                                                         
+          (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional      
+          information on reducing uncoalesced device memory accesses.                                                   
+
+
+================ sharpen_opt_k7_1080p ================
+[15938] imgproc_cli@127.0.0.1
+  unnamed>::sharpen_baseline_kernel(const unsigned char *, unsigned char *, const float *, int, int, int, int, float) (120, 68, 1)x(16, 16, 1), Context 1, Stream 13, Device 0, CC 7.5
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         4.99
+    SM Frequency                    Mhz       585.00
+    Elapsed Cycles                cycle    2,729,268
+    Memory Throughput                 %        59.79
+    DRAM Throughput                   %         2.25
+    Duration                         ms         4.67
+    L1/TEX Cache Throughput           %        98.24
+    L2 Cache Throughput               %        31.81
+    SM Active Cycles              cycle 2,719,869.77
+    Compute (SM) Throughput           %        59.79
+    ----------------------- ----------- ------------
+
+    OPT   This workload exhibits low compute throughput and memory bandwidth utilization relative to the peak           
+          performance of this device. Achieved compute throughput and/or memory bandwidth below 60.0% of peak           
+          typically indicate latency issues. Look at Scheduler Statistics and Warp State Statistics for potential       
+          reasons.                                                                                                      
+
+    Section: GPU Speed Of Light Roofline Chart
+    INF   The ratio of peak float (FP32) to double (FP64) performance on this device is 32:1. The workload achieved 5%  
+          of this device's FP32 peak performance and 0% of its FP64 peak performance. See the Profiling Guide           
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#roofline) for more details on roofline      
+          analysis.                                                                                                     
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         1.49
+    Executed Ipc Elapsed  inst/cycle         1.49
+    Issue Slots Busy               %        37.16
+    Issued Ipc Active     inst/cycle         1.49
+    SM Busy                        %        37.16
+    -------------------- ----------- ------------
+
+    INF   ALU is the highest-utilized pipeline (25.1%) based on elapsed cycles in the workload, taking into account the 
+          rates of its different instructions. It executes integer and logic operations. It is well-utilized, but       
+          should not be a bottleneck.                                                                                   
+
+    Section: Memory Workload Analysis
+    -------------------------------------- ----------- ------------
+    Metric Name                            Metric Unit Metric Value
+    -------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                0
+    Local Memory Spilling Request Overhead           %            0
+    Memory Throughput                          Gbyte/s         7.20
+    Mem Busy                                         %        49.12
+    Max Bandwidth                                    %        59.79
+    L1/TEX Hit Rate                                  %        98.94
+    L2 Hit Rate                                      %        99.20
+    Mem Pipes Busy                                   %        59.79
+    -------------------------------------- ----------- ------------
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   256
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                  8,160
+    Registers Per Thread             register/thread              61
+    Shared Memory Configuration Size           Kbyte           32.77
+    Driver Shared Memory Per Block        byte/block               0
+    Dynamic Shared Memory Per Block       byte/block               0
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM              40
+    Stack Size                                                 1,024
+    Threads                                   thread       2,088,960
+    # TPCs                                                        20
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                                  51
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            4
+    Block Limit Shared Mem                block           16
+    Block Limit Warps                     block            4
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        96.63
+    Achieved Active Warps Per SM           warp        30.92
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle      524,810
+    Total DRAM Elapsed Cycles        cycle  186,413,056
+    Average L1 Active Cycles         cycle 2,719,869.77
+    Total L1 Elapsed Cycles          cycle  109,026,016
+    Average L2 Active Cycles         cycle 3,814,588.41
+    Total L2 Elapsed Cycles          cycle  127,623,904
+    Average SM Active Cycles         cycle 2,719,869.77
+    Total SM Elapsed Cycles          cycle  109,026,016
+    Average SMSP Active Cycles       cycle 2,718,958.49
+    Total SMSP Elapsed Cycles        cycle  436,104,064
+    -------------------------- ----------- ------------
+
+    Section: Source Counters
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Branch Instructions Ratio           %         0.09
+    Branch Instructions              inst   14,969,280
+    Branch Efficiency                   %          100
+    Avg. Divergent Branches      branches            0
+    ------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 71.01%                                                                                          
+          This kernel has uncoalesced global accesses resulting in a total of 37723104 excessive sectors (74% of the    
+          total 50812704 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source       
+          locations. The CUDA Programming Guide                                                                         
+          (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional      
+          information on reducing uncoalesced device memory accesses.                                                   
+
+
+================ sharp_opt_32x8_k3_1080p ================
+[16091] imgproc_cli@127.0.0.1
+  void unnamed>::sharpen_horizontal_shared_kernel<32, 8, 3>(const unsigned char *, float *, const float *, int, int, int) (60, 135, 1)x(32, 8, 1), Context 1, Stream 13, Device 0, CC 7.5
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         4.96
+    SM Frequency                    Mhz       585.01
+    Elapsed Cycles                cycle      222,330
+    Memory Throughput                 %        58.66
+    DRAM Throughput                   %        56.59
+    Duration                         us       380.03
+    L1/TEX Cache Throughput           %        72.14
+    L2 Cache Throughput               %        30.91
+    SM Active Cycles              cycle   218,171.02
+    Compute (SM) Throughput           %        58.66
+    ----------------------- ----------- ------------
+
+    OPT   This workload exhibits low compute throughput and memory bandwidth utilization relative to the peak           
+          performance of this device. Achieved compute throughput and/or memory bandwidth below 60.0% of peak           
+          typically indicate latency issues. Look at Scheduler Statistics and Warp State Statistics for potential       
+          reasons.                                                                                                      
+
+    Section: GPU Speed Of Light Roofline Chart
+    INF   The ratio of peak float (FP32) to double (FP64) performance on this device is 32:1. The workload achieved 3%  
+          of this device's FP32 peak performance and 0% of its FP64 peak performance. See the Profiling Guide           
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#roofline) for more details on roofline      
+          analysis.                                                                                                     
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         1.64
+    Executed Ipc Elapsed  inst/cycle         1.62
+    Issue Slots Busy               %        40.65
+    Issued Ipc Active     inst/cycle         1.65
+    SM Busy                        %        40.65
+    -------------------- ----------- ------------
+
+    INF   ALU is the highest-utilized pipeline (27.4%) based on elapsed cycles in the workload, taking into account the 
+          rates of its different instructions. It executes integer and logic operations. It is well-utilized, but       
+          should not be a bottleneck.                                                                                   
+
+    Section: Memory Workload Analysis
+    -------------------------------------- ----------- ------------
+    Metric Name                            Metric Unit Metric Value
+    -------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                0
+    Local Memory Spilling Request Overhead           %            0
+    Memory Throughput                          Gbyte/s       179.54
+    Mem Busy                                         %        33.72
+    Max Bandwidth                                    %        58.66
+    L1/TEX Hit Rate                                  %        79.01
+    L2 Hit Rate                                      %        71.44
+    Mem Pipes Busy                                   %        58.66
+    -------------------------------------- ----------- ------------
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   256
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                  8,100
+    Registers Per Thread             register/thread              52
+    Shared Memory Configuration Size           Kbyte           32.77
+    Driver Shared Memory Per Block        byte/block               0
+    Dynamic Shared Memory Per Block      Kbyte/block            3.30
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM              40
+    Stack Size                                                 1,024
+    Threads                                   thread       2,073,600
+    # TPCs                                                        20
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                               50.62
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            4
+    Block Limit Shared Mem                block            9
+    Block Limit Warps                     block            4
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        93.37
+    Achieved Active Warps Per SM           warp        29.88
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle    1,066,084
+    Total DRAM Elapsed Cycles        cycle   15,071,232
+    Average L1 Active Cycles         cycle   218,171.02
+    Total L1 Elapsed Cycles          cycle    8,837,064
+    Average L2 Active Cycles         cycle   316,632.31
+    Total L2 Elapsed Cycles          cycle   10,368,192
+    Average SM Active Cycles         cycle   218,171.02
+    Total SM Elapsed Cycles          cycle    8,837,064
+    Average SMSP Active Cycles       cycle   218,160.24
+    Total SMSP Elapsed Cycles        cycle   35,348,256
+    -------------------------- ----------- ------------
+
+    Section: Source Counters
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Branch Instructions Ratio           %         0.13
+    Branch Instructions              inst    1,810,080
+    Branch Efficiency                   %        89.98
+    Avg. Divergent Branches      branches          810
+    ------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 54.7%                                                                                           
+          This kernel has uncoalesced global accesses resulting in a total of 1812240 excessive sectors (56% of the     
+          total 3237840 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source        
+          locations. The CUDA Programming Guide                                                                         
+          (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional      
+          information on reducing uncoalesced device memory accesses.                                                   
+
+  void unnamed>::sharpen_vertical_fused_shared_kernel<32, 8, 3>(const float *, const unsigned char *, unsigned char *, const float *, int, int, int, float) (60, 135, 1)x(32, 8, 1), Context 1, Stream 13, Device 0, CC 7.5
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         4.96
+    SM Frequency                    Mhz       584.98
+    Elapsed Cycles                cycle      225,069
+    Memory Throughput                 %        52.97
+    DRAM Throughput                   %        50.85
+    Duration                         us       384.74
+    L1/TEX Cache Throughput           %        59.79
+    L2 Cache Throughput               %        24.18
+    SM Active Cycles              cycle   221,577.88
+    Compute (SM) Throughput           %        57.39
+    ----------------------- ----------- ------------
+
+    OPT   This workload exhibits low compute throughput and memory bandwidth utilization relative to the peak           
+          performance of this device. Achieved compute throughput and/or memory bandwidth below 60.0% of peak           
+          typically indicate latency issues. Look at Scheduler Statistics and Warp State Statistics for potential       
+          reasons.                                                                                                      
+
+    Section: GPU Speed Of Light Roofline Chart
+    INF   The ratio of peak float (FP32) to double (FP64) performance on this device is 32:1. The workload achieved 5%  
+          of this device's FP32 peak performance and 0% of its FP64 peak performance. See the Profiling Guide           
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#roofline) for more details on roofline      
+          analysis.                                                                                                     
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         2.31
+    Executed Ipc Elapsed  inst/cycle         2.29
+    Issue Slots Busy               %        57.39
+    Issued Ipc Active     inst/cycle         2.31
+    SM Busy                        %        57.39
+    -------------------- ----------- ------------
+
+    INF   ALU is the highest-utilized pipeline (47.6%) based on elapsed cycles in the workload, taking into account the 
+          rates of its different instructions. It executes integer and logic operations. It is well-utilized, but       
+          should not be a bottleneck.                                                                                   
+
+    Section: Memory Workload Analysis
+    -------------------------------------- ----------- ------------
+    Metric Name                            Metric Unit Metric Value
+    -------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                0
+    Local Memory Spilling Request Overhead           %            0
+    Memory Throughput                          Gbyte/s       161.51
+    Mem Busy                                         %        29.89
+    Max Bandwidth                                    %        52.97
+    L1/TEX Hit Rate                                  %        69.83
+    L2 Hit Rate                                      %        55.25
+    Mem Pipes Busy                                   %        52.97
+    -------------------------------------- ----------- ------------
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   256
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                  8,100
+    Registers Per Thread             register/thread              56
+    Shared Memory Configuration Size           Kbyte           32.77
+    Driver Shared Memory Per Block        byte/block               0
+    Dynamic Shared Memory Per Block      Kbyte/block            3.88
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM              40
+    Stack Size                                                 1,024
+    Threads                                   thread       2,073,600
+    # TPCs                                                        20
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                               50.62
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            4
+    Block Limit Shared Mem                block            8
+    Block Limit Warps                     block            4
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        92.72
+    Achieved Active Warps Per SM           warp        29.67
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle   970,908.50
+    Total DRAM Elapsed Cycles        cycle   15,273,984
+    Average L1 Active Cycles         cycle   221,577.88
+    Total L1 Elapsed Cycles          cycle    8,931,128
+    Average L2 Active Cycles         cycle   321,465.06
+    Total L2 Elapsed Cycles          cycle   10,497,920
+    Average SM Active Cycles         cycle   221,577.88
+    Total SM Elapsed Cycles          cycle    8,931,128
+    Average SMSP Active Cycles       cycle   221,202.43
+    Total SMSP Elapsed Cycles        cycle   35,724,512
+    -------------------------- ----------- ------------
+
+    Section: Source Counters
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Branch Instructions Ratio           %         0.12
+    Branch Instructions              inst    2,381,400
+    Branch Efficiency                   %          100
+    Avg. Divergent Branches      branches            0
+    ------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 32.66%                                                                                          
+          This kernel has uncoalesced global accesses resulting in a total of 777600 excessive sectors (33% of the      
+          total 2332800 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source        
+          locations. The CUDA Programming Guide                                                                         
+          (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional      
+          information on reducing uncoalesced device memory accesses.                                                   
+
+
+================ sharp_opt_16x16_k5_1080p ================
+[16275] imgproc_cli@127.0.0.1
+  void unnamed>::sharpen_horizontal_shared_kernel<16, 16, 3>(const unsigned char *, float *, const float *, int, int, int) (120, 68, 1)x(16, 16, 1), Context 1, Stream 13, Device 0, CC 7.5
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         4.99
+    SM Frequency                    Mhz       584.99
+    Elapsed Cycles                cycle      356,019
+    Memory Throughput                 %        60.19
+    DRAM Throughput                   %        42.58
+    Duration                         us       608.58
+    L1/TEX Cache Throughput           %        98.04
+    L2 Cache Throughput               %        28.94
+    SM Active Cycles              cycle   353,770.03
+    Compute (SM) Throughput           %        60.19
+    ----------------------- ----------- ------------
+
+    INF   Compute and Memory are well-balanced: To reduce runtime, both computation and memory traffic must be reduced. 
+          Check both the Compute Workload Analysis and Memory Workload Analysis sections.                               
+
+    Section: GPU Speed Of Light Roofline Chart
+    INF   The ratio of peak float (FP32) to double (FP64) performance on this device is 32:1. The workload achieved 3%  
+          of this device's FP32 peak performance and 0% of its FP64 peak performance. See the Profiling Guide           
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#roofline) for more details on roofline      
+          analysis.                                                                                                     
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         1.43
+    Executed Ipc Elapsed  inst/cycle         1.42
+    Issue Slots Busy               %        35.55
+    Issued Ipc Active     inst/cycle         1.43
+    SM Busy                        %        35.55
+    -------------------- ----------- ------------
+
+    INF   ALU is the highest-utilized pipeline (22.1%) based on elapsed cycles in the workload, taking into account the 
+          rates of its different instructions. It executes integer and logic operations. It is well-utilized, but       
+          should not be a bottleneck.                                                                                   
+
+    Section: Memory Workload Analysis
+    -------------------------------------- ----------- ------------
+    Metric Name                            Metric Unit Metric Value
+    -------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                0
+    Local Memory Spilling Request Overhead           %            0
+    Memory Throughput                          Gbyte/s       136.02
+    Mem Busy                                         %        49.02
+    Max Bandwidth                                    %        60.19
+    L1/TEX Hit Rate                                  %        80.67
+    L2 Hit Rate                                      %        78.46
+    Mem Pipes Busy                                   %        60.19
+    -------------------------------------- ----------- ------------
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   256
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                  8,160
+    Registers Per Thread             register/thread              52
+    Shared Memory Configuration Size           Kbyte           32.77
+    Driver Shared Memory Per Block        byte/block               0
+    Dynamic Shared Memory Per Block      Kbyte/block            3.90
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM              40
+    Stack Size                                                 1,024
+    Threads                                   thread       2,088,960
+    # TPCs                                                        20
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                                  51
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            4
+    Block Limit Shared Mem                block            8
+    Block Limit Warps                     block            4
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        93.43
+    Achieved Active Warps Per SM           warp        29.90
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle    1,293,373
+    Total DRAM Elapsed Cycles        cycle   24,298,496
+    Average L1 Active Cycles         cycle   353,770.03
+    Total L1 Elapsed Cycles          cycle   14,237,592
+    Average L2 Active Cycles         cycle   513,647.72
+    Total L2 Elapsed Cycles          cycle   16,636,224
+    Average SM Active Cycles         cycle   353,770.03
+    Total SM Elapsed Cycles          cycle   14,237,592
+    Average SMSP Active Cycles       cycle   353,914.24
+    Total SMSP Elapsed Cycles        cycle   56,950,368
+    -------------------------- ----------- ------------
+
+    Section: Source Counters
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Branch Instructions Ratio           %         0.13
+    Branch Instructions              inst    2,597,984
+    Branch Efficiency                   %        93.71
+    Avg. Divergent Branches      branches          816
+    ------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 58.55%                                                                                          
+          This kernel has uncoalesced global accesses resulting in a total of 2266792 excessive sectors (59% of the     
+          total 3825352 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source        
+          locations. The CUDA Programming Guide                                                                         
+          (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional      
+          information on reducing uncoalesced device memory accesses.                                                   
+    ----- --------------------------------------------------------------------------------------------------------------
+    OPT   Est. Speedup: 49.7%                                                                                           
+          This kernel has uncoalesced shared accesses resulting in a total of 1428960 excessive wavefronts (50% of the  
+          total 2857920 wavefronts). Check the L1 Wavefronts Shared Excessive table for the primary source locations.   
+          The CUDA Best Practices Guide                                                                                 
+           (https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#shared-memory-in-matrix-multiplication-c
+          -ab) has an example on optimizing shared memory accesses.                                                     
+
+  void unnamed>::sharpen_vertical_fused_shared_kernel<16, 16, 3>(const float *, const unsigned char *, unsigned char *, const float *, int, int, int, float) (120, 68, 1)x(16, 16, 1), Context 1, Stream 13, Device 0, CC 7.5
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         4.99
+    SM Frequency                    Mhz       585.00
+    Elapsed Cycles                cycle      348,181
+    Memory Throughput                 %        58.31
+    DRAM Throughput                   %        40.33
+    Duration                         us       595.17
+    L1/TEX Cache Throughput           %        93.64
+    L2 Cache Throughput               %        21.18
+    SM Active Cycles              cycle   345,495.72
+    Compute (SM) Throughput           %        58.31
+    ----------------------- ----------- ------------
+
+    OPT   This workload exhibits low compute throughput and memory bandwidth utilization relative to the peak           
+          performance of this device. Achieved compute throughput and/or memory bandwidth below 60.0% of peak           
+          typically indicate latency issues. Look at Scheduler Statistics and Warp State Statistics for potential       
+          reasons.                                                                                                      
+
+    Section: GPU Speed Of Light Roofline Chart
+    INF   The ratio of peak float (FP32) to double (FP64) performance on this device is 32:1. The workload achieved 5%  
+          of this device's FP32 peak performance and 0% of its FP64 peak performance. See the Profiling Guide           
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#roofline) for more details on roofline      
+          analysis.                                                                                                     
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         1.88
+    Executed Ipc Elapsed  inst/cycle         1.87
+    Issue Slots Busy               %        46.84
+    Issued Ipc Active     inst/cycle         1.89
+    SM Busy                        %        46.84
+    -------------------- ----------- ------------
+
+    INF   ALU is the highest-utilized pipeline (35.8%) based on elapsed cycles in the workload, taking into account the 
+          rates of its different instructions. It executes integer and logic operations. It is well-utilized, but       
+          should not be a bottleneck.                                                                                   
+
+    Section: Memory Workload Analysis
+    -------------------------------------- ----------- ------------
+    Metric Name                            Metric Unit Metric Value
+    -------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                0
+    Local Memory Spilling Request Overhead           %            0
+    Memory Throughput                          Gbyte/s       128.66
+    Mem Busy                                         %        46.82
+    Max Bandwidth                                    %        58.31
+    L1/TEX Hit Rate                                  %        72.27
+    L2 Hit Rate                                      %        67.92
+    Mem Pipes Busy                                   %        58.31
+    -------------------------------------- ----------- ------------
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   256
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                  8,160
+    Registers Per Thread             register/thread              56
+    Shared Memory Configuration Size           Kbyte           32.77
+    Driver Shared Memory Per Block        byte/block               0
+    Dynamic Shared Memory Per Block      Kbyte/block            3.92
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM              40
+    Stack Size                                                 1,024
+    Threads                                   thread       2,088,960
+    # TPCs                                                        20
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                                  51
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            4
+    Block Limit Shared Mem                block            8
+    Block Limit Warps                     block            4
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        90.28
+    Achieved Active Warps Per SM           warp        28.89
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle    1,196,484
+    Total DRAM Elapsed Cycles        cycle   23,736,320
+    Average L1 Active Cycles         cycle   345,495.72
+    Total L1 Elapsed Cycles          cycle   13,907,088
+    Average L2 Active Cycles         cycle   502,286.69
+    Total L2 Elapsed Cycles          cycle   16,267,424
+    Average SM Active Cycles         cycle   345,495.72
+    Total SM Elapsed Cycles          cycle   13,907,088
+    Average SMSP Active Cycles       cycle   345,330.50
+    Total SMSP Elapsed Cycles        cycle   55,628,352
+    -------------------------- ----------- ------------
+
+    Section: Source Counters
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Branch Instructions Ratio           %         0.12
+    Branch Instructions              inst    3,165,600
+    Branch Efficiency                   %          100
+    Avg. Divergent Branches      branches            0
+    ------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 40.38%                                                                                          
+          This kernel has uncoalesced global accesses resulting in a total of 1166400 excessive sectors (41% of the     
+          total 2854080 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source        
+          locations. The CUDA Programming Guide                                                                         
+          (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional      
+          information on reducing uncoalesced device memory accesses.                                                   
+    ----- --------------------------------------------------------------------------------------------------------------
+    OPT   Est. Speedup: 49.69%                                                                                          
+          This kernel has uncoalesced shared accesses resulting in a total of 1216800 excessive wavefronts (50% of the  
+          total 2433600 wavefronts). Check the L1 Wavefronts Shared Excessive table for the primary source locations.   
+          The CUDA Best Practices Guide                                                                                 
+           (https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#shared-memory-in-matrix-multiplication-c
+          -ab) has an example on optimizing shared memory accesses.                                                     
+
+
+================ sharp_opt_32x8_k5_1080p ================
+[16459] imgproc_cli@127.0.0.1
+  void unnamed>::sharpen_horizontal_shared_kernel<32, 8, 3>(const unsigned char *, float *, const float *, int, int, int) (60, 135, 1)x(32, 8, 1), Context 1, Stream 13, Device 0, CC 7.5
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         4.97
+    SM Frequency                    Mhz       584.96
+    Elapsed Cycles                cycle      283,296
+    Memory Throughput                 %        75.73
+    DRAM Throughput                   %        50.40
+    Duration                         us       484.29
+    L1/TEX Cache Throughput           %        87.09
+    L2 Cache Throughput               %        34.32
+    SM Active Cycles              cycle   279,622.25
+    Compute (SM) Throughput           %        75.73
+    ----------------------- ----------- ------------
+
+    INF   Compute and Memory are well-balanced: To reduce runtime, both computation and memory traffic must be reduced. 
+          Check both the Compute Workload Analysis and Memory Workload Analysis sections.                               
+
+    Section: GPU Speed Of Light Roofline Chart
+    INF   The ratio of peak float (FP32) to double (FP64) performance on this device is 32:1. The workload achieved 4%  
+          of this device's FP32 peak performance and 0% of its FP64 peak performance. See the Profiling Guide           
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#roofline) for more details on roofline      
+          analysis.                                                                                                     
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         1.81
+    Executed Ipc Elapsed  inst/cycle         1.79
+    Issue Slots Busy               %        44.85
+    Issued Ipc Active     inst/cycle         1.81
+    SM Busy                        %        44.85
+    -------------------- ----------- ------------
+
+    INF   ALU is the highest-utilized pipeline (28.0%) based on elapsed cycles in the workload, taking into account the 
+          rates of its different instructions. It executes integer and logic operations. It is well-utilized, but       
+          should not be a bottleneck.                                                                                   
+
+    Section: Memory Workload Analysis
+    -------------------------------------- ----------- ------------
+    Metric Name                            Metric Unit Metric Value
+    -------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                0
+    Local Memory Spilling Request Overhead           %            0
+    Memory Throughput                          Gbyte/s       160.30
+    Mem Busy                                         %        43.54
+    Max Bandwidth                                    %        75.73
+    L1/TEX Hit Rate                                  %        82.88
+    L2 Hit Rate                                      %        77.96
+    Mem Pipes Busy                                   %        75.73
+    -------------------------------------- ----------- ------------
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   256
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                  8,100
+    Registers Per Thread             register/thread              52
+    Shared Memory Configuration Size           Kbyte           32.77
+    Driver Shared Memory Per Block        byte/block               0
+    Dynamic Shared Memory Per Block      Kbyte/block            3.49
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM              40
+    Stack Size                                                 1,024
+    Threads                                   thread       2,073,600
+    # TPCs                                                        20
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                               50.62
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            4
+    Block Limit Shared Mem                block            9
+    Block Limit Warps                     block            4
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        93.26
+    Achieved Active Warps Per SM           warp        29.84
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle 1,212,984.50
+    Total DRAM Elapsed Cycles        cycle   19,255,296
+    Average L1 Active Cycles         cycle   279,622.25
+    Total L1 Elapsed Cycles          cycle   11,295,176
+    Average L2 Active Cycles         cycle   407,323.62
+    Total L2 Elapsed Cycles          cycle   13,225,632
+    Average SM Active Cycles         cycle   279,622.25
+    Total SM Elapsed Cycles          cycle   11,295,176
+    Average SMSP Active Cycles       cycle   279,983.28
+    Total SMSP Elapsed Cycles        cycle   45,180,704
+    -------------------------- ----------- ------------
+
+    Section: Source Counters
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Branch Instructions Ratio           %         0.13
+    Branch Instructions              inst    2,587,680
+    Branch Efficiency                   %        93.74
+    Avg. Divergent Branches      branches          810
+    ------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 53.04%                                                                                          
+          This kernel has uncoalesced global accesses resulting in a total of 1812240 excessive sectors (54% of the     
+          total 3367440 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source        
+          locations. The CUDA Programming Guide                                                                         
+          (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional      
+          information on reducing uncoalesced device memory accesses.                                                   
+
+  void unnamed>::sharpen_vertical_fused_shared_kernel<32, 8, 3>(const float *, const unsigned char *, unsigned char *, const float *, int, int, int, float) (60, 135, 1)x(32, 8, 1), Context 1, Stream 13, Device 0, CC 7.5
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         4.99
+    SM Frequency                    Mhz       584.99
+    Elapsed Cycles                cycle      294,972
+    Memory Throughput                 %        70.47
+    DRAM Throughput                   %        40.22
+    Duration                         us       504.22
+    L1/TEX Cache Throughput           %        78.86
+    L2 Cache Throughput               %        23.85
+    SM Active Cycles              cycle   292,046.62
+    Compute (SM) Throughput           %        70.47
+    ----------------------- ----------- ------------
+
+    INF   Compute and Memory are well-balanced: To reduce runtime, both computation and memory traffic must be reduced. 
+          Check both the Compute Workload Analysis and Memory Workload Analysis sections.                               
+
+    Section: GPU Speed Of Light Roofline Chart
+    INF   The ratio of peak float (FP32) to double (FP64) performance on this device is 32:1. The workload achieved 5%  
+          of this device's FP32 peak performance and 0% of its FP64 peak performance. See the Profiling Guide           
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#roofline) for more details on roofline      
+          analysis.                                                                                                     
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         2.29
+    Executed Ipc Elapsed  inst/cycle         2.27
+    Issue Slots Busy               %        56.80
+    Issued Ipc Active     inst/cycle         2.29
+    SM Busy                        %        56.80
+    -------------------- ----------- ------------
+
+    INF   ALU is the highest-utilized pipeline (43.1%) based on elapsed cycles in the workload, taking into account the 
+          rates of its different instructions. It executes integer and logic operations. It is well-utilized, but       
+          should not be a bottleneck.                                                                                   
+
+    Section: Memory Workload Analysis
+    -------------------------------------- ----------- ------------
+    Metric Name                            Metric Unit Metric Value
+    -------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                0
+    Local Memory Spilling Request Overhead           %            0
+    Memory Throughput                          Gbyte/s       128.33
+    Mem Busy                                         %        39.42
+    Max Bandwidth                                    %        70.47
+    L1/TEX Hit Rate                                  %        75.06
+    L2 Hit Rate                                      %        65.36
+    Mem Pipes Busy                                   %        70.47
+    -------------------------------------- ----------- ------------
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   256
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                  8,100
+    Registers Per Thread             register/thread              56
+    Shared Memory Configuration Size           Kbyte           32.77
+    Driver Shared Memory Per Block        byte/block               0
+    Dynamic Shared Memory Per Block      Kbyte/block            4.66
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM              40
+    Stack Size                                                 1,024
+    Threads                                   thread       2,073,600
+    # TPCs                                                        20
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                               50.62
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            4
+    Block Limit Shared Mem                block            6
+    Block Limit Warps                     block            4
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        91.57
+    Achieved Active Warps Per SM           warp        29.30
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle    1,011,047
+    Total DRAM Elapsed Cycles        cycle   20,111,360
+    Average L1 Active Cycles         cycle   292,046.62
+    Total L1 Elapsed Cycles          cycle   11,769,832
+    Average L2 Active Cycles         cycle   423,539.19
+    Total L2 Elapsed Cycles          cycle   13,772,096
+    Average SM Active Cycles         cycle   292,046.62
+    Total SM Elapsed Cycles          cycle   11,769,832
+    Average SMSP Active Cycles       cycle   291,151.45
+    Total SMSP Elapsed Cycles        cycle   47,079,328
+    -------------------------- ----------- ------------
+
+    Section: Source Counters
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Branch Instructions Ratio           %         0.12
+    Branch Instructions              inst    3,272,400
+    Branch Efficiency                   %          100
+    Avg. Divergent Branches      branches            0
+    ------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 28.8%                                                                                           
+          This kernel has uncoalesced global accesses resulting in a total of 777600 excessive sectors (29% of the      
+          total 2656800 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source        
+          locations. The CUDA Programming Guide                                                                         
+          (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional      
+          information on reducing uncoalesced device memory accesses.                                                   
+
+
+================ sharp_opt_32x16_k5_1080p ================
+[16646] imgproc_cli@127.0.0.1
+  void unnamed>::sharpen_horizontal_shared_kernel<32, 16, 3>(const unsigned char *, float *, const float *, int, int, int) (60, 68, 1)x(32, 16, 1), Context 1, Stream 13, Device 0, CC 7.5
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         4.98
+    SM Frequency                    Mhz       585.01
+    Elapsed Cycles                cycle      330,499
+    Memory Throughput                 %        65.02
+    DRAM Throughput                   %        43.86
+    Duration                         us       564.93
+    L1/TEX Cache Throughput           %        74.71
+    L2 Cache Throughput               %        29.45
+    SM Active Cycles              cycle   326,938.10
+    Compute (SM) Throughput           %        65.02
+    ----------------------- ----------- ------------
+
+    INF   Compute and Memory are well-balanced: To reduce runtime, both computation and memory traffic must be reduced. 
+          Check both the Compute Workload Analysis and Memory Workload Analysis sections.                               
+
+    Section: GPU Speed Of Light Roofline Chart
+    INF   The ratio of peak float (FP32) to double (FP64) performance on this device is 32:1. The workload achieved 4%  
+          of this device's FP32 peak performance and 0% of its FP64 peak performance. See the Profiling Guide           
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#roofline) for more details on roofline      
+          analysis.                                                                                                     
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         1.55
+    Executed Ipc Elapsed  inst/cycle         1.54
+    Issue Slots Busy               %        38.56
+    Issued Ipc Active     inst/cycle         1.55
+    SM Busy                        %        38.56
+    -------------------- ----------- ------------
+
+    INF   ALU is the highest-utilized pipeline (24.1%) based on elapsed cycles in the workload, taking into account the 
+          rates of its different instructions. It executes integer and logic operations. It is well-utilized, but       
+          should not be a bottleneck.                                                                                   
+
+    Section: Memory Workload Analysis
+    -------------------------------------- ----------- ------------
+    Metric Name                            Metric Unit Metric Value
+    -------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                0
+    Local Memory Spilling Request Overhead           %            0
+    Memory Throughput                          Gbyte/s       139.84
+    Mem Busy                                         %        37.36
+    Max Bandwidth                                    %        65.02
+    L1/TEX Hit Rate                                  %        82.31
+    L2 Hit Rate                                      %        78.09
+    Mem Pipes Busy                                   %        65.02
+    -------------------------------------- ----------- ------------
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   512
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                  4,080
+    Registers Per Thread             register/thread              52
+    Shared Memory Configuration Size           Kbyte           32.77
+    Driver Shared Memory Per Block        byte/block               0
+    Dynamic Shared Memory Per Block      Kbyte/block            6.98
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM              40
+    Stack Size                                                 1,024
+    Threads                                   thread       2,088,960
+    # TPCs                                                        20
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                                  51
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            2
+    Block Limit Shared Mem                block            4
+    Block Limit Warps                     block            2
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        93.21
+    Achieved Active Warps Per SM           warp        29.83
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle    1,234,350
+    Total DRAM Elapsed Cycles        cycle   22,513,664
+    Average L1 Active Cycles         cycle   326,938.10
+    Total L1 Elapsed Cycles          cycle   13,178,424
+    Average L2 Active Cycles         cycle   473,711.78
+    Total L2 Elapsed Cycles          cycle   15,436,352
+    Average SM Active Cycles         cycle   326,938.10
+    Total SM Elapsed Cycles          cycle   13,178,424
+    Average SMSP Active Cycles       cycle   327,433.45
+    Total SMSP Elapsed Cycles        cycle   52,713,696
+    -------------------------- ----------- ------------
+
+    Section: Source Counters
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Branch Instructions Ratio           %         0.13
+    Branch Instructions              inst    2,595,808
+    Branch Efficiency                   %        93.71
+    Avg. Divergent Branches      branches          816
+    ------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 52.82%                                                                                          
+          This kernel has uncoalesced global accesses resulting in a total of 1814144 excessive sectors (54% of the     
+          total 3372704 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source        
+          locations. The CUDA Programming Guide                                                                         
+          (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional      
+          information on reducing uncoalesced device memory accesses.                                                   
+
+  void unnamed>::sharpen_vertical_fused_shared_kernel<32, 16, 3>(const float *, const unsigned char *, unsigned char *, const float *, int, int, int, float) (60, 68, 1)x(32, 16, 1), Context 1, Stream 13, Device 0, CC 7.5
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         4.98
+    SM Frequency                    Mhz       584.98
+    Elapsed Cycles                cycle      321,906
+    Memory Throughput                 %        63.14
+    DRAM Throughput                   %        37.21
+    Duration                         us       550.27
+    L1/TEX Cache Throughput           %        69.84
+    L2 Cache Throughput               %        20.66
+    SM Active Cycles              cycle   318,383.72
+    Compute (SM) Throughput           %        63.14
+    ----------------------- ----------- ------------
+
+    INF   Compute and Memory are well-balanced: To reduce runtime, both computation and memory traffic must be reduced. 
+          Check both the Compute Workload Analysis and Memory Workload Analysis sections.                               
+
+    Section: GPU Speed Of Light Roofline Chart
+    INF   The ratio of peak float (FP32) to double (FP64) performance on this device is 32:1. The workload achieved 5%  
+          of this device's FP32 peak performance and 0% of its FP64 peak performance. See the Profiling Guide           
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#roofline) for more details on roofline      
+          analysis.                                                                                                     
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         2.05
+    Executed Ipc Elapsed  inst/cycle         2.03
+    Issue Slots Busy               %        50.73
+    Issued Ipc Active     inst/cycle         2.05
+    SM Busy                        %        50.73
+    -------------------- ----------- ------------
+
+    INF   ALU is the highest-utilized pipeline (38.7%) based on elapsed cycles in the workload, taking into account the 
+          rates of its different instructions. It executes integer and logic operations. It is well-utilized, but       
+          should not be a bottleneck.                                                                                   
+
+    Section: Memory Workload Analysis
+    -------------------------------------- ----------- ------------
+    Metric Name                            Metric Unit Metric Value
+    -------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                0
+    Local Memory Spilling Request Overhead           %            0
+    Memory Throughput                          Gbyte/s       118.60
+    Mem Busy                                         %        34.93
+    Max Bandwidth                                    %        63.14
+    L1/TEX Hit Rate                                  %        77.41
+    L2 Hit Rate                                      %        63.46
+    Mem Pipes Busy                                   %        63.14
+    -------------------------------------- ----------- ------------
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   512
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                  4,080
+    Registers Per Thread             register/thread              56
+    Shared Memory Configuration Size           Kbyte           32.77
+    Driver Shared Memory Per Block        byte/block               0
+    Dynamic Shared Memory Per Block      Kbyte/block            7.76
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM              40
+    Stack Size                                                 1,024
+    Threads                                   thread       2,088,960
+    # TPCs                                                        20
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                                  51
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            2
+    Block Limit Shared Mem                block            4
+    Block Limit Warps                     block            2
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        91.60
+    Achieved Active Warps Per SM           warp        29.31
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle    1,019,717
+    Total DRAM Elapsed Cycles        cycle   21,923,840
+    Average L1 Active Cycles         cycle   318,383.72
+    Total L1 Elapsed Cycles          cycle   12,842,240
+    Average L2 Active Cycles         cycle   459,111.22
+    Total L2 Elapsed Cycles          cycle   15,028,512
+    Average SM Active Cycles         cycle   318,383.72
+    Total SM Elapsed Cycles          cycle   12,842,240
+    Average SMSP Active Cycles       cycle   318,671.05
+    Total SMSP Elapsed Cycles        cycle   51,368,960
+    -------------------------- ----------- ------------
+
+    Section: Source Counters
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Branch Instructions Ratio           %         0.12
+    Branch Instructions              inst    3,165,600
+    Branch Efficiency                   %          100
+    Avg. Divergent Branches      branches            0
+    ------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 30.78%                                                                                          
+          This kernel has uncoalesced global accesses resulting in a total of 777600 excessive sectors (31% of the      
+          total 2469600 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source        
+          locations. The CUDA Programming Guide                                                                         
+          (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional      
+          information on reducing uncoalesced device memory accesses.                                                   
+
+
+================ sharp_opt_32x8_k7_1080p ================
+[16830] imgproc_cli@127.0.0.1
+  void unnamed>::sharpen_horizontal_shared_kernel<32, 8, 3>(const unsigned char *, float *, const float *, int, int, int) (60, 135, 1)x(32, 8, 1), Context 1, Stream 13, Device 0, CC 7.5
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         4.99
+    SM Frequency                    Mhz       584.98
+    Elapsed Cycles                cycle      303,036
+    Memory Throughput                 %        75.00
+    DRAM Throughput                   %        53.54
+    Duration                         us       518.02
+    L1/TEX Cache Throughput           %        87.90
+    L2 Cache Throughput               %        35.82
+    SM Active Cycles              cycle   300,420.97
+    Compute (SM) Throughput           %        75.00
+    ----------------------- ----------- ------------
+
+    INF   Compute and Memory are well-balanced: To reduce runtime, both computation and memory traffic must be reduced. 
+          Check both the Compute Workload Analysis and Memory Workload Analysis sections.                               
+
+    Section: GPU Speed Of Light Roofline Chart
+    INF   The ratio of peak float (FP32) to double (FP64) performance on this device is 32:1. The workload achieved 6%  
+          of this device's FP32 peak performance and 0% of its FP64 peak performance. See the Profiling Guide           
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#roofline) for more details on roofline      
+          analysis.                                                                                                     
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         1.77
+    Executed Ipc Elapsed  inst/cycle         1.76
+    Issue Slots Busy               %        44.03
+    Issued Ipc Active     inst/cycle         1.77
+    SM Busy                        %        44.03
+    -------------------- ----------- ------------
+
+    INF   ALU is the highest-utilized pipeline (28.3%) based on elapsed cycles in the workload, taking into account the 
+          rates of its different instructions. It executes integer and logic operations. It is well-utilized, but       
+          should not be a bottleneck.                                                                                   
+
+    Section: Memory Workload Analysis
+    -------------------------------------- ----------- ------------
+    Metric Name                            Metric Unit Metric Value
+    -------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                0
+    Local Memory Spilling Request Overhead           %            0
+    Memory Throughput                          Gbyte/s       170.99
+    Mem Busy                                         %        43.97
+    Max Bandwidth                                    %        75.00
+    L1/TEX Hit Rate                                  %        82.86
+    L2 Hit Rate                                      %        80.78
+    Mem Pipes Busy                                   %        75.00
+    -------------------------------------- ----------- ------------
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   256
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                  8,100
+    Registers Per Thread             register/thread              52
+    Shared Memory Configuration Size           Kbyte           32.77
+    Driver Shared Memory Per Block        byte/block               0
+    Dynamic Shared Memory Per Block      Kbyte/block            3.68
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM              40
+    Stack Size                                                 1,024
+    Threads                                   thread       2,073,600
+    # TPCs                                                        20
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                               50.62
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            4
+    Block Limit Shared Mem                block            8
+    Block Limit Warps                     block            4
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        92.61
+    Achieved Active Warps Per SM           warp        29.63
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle    1,383,976
+    Total DRAM Elapsed Cycles        cycle   20,678,656
+    Average L1 Active Cycles         cycle   300,420.97
+    Total L1 Elapsed Cycles          cycle   12,095,728
+    Average L2 Active Cycles         cycle   437,451.78
+    Total L2 Elapsed Cycles          cycle   14,148,128
+    Average SM Active Cycles         cycle   300,420.97
+    Total SM Elapsed Cycles          cycle   12,095,728
+    Average SMSP Active Cycles       cycle   300,644.96
+    Total SMSP Elapsed Cycles        cycle   48,382,912
+    -------------------------- ----------- ------------
+
+    Section: Source Counters
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Branch Instructions Ratio           %         0.13
+    Branch Instructions              inst    2,717,280
+    Branch Efficiency                   %        94.11
+    Avg. Divergent Branches      branches          810
+    ------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 51.27%                                                                                          
+          This kernel has uncoalesced global accesses resulting in a total of 1812240 excessive sectors (52% of the     
+          total 3497040 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source        
+          locations. The CUDA Programming Guide                                                                         
+          (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional      
+          information on reducing uncoalesced device memory accesses.                                                   
+
+  void unnamed>::sharpen_vertical_fused_shared_kernel<32, 8, 3>(const float *, const unsigned char *, unsigned char *, const float *, int, int, int, float) (60, 135, 1)x(32, 8, 1), Context 1, Stream 13, Device 0, CC 7.5
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz         4.98
+    SM Frequency                    Mhz       585.00
+    Elapsed Cycles                cycle      320,400
+    Memory Throughput                 %        70.48
+    DRAM Throughput                   %        39.39
+    Duration                         us       547.68
+    L1/TEX Cache Throughput           %        80.08
+    L2 Cache Throughput               %        27.24
+    SM Active Cycles              cycle   316,925.05
+    Compute (SM) Throughput           %        70.48
+    ----------------------- ----------- ------------
+
+    INF   Compute and Memory are well-balanced: To reduce runtime, both computation and memory traffic must be reduced. 
+          Check both the Compute Workload Analysis and Memory Workload Analysis sections.                               
+
+    Section: GPU Speed Of Light Roofline Chart
+    INF   The ratio of peak float (FP32) to double (FP64) performance on this device is 32:1. The workload achieved 6%  
+          of this device's FP32 peak performance and 0% of its FP64 peak performance. See the Profiling Guide           
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#roofline) for more details on roofline      
+          analysis.                                                                                                     
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         2.27
+    Executed Ipc Elapsed  inst/cycle         2.25
+    Issue Slots Busy               %        56.27
+    Issued Ipc Active     inst/cycle         2.27
+    SM Busy                        %        56.27
+    -------------------- ----------- ------------
+
+    INF   ALU is the highest-utilized pipeline (42.5%) based on elapsed cycles in the workload, taking into account the 
+          rates of its different instructions. It executes integer and logic operations. It is well-utilized, but       
+          should not be a bottleneck.                                                                                   
+
+    Section: Memory Workload Analysis
+    -------------------------------------- ----------- ------------
+    Metric Name                            Metric Unit Metric Value
+    -------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                0
+    Local Memory Spilling Request Overhead           %            0
+    Memory Throughput                          Gbyte/s       125.50
+    Mem Busy                                         %        40.04
+    Max Bandwidth                                    %        70.48
+    L1/TEX Hit Rate                                  %        74.29
+    L2 Hit Rate                                      %        72.26
+    Mem Pipes Busy                                   %        70.48
+    -------------------------------------- ----------- ------------
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   256
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                  8,100
+    Registers Per Thread             register/thread              56
+    Shared Memory Configuration Size           Kbyte           32.77
+    Driver Shared Memory Per Block        byte/block               0
+    Dynamic Shared Memory Per Block      Kbyte/block            5.43
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM              40
+    Stack Size                                                 1,024
+    Threads                                   thread       2,073,600
+    # TPCs                                                        20
+    Enabled TPC IDs                                              all
+    Uses Green Context                                             0
+    Waves Per SM                                               50.62
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            4
+    Block Limit Shared Mem                block            5
+    Block Limit Warps                     block            4
+    Theoretical Active Warps per SM        warp           32
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        90.88
+    Achieved Active Warps Per SM           warp        29.08
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average DRAM Active Cycles       cycle    1,073,941
+    Total DRAM Elapsed Cycles        cycle   21,809,152
+    Average L1 Active Cycles         cycle   316,925.05
+    Total L1 Elapsed Cycles          cycle   12,779,224
+    Average L2 Active Cycles         cycle   459,611.47
+    Total L2 Elapsed Cycles          cycle   14,959,968
+    Average SM Active Cycles         cycle   316,925.05
+    Total SM Elapsed Cycles          cycle   12,779,224
+    Average SMSP Active Cycles       cycle   316,904.11
+    Total SMSP Elapsed Cycles        cycle   51,116,896
+    -------------------------- ----------- ------------
+
+    Section: Source Counters
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Branch Instructions Ratio           %         0.12
+    Branch Instructions              inst    3,515,400
+    Branch Efficiency                   %          100
+    Avg. Divergent Branches      branches            0
+    ------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 25.65%                                                                                          
+          This kernel has uncoalesced global accesses resulting in a total of 777600 excessive sectors (26% of the      
+          total 2980800 sectors). Check the L2 Theoretical Sectors Global Excessive table for the primary source        
+          locations. The CUDA Programming Guide                                                                         
+          (https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#device-memory-accesses) has additional      
+          information on reducing uncoalesced device memory accesses.                                                   
+

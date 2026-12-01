@@ -1,0 +1,54 @@
+$ /tmp/cuda_engine_src/build/tests/test_benchmark
+
+Running main() from /tmp/cuda_engine_src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 16 tests from 4 test suites.
+[----------] Global test environment set-up.
+[----------] 4 tests from BenchmarkStatsTest
+[ RUN      ] BenchmarkStatsTest.ComputesStatsForOddSampleCount
+[       OK ] BenchmarkStatsTest.ComputesStatsForOddSampleCount (0 ms)
+[ RUN      ] BenchmarkStatsTest.ComputesMedianCorrectlyForEvenSampleCount
+[       OK ] BenchmarkStatsTest.ComputesMedianCorrectlyForEvenSampleCount (0 ms)
+[ RUN      ] BenchmarkStatsTest.HandlesSingleSampleWithoutDivisionByZero
+[       OK ] BenchmarkStatsTest.HandlesSingleSampleWithoutDivisionByZero (0 ms)
+[ RUN      ] BenchmarkStatsTest.RejectsEmptySampleVector
+[       OK ] BenchmarkStatsTest.RejectsEmptySampleVector (0 ms)
+[----------] 4 tests from BenchmarkStatsTest (0 ms total)
+
+[----------] 2 tests from BenchmarkExecutionTest
+[ RUN      ] BenchmarkExecutionTest.ExcludesWarmupIterationsAndCountsMeasuredIterations
+[       OK ] BenchmarkExecutionTest.ExcludesWarmupIterationsAndCountsMeasuredIterations (30 ms)
+[ RUN      ] BenchmarkExecutionTest.RejectsInvalidBenchmarkConfigs
+[       OK ] BenchmarkExecutionTest.RejectsInvalidBenchmarkConfigs (0 ms)
+[----------] 2 tests from BenchmarkExecutionTest (30 ms total)
+
+[----------] 1 test from BenchmarkCsvTest
+[ RUN      ] BenchmarkCsvTest.FormatsHeaderRowAndWritesValidCsvFile
+[       OK ] BenchmarkCsvTest.FormatsHeaderRowAndWritesValidCsvFile (0 ms)
+[----------] 1 test from BenchmarkCsvTest (0 ms total)
+
+[----------] 9 tests from BenchmarkIntegrationTest
+[ RUN      ] BenchmarkIntegrationTest.RunsCpuGrayscaleBenchmarkEndToEnd
+[       OK ] BenchmarkIntegrationTest.RunsCpuGrayscaleBenchmarkEndToEnd (0 ms)
+[ RUN      ] BenchmarkIntegrationTest.RunsCudaBaselineBenchmarkWhenAvailable
+[       OK ] BenchmarkIntegrationTest.RunsCudaBaselineBenchmarkWhenAvailable (305 ms)
+[ RUN      ] BenchmarkIntegrationTest.RunsCudaOptimizedBenchmarkWhenAvailable
+[       OK ] BenchmarkIntegrationTest.RunsCudaOptimizedBenchmarkWhenAvailable (4 ms)
+[ RUN      ] BenchmarkIntegrationTest.RunsCudaSeparableBenchmarkWhenAvailable
+[       OK ] BenchmarkIntegrationTest.RunsCudaSeparableBenchmarkWhenAvailable (4 ms)
+[ RUN      ] BenchmarkIntegrationTest.RunsCudaSharedBenchmarkWhenAvailable
+[       OK ] BenchmarkIntegrationTest.RunsCudaSharedBenchmarkWhenAvailable (19 ms)
+[ RUN      ] BenchmarkIntegrationTest.RunsCudaSobelSharedBenchmarkWhenAvailable
+[       OK ] BenchmarkIntegrationTest.RunsCudaSobelSharedBenchmarkWhenAvailable (13 ms)
+[ RUN      ] BenchmarkIntegrationTest.RunsCudaSharpOptBenchmarkWhenAvailable
+[       OK ] BenchmarkIntegrationTest.RunsCudaSharpOptBenchmarkWhenAvailable (15 ms)
+[ RUN      ] BenchmarkIntegrationTest.RunsCpuPipelineBenchmark
+[       OK ] BenchmarkIntegrationTest.RunsCpuPipelineBenchmark (5 ms)
+[ RUN      ] BenchmarkIntegrationTest.RunsCudaPipelineBenchmarkWhenAvailable
+[       OK ] BenchmarkIntegrationTest.RunsCudaPipelineBenchmarkWhenAvailable (7 ms)
+[----------] 9 tests from BenchmarkIntegrationTest (377 ms total)
+
+[----------] Global test environment tear-down
+[==========] 16 tests from 4 test suites ran. (407 ms total)
+[  PASSED  ] 16 tests.
+
+[exit_code=0]

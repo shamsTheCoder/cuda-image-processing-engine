@@ -1,0 +1,272 @@
+=== Run CTest (All 57 tests) ===
+Internal ctest changing into directory: /content/cuda-image-processing-engine/build
+Test project /content/cuda-image-processing-engine/build
+      Start  1: ImageBufferTest.CreatesValidBufferAndComputesSizes
+ 1/57 Test  #1: ImageBufferTest.CreatesValidBufferAndComputesSizes ...............................   Passed    0.08 sec
+      Start  2: ImageBufferTest.RejectsInvalidDimensionsAndChannels
+ 2/57 Test  #2: ImageBufferTest.RejectsInvalidDimensionsAndChannels ..............................   Passed    0.10 sec
+      Start  3: ImageBufferTest.DetectsDataSizeMismatch
+ 3/57 Test  #3: ImageBufferTest.DetectsDataSizeMismatch ..........................................   Passed    0.08 sec
+      Start  4: ImageIoTest.ConvertsNonContinuousOpenCvRoiCorrectly
+ 4/57 Test  #4: ImageIoTest.ConvertsNonContinuousOpenCvRoiCorrectly ..............................   Passed    0.08 sec
+      Start  5: ImageIoTest.RejectsUnsupportedMatDepth
+ 5/57 Test  #5: ImageIoTest.RejectsUnsupportedMatDepth ...........................................   Passed    0.08 sec
+      Start  6: ImageIoTest.SavesAndLoadsPngRoundTrip
+ 6/57 Test  #6: ImageIoTest.SavesAndLoadsPngRoundTrip ............................................   Passed    0.08 sec
+      Start  7: BackendDetectionTest.CpuIsAlwaysAvailableAndCudaMatchesBuildConfig
+ 7/57 Test  #7: BackendDetectionTest.CpuIsAlwaysAvailableAndCudaMatchesBuildConfig ...............   Passed    0.25 sec
+      Start  8: ProcessorDispatchTest.ValidatesInputsAndHandlesUnimplementedOpsCleanly
+ 8/57 Test  #8: ProcessorDispatchTest.ValidatesInputsAndHandlesUnimplementedOpsCleanly ...........   Passed    0.08 sec
+      Start  9: EnumParsingTest.ParsesValidStringsAndRejectsUnknown
+ 9/57 Test  #9: EnumParsingTest.ParsesValidStringsAndRejectsUnknown ..............................   Passed    0.08 sec
+      Start 10: CpuGrayscaleTest.ConvertsPurePrimaryColorsWithBt601BgrOrder
+10/57 Test #10: CpuGrayscaleTest.ConvertsPurePrimaryColorsWithBt601BgrOrder ......................   Passed    0.00 sec
+      Start 11: CpuGrayscaleTest.HandlesSinglePixelImage
+11/57 Test #11: CpuGrayscaleTest.HandlesSinglePixelImage .........................................   Passed    0.00 sec
+      Start 12: CpuGrayscaleTest.HandlesOddDimensionsWithVaryingPixels
+12/57 Test #12: CpuGrayscaleTest.HandlesOddDimensionsWithVaryingPixels ...........................   Passed    0.00 sec
+      Start 13: CpuGrayscaleTest.PassesThroughSingleChannelImageUnchanged
+13/57 Test #13: CpuGrayscaleTest.PassesThroughSingleChannelImageUnchanged ........................   Passed    0.00 sec
+      Start 14: CpuGrayscaleTest.PreservesAlphaChannelOnFourChannelInput
+14/57 Test #14: CpuGrayscaleTest.PreservesAlphaChannelOnFourChannelInput .........................   Passed    0.00 sec
+      Start 15: CpuGrayscaleTest.RejectsInvalidInputsCleanly
+15/57 Test #15: CpuGrayscaleTest.RejectsInvalidInputsCleanly .....................................   Passed    0.00 sec
+      Start 16: CpuBrightnessContrastTest.IdentityWithZeroBrightnessAndNeutralContrast
+16/57 Test #16: CpuBrightnessContrastTest.IdentityWithZeroBrightnessAndNeutralContrast ...........   Passed    0.00 sec
+      Start 17: CpuBrightnessContrastTest.AppliesPositiveAndNegativeBrightnessAndClamps
+17/57 Test #17: CpuBrightnessContrastTest.AppliesPositiveAndNegativeBrightnessAndClamps ..........   Passed    0.00 sec
+      Start 18: CpuBrightnessContrastTest.AppliesIncreasedAndReducedContrast
+18/57 Test #18: CpuBrightnessContrastTest.AppliesIncreasedAndReducedContrast .....................   Passed    0.00 sec
+      Start 19: CpuBrightnessContrastTest.PreservesAlphaAndHandlesSingleAndOddImages
+19/57 Test #19: CpuBrightnessContrastTest.PreservesAlphaAndHandlesSingleAndOddImages .............   Passed    0.00 sec
+      Start 20: CpuBrightnessContrastTest.RejectsInvalidInputsAndParameters
+20/57 Test #20: CpuBrightnessContrastTest.RejectsInvalidInputsAndParameters ......................   Passed    0.00 sec
+      Start 21: CpuGaussianBlurTest.GeneratesNormalizedWeightsForSupportedKernelSizes
+21/57 Test #21: CpuGaussianBlurTest.GeneratesNormalizedWeightsForSupportedKernelSizes ............   Passed    0.00 sec
+      Start 22: CpuGaussianBlurTest.BlursImpulseWithThreeFiveAndSevenKernelsAndSigmaVariations
+22/57 Test #22: CpuGaussianBlurTest.BlursImpulseWithThreeFiveAndSevenKernelsAndSigmaVariations ...   Passed    0.00 sec
+      Start 23: CpuGaussianBlurTest.HandlesSinglePixelSmallerThanKernelOddDimsAndBoundaries
+23/57 Test #23: CpuGaussianBlurTest.HandlesSinglePixelSmallerThanKernelOddDimsAndBoundaries ......   Passed    0.00 sec
+      Start 24: CpuGaussianBlurTest.SupportsBgrAndPreservesAlphaOnBgra
+24/57 Test #24: CpuGaussianBlurTest.SupportsBgrAndPreservesAlphaOnBgra ...........................   Passed    0.00 sec
+      Start 25: CpuGaussianBlurTest.RejectsInvalidKernelSizesSigmaAndInputs
+25/57 Test #25: CpuGaussianBlurTest.RejectsInvalidKernelSizesSigmaAndInputs ......................   Passed    0.00 sec
+      Start 26: CpuSharpenTest.ZeroAmountLeavesImageUnchangedAndPreservesInputImmutability
+26/57 Test #26: CpuSharpenTest.ZeroAmountLeavesImageUnchangedAndPreservesInputImmutability .......   Passed    0.00 sec
+      Start 27: CpuSharpenTest.ConstantSinglePixelAndOddDimensionsStayConsistent
+27/57 Test #27: CpuSharpenTest.ConstantSinglePixelAndOddDimensionsStayConsistent .................   Passed    0.01 sec
+      Start 28: CpuSharpenTest.DefaultAndStrongerAmountsAmplifyEdgesAndClamp
+28/57 Test #28: CpuSharpenTest.DefaultAndStrongerAmountsAmplifyEdgesAndClamp .....................   Passed    0.00 sec
+      Start 29: CpuSharpenTest.PreservesAlphaOnFourChannelBgraAndRejectsInvalidParams
+29/57 Test #29: CpuSharpenTest.PreservesAlphaOnFourChannelBgraAndRejectsInvalidParams ............   Passed    0.00 sec
+      Start 30: CudaGrayscaleParityTest.PrimaryColorsMatchCpu
+30/57 Test #30: CudaGrayscaleParityTest.PrimaryColorsMatchCpu ....................................   Passed    0.43 sec
+      Start 31: CudaGrayscaleParityTest.SinglePixel1x1MatchesCpu
+31/57 Test #31: CudaGrayscaleParityTest.SinglePixel1x1MatchesCpu .................................   Passed    0.34 sec
+      Start 32: CudaGrayscaleParityTest.OddDimensionsMatchCpu
+32/57 Test #32: CudaGrayscaleParityTest.OddDimensionsMatchCpu ....................................   Passed    0.31 sec
+      Start 33: CudaGrayscaleParityTest.LargerImageMatchesCpu
+33/57 Test #33: CudaGrayscaleParityTest.LargerImageMatchesCpu ....................................   Passed    0.63 sec
+      Start 34: CudaGrayscaleParityTest.TimingMetricsArePopulated
+34/57 Test #34: CudaGrayscaleParityTest.TimingMetricsArePopulated ................................   Passed    0.29 sec
+      Start 35: CudaGrayscaleParityTest.RejectsUnsupportedChannelsAndInvalidInputCleanly
+35/57 Test #35: CudaGrayscaleParityTest.RejectsUnsupportedChannelsAndInvalidInputCleanly .........   Passed    0.08 sec
+      Start 36: CudaBrightnessContrastParityTest.IdentityAndExtremeClampingMatchCpu
+36/57 Test #36: CudaBrightnessContrastParityTest.IdentityAndExtremeClampingMatchCpu ..............   Passed    0.30 sec
+      Start 37: CudaBrightnessContrastParityTest.SinglePixel1x1MatchesCpu
+37/57 Test #37: CudaBrightnessContrastParityTest.SinglePixel1x1MatchesCpu ........................   Passed    0.29 sec
+      Start 38: CudaBrightnessContrastParityTest.OddDimensionsAndMultiChannelMatchCpu
+38/57 Test #38: CudaBrightnessContrastParityTest.OddDimensionsAndMultiChannelMatchCpu ............   Passed    0.27 sec
+      Start 39: CudaBrightnessContrastParityTest.FullHdMatchesCpuAndPopulatesTimings
+39/57 Test #39: CudaBrightnessContrastParityTest.FullHdMatchesCpuAndPopulatesTimings .............   Passed    0.85 sec
+      Start 40: CudaBrightnessContrastParityTest.RejectsInvalidParamsAndInputsCleanly
+40/57 Test #40: CudaBrightnessContrastParityTest.RejectsInvalidParamsAndInputsCleanly ............   Passed    0.06 sec
+      Start 41: CudaGaussianBlurParityTest.ThreeFiveAndSevenKernelsMatchCpu
+41/57 Test #41: CudaGaussianBlurParityTest.ThreeFiveAndSevenKernelsMatchCpu ......................   Passed    0.25 sec
+      Start 42: CudaGaussianBlurParityTest.SinglePixelSmallerThanKernelAndMultiChannelMatchCpu
+42/57 Test #42: CudaGaussianBlurParityTest.SinglePixelSmallerThanKernelAndMultiChannelMatchCpu ...   Passed    0.23 sec
+      Start 43: CudaGaussianBlurParityTest.FullHdMatchesCpuAndPopulatesTimings
+43/57 Test #43: CudaGaussianBlurParityTest.FullHdMatchesCpuAndPopulatesTimings ...................   Passed    2.60 sec
+      Start 44: CudaGaussianBlurParityTest.RejectsInvalidParamsCleanly
+44/57 Test #44: CudaGaussianBlurParityTest.RejectsInvalidParamsCleanly ...........................   Passed    0.08 sec
+      Start 45: CudaSharpenParityTest.ZeroDefaultAndStrongerAmountsMatchCpu
+45/57 Test #45: CudaSharpenParityTest.ZeroDefaultAndStrongerAmountsMatchCpu ......................   Passed    0.31 sec
+      Start 46: CudaSharpenParityTest.ConstantSinglePixelOddAndMultiChannelMatchCpu
+46/57 Test #46: CudaSharpenParityTest.ConstantSinglePixelOddAndMultiChannelMatchCpu ..............   Passed    0.27 sec
+      Start 47: CudaSharpenParityTest.FullHdMatchesCpuAndPopulatesTimings
+47/57 Test #47: CudaSharpenParityTest.FullHdMatchesCpuAndPopulatesTimings ........................   Passed    2.59 sec
+      Start 48: CudaSharpenParityTest.RejectsInvalidParamsCleanly
+48/57 Test #48: CudaSharpenParityTest.RejectsInvalidParamsCleanly ................................   Passed    0.09 sec
+      Start 49: BenchmarkStatsTest.ComputesStatsForOddSampleCount
+49/57 Test #49: BenchmarkStatsTest.ComputesStatsForOddSampleCount ................................   Passed    0.01 sec
+      Start 50: BenchmarkStatsTest.ComputesMedianCorrectlyForEvenSampleCount
+50/57 Test #50: BenchmarkStatsTest.ComputesMedianCorrectlyForEvenSampleCount .....................   Passed    0.00 sec
+      Start 51: BenchmarkStatsTest.HandlesSingleSampleWithoutDivisionByZero
+51/57 Test #51: BenchmarkStatsTest.HandlesSingleSampleWithoutDivisionByZero ......................   Passed    0.00 sec
+      Start 52: BenchmarkStatsTest.RejectsEmptySampleVector
+52/57 Test #52: BenchmarkStatsTest.RejectsEmptySampleVector ......................................   Passed    0.00 sec
+      Start 53: BenchmarkExecutionTest.ExcludesWarmupIterationsAndCountsMeasuredIterations
+53/57 Test #53: BenchmarkExecutionTest.ExcludesWarmupIterationsAndCountsMeasuredIterations .......   Passed    0.03 sec
+      Start 54: BenchmarkExecutionTest.RejectsInvalidBenchmarkConfigs
+54/57 Test #54: BenchmarkExecutionTest.RejectsInvalidBenchmarkConfigs ............................   Passed    0.00 sec
+      Start 55: BenchmarkCsvTest.FormatsHeaderRowAndWritesValidCsvFile
+55/57 Test #55: BenchmarkCsvTest.FormatsHeaderRowAndWritesValidCsvFile ...........................   Passed    0.00 sec
+      Start 56: BenchmarkIntegrationTest.RunsCpuGrayscaleBenchmarkEndToEnd
+56/57 Test #56: BenchmarkIntegrationTest.RunsCpuGrayscaleBenchmarkEndToEnd .......................   Passed    0.00 sec
+      Start 57: BenchmarkIntegrationTest.RunsCudaBaselineBenchmarkWhenAvailable
+57/57 Test #57: BenchmarkIntegrationTest.RunsCudaBaselineBenchmarkWhenAvailable ..................   Passed    0.34 sec
+
+100% tests passed, 0 tests failed out of 57
+
+Total Test time (real) =  11.69 sec
+=== Direct GoogleTest Check (Confirm 0 Skipped) ===
+Running main() from /content/cuda-image-processing-engine/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 20 tests from 4 test suites.
+[----------] Global test environment set-up.
+[----------] 6 tests from CpuGrayscaleTest
+[ RUN      ] CpuGrayscaleTest.ConvertsPurePrimaryColorsWithBt601BgrOrder
+[       OK ] CpuGrayscaleTest.ConvertsPurePrimaryColorsWithBt601BgrOrder (0 ms)
+[ RUN      ] CpuGrayscaleTest.HandlesSinglePixelImage
+[       OK ] CpuGrayscaleTest.HandlesSinglePixelImage (0 ms)
+[ RUN      ] CpuGrayscaleTest.HandlesOddDimensionsWithVaryingPixels
+[       OK ] CpuGrayscaleTest.HandlesOddDimensionsWithVaryingPixels (0 ms)
+[ RUN      ] CpuGrayscaleTest.PassesThroughSingleChannelImageUnchanged
+[       OK ] CpuGrayscaleTest.PassesThroughSingleChannelImageUnchanged (0 ms)
+[ RUN      ] CpuGrayscaleTest.PreservesAlphaChannelOnFourChannelInput
+[       OK ] CpuGrayscaleTest.PreservesAlphaChannelOnFourChannelInput (0 ms)
+[ RUN      ] CpuGrayscaleTest.RejectsInvalidInputsCleanly
+[       OK ] CpuGrayscaleTest.RejectsInvalidInputsCleanly (0 ms)
+[----------] 6 tests from CpuGrayscaleTest (0 ms total)
+
+[----------] 5 tests from CpuBrightnessContrastTest
+[ RUN      ] CpuBrightnessContrastTest.IdentityWithZeroBrightnessAndNeutralContrast
+[       OK ] CpuBrightnessContrastTest.IdentityWithZeroBrightnessAndNeutralContrast (0 ms)
+[ RUN      ] CpuBrightnessContrastTest.AppliesPositiveAndNegativeBrightnessAndClamps
+[       OK ] CpuBrightnessContrastTest.AppliesPositiveAndNegativeBrightnessAndClamps (0 ms)
+[ RUN      ] CpuBrightnessContrastTest.AppliesIncreasedAndReducedContrast
+[       OK ] CpuBrightnessContrastTest.AppliesIncreasedAndReducedContrast (0 ms)
+[ RUN      ] CpuBrightnessContrastTest.PreservesAlphaAndHandlesSingleAndOddImages
+[       OK ] CpuBrightnessContrastTest.PreservesAlphaAndHandlesSingleAndOddImages (0 ms)
+[ RUN      ] CpuBrightnessContrastTest.RejectsInvalidInputsAndParameters
+[       OK ] CpuBrightnessContrastTest.RejectsInvalidInputsAndParameters (0 ms)
+[----------] 5 tests from CpuBrightnessContrastTest (0 ms total)
+
+[----------] 5 tests from CpuGaussianBlurTest
+[ RUN      ] CpuGaussianBlurTest.GeneratesNormalizedWeightsForSupportedKernelSizes
+[       OK ] CpuGaussianBlurTest.GeneratesNormalizedWeightsForSupportedKernelSizes (0 ms)
+[ RUN      ] CpuGaussianBlurTest.BlursImpulseWithThreeFiveAndSevenKernelsAndSigmaVariations
+[       OK ] CpuGaussianBlurTest.BlursImpulseWithThreeFiveAndSevenKernelsAndSigmaVariations (0 ms)
+[ RUN      ] CpuGaussianBlurTest.HandlesSinglePixelSmallerThanKernelOddDimsAndBoundaries
+[       OK ] CpuGaussianBlurTest.HandlesSinglePixelSmallerThanKernelOddDimsAndBoundaries (0 ms)
+[ RUN      ] CpuGaussianBlurTest.SupportsBgrAndPreservesAlphaOnBgra
+[       OK ] CpuGaussianBlurTest.SupportsBgrAndPreservesAlphaOnBgra (0 ms)
+[ RUN      ] CpuGaussianBlurTest.RejectsInvalidKernelSizesSigmaAndInputs
+[       OK ] CpuGaussianBlurTest.RejectsInvalidKernelSizesSigmaAndInputs (0 ms)
+[----------] 5 tests from CpuGaussianBlurTest (0 ms total)
+
+[----------] 4 tests from CpuSharpenTest
+[ RUN      ] CpuSharpenTest.ZeroAmountLeavesImageUnchangedAndPreservesInputImmutability
+[       OK ] CpuSharpenTest.ZeroAmountLeavesImageUnchangedAndPreservesInputImmutability (0 ms)
+[ RUN      ] CpuSharpenTest.ConstantSinglePixelAndOddDimensionsStayConsistent
+[       OK ] CpuSharpenTest.ConstantSinglePixelAndOddDimensionsStayConsistent (0 ms)
+[ RUN      ] CpuSharpenTest.DefaultAndStrongerAmountsAmplifyEdgesAndClamp
+[       OK ] CpuSharpenTest.DefaultAndStrongerAmountsAmplifyEdgesAndClamp (0 ms)
+[ RUN      ] CpuSharpenTest.PreservesAlphaOnFourChannelBgraAndRejectsInvalidParams
+[       OK ] CpuSharpenTest.PreservesAlphaOnFourChannelBgraAndRejectsInvalidParams (0 ms)
+[----------] 4 tests from CpuSharpenTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 20 tests from 4 test suites ran. (1 ms total)
+[  PASSED  ] 20 tests.
+Running main() from /content/cuda-image-processing-engine/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 19 tests from 4 test suites.
+[----------] Global test environment set-up.
+[----------] 6 tests from CudaGrayscaleParityTest
+[ RUN      ] CudaGrayscaleParityTest.PrimaryColorsMatchCpu
+[       OK ] CudaGrayscaleParityTest.PrimaryColorsMatchCpu (211 ms)
+[ RUN      ] CudaGrayscaleParityTest.SinglePixel1x1MatchesCpu
+[       OK ] CudaGrayscaleParityTest.SinglePixel1x1MatchesCpu (0 ms)
+[ RUN      ] CudaGrayscaleParityTest.OddDimensionsMatchCpu
+[       OK ] CudaGrayscaleParityTest.OddDimensionsMatchCpu (12 ms)
+[ RUN      ] CudaGrayscaleParityTest.LargerImageMatchesCpu
+[       OK ] CudaGrayscaleParityTest.LargerImageMatchesCpu (234 ms)
+[ RUN      ] CudaGrayscaleParityTest.TimingMetricsArePopulated
+[       OK ] CudaGrayscaleParityTest.TimingMetricsArePopulated (6 ms)
+[ RUN      ] CudaGrayscaleParityTest.RejectsUnsupportedChannelsAndInvalidInputCleanly
+[       OK ] CudaGrayscaleParityTest.RejectsUnsupportedChannelsAndInvalidInputCleanly (0 ms)
+[----------] 6 tests from CudaGrayscaleParityTest (466 ms total)
+
+[----------] 5 tests from CudaBrightnessContrastParityTest
+[ RUN      ] CudaBrightnessContrastParityTest.IdentityAndExtremeClampingMatchCpu
+[       OK ] CudaBrightnessContrastParityTest.IdentityAndExtremeClampingMatchCpu (1 ms)
+[ RUN      ] CudaBrightnessContrastParityTest.SinglePixel1x1MatchesCpu
+[       OK ] CudaBrightnessContrastParityTest.SinglePixel1x1MatchesCpu (0 ms)
+[ RUN      ] CudaBrightnessContrastParityTest.OddDimensionsAndMultiChannelMatchCpu
+[       OK ] CudaBrightnessContrastParityTest.OddDimensionsAndMultiChannelMatchCpu (30 ms)
+[ RUN      ] CudaBrightnessContrastParityTest.FullHdMatchesCpuAndPopulatesTimings
+[       OK ] CudaBrightnessContrastParityTest.FullHdMatchesCpuAndPopulatesTimings (614 ms)
+[ RUN      ] CudaBrightnessContrastParityTest.RejectsInvalidParamsAndInputsCleanly
+[       OK ] CudaBrightnessContrastParityTest.RejectsInvalidParamsAndInputsCleanly (0 ms)
+[----------] 5 tests from CudaBrightnessContrastParityTest (645 ms total)
+
+[----------] 4 tests from CudaGaussianBlurParityTest
+[ RUN      ] CudaGaussianBlurParityTest.ThreeFiveAndSevenKernelsMatchCpu
+[       OK ] CudaGaussianBlurParityTest.ThreeFiveAndSevenKernelsMatchCpu (27 ms)
+[ RUN      ] CudaGaussianBlurParityTest.SinglePixelSmallerThanKernelAndMultiChannelMatchCpu
+[       OK ] CudaGaussianBlurParityTest.SinglePixelSmallerThanKernelAndMultiChannelMatchCpu (6 ms)
+[ RUN      ] CudaGaussianBlurParityTest.FullHdMatchesCpuAndPopulatesTimings
+[       OK ] CudaGaussianBlurParityTest.FullHdMatchesCpuAndPopulatesTimings (2849 ms)
+[ RUN      ] CudaGaussianBlurParityTest.RejectsInvalidParamsCleanly
+[       OK ] CudaGaussianBlurParityTest.RejectsInvalidParamsCleanly (0 ms)
+[----------] 4 tests from CudaGaussianBlurParityTest (2884 ms total)
+
+[----------] 4 tests from CudaSharpenParityTest
+[ RUN      ] CudaSharpenParityTest.ZeroDefaultAndStrongerAmountsMatchCpu
+[       OK ] CudaSharpenParityTest.ZeroDefaultAndStrongerAmountsMatchCpu (17 ms)
+[ RUN      ] CudaSharpenParityTest.ConstantSinglePixelOddAndMultiChannelMatchCpu
+[       OK ] CudaSharpenParityTest.ConstantSinglePixelOddAndMultiChannelMatchCpu (7 ms)
+[ RUN      ] CudaSharpenParityTest.FullHdMatchesCpuAndPopulatesTimings
+[       OK ] CudaSharpenParityTest.FullHdMatchesCpuAndPopulatesTimings (2484 ms)
+[ RUN      ] CudaSharpenParityTest.RejectsInvalidParamsCleanly
+[       OK ] CudaSharpenParityTest.RejectsInvalidParamsCleanly (0 ms)
+[----------] 4 tests from CudaSharpenParityTest (2509 ms total)
+
+[----------] Global test environment tear-down
+[==========] 19 tests from 4 test suites ran. (6506 ms total)
+[  PASSED  ] 19 tests.
+Running main() from /content/cuda-image-processing-engine/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 9 tests from 4 test suites.
+[----------] Global test environment set-up.
+[----------] 4 tests from BenchmarkStatsTest
+[ RUN      ] BenchmarkStatsTest.ComputesStatsForOddSampleCount
+[       OK ] BenchmarkStatsTest.ComputesStatsForOddSampleCount (0 ms)
+[ RUN      ] BenchmarkStatsTest.ComputesMedianCorrectlyForEvenSampleCount
+[       OK ] BenchmarkStatsTest.ComputesMedianCorrectlyForEvenSampleCount (0 ms)
+[ RUN      ] BenchmarkStatsTest.HandlesSingleSampleWithoutDivisionByZero
+[       OK ] BenchmarkStatsTest.HandlesSingleSampleWithoutDivisionByZero (0 ms)
+[ RUN      ] BenchmarkStatsTest.RejectsEmptySampleVector
+[       OK ] BenchmarkStatsTest.RejectsEmptySampleVector (0 ms)
+[----------] 4 tests from BenchmarkStatsTest (0 ms total)
+
+[----------] 2 tests from BenchmarkExecutionTest
+[ RUN      ] BenchmarkExecutionTest.ExcludesWarmupIterationsAndCountsMeasuredIterations
+[       OK ] BenchmarkExecutionTest.ExcludesWarmupIterationsAndCountsMeasuredIterations (30 ms)
+[ RUN      ] BenchmarkExecutionTest.RejectsInvalidBenchmarkConfigs
+[       OK ] BenchmarkExecutionTest.RejectsInvalidBenchmarkConfigs (0 ms)
+[----------] 2 tests from BenchmarkExecutionTest (30 ms total)
+
+[----------] 1 test from BenchmarkCsvTest
+[ RUN      ] BenchmarkCsvTest.FormatsHeaderRowAndWritesValidCsvFile
+[       OK ] BenchmarkCsvTest.FormatsHeaderRowAndWritesValidCsvFile (0 ms)
+[----------] 1 test from BenchmarkCsvTest (0 ms total)
+
+[----------] 2 tests from BenchmarkIntegrationTest
+[ RUN      ] BenchmarkIntegrationTest.RunsCpuGrayscaleBenchmarkEndToEnd
+[       OK ] BenchmarkIntegrationTest.RunsCpuGrayscaleBenchmarkEndToEnd (1 ms)
+[ RUN      ] BenchmarkIntegrationTest.RunsCudaBaselineBenchmarkWhenAvailable
+[       OK ] BenchmarkIntegrationTest.RunsCudaBaselineBenchmarkWhenAvailable (216 ms)
+[----------] 2 tests from BenchmarkIntegrationTest (217 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 4 test suites ran. (248 ms total)
+[  PASSED  ] 9 tests.

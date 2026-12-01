@@ -1,0 +1,59 @@
+$ ./build/app/benchmark_runner --op reduction --backend all --counts 262144,1048576,16777216 --warmup 3 --iterations 10 --csv '/kaggle/working/kaggle_verification/benchmarks/bench_reduction_t4.csv'
+
+[reduction | cpu | N=262144] (warmup=3, iters=10)
+  Output: sum=3342310.5000, average=12.7499
+  End-to-End (ms): min=0.8559, max=0.9249, avg=0.8909, median=0.8930, stddev=0.0202
+  CPU Execution (ms): median=0.8930, avg=0.8909
+[reduction | cuda-baseline | N=262144] (warmup=3, iters=10)
+  Output: sum=3342310.5000, average=12.7499
+  End-to-End (ms): min=0.5969, max=0.6374, avg=0.6209, median=0.6203, stddev=0.0134
+  CUDA Breakdown (median ms): H2D=0.3061, Kernel=0.0421, D2H=0.0145, CUDA Total=0.6119
+  Kernel-Only (ms): min=0.0409, max=0.0549, avg=0.0434, median=0.0421, stddev=0.0041
+[reduction | cuda-opt | N=262144] (warmup=3, iters=10)
+  Output: sum=3342310.5000, average=12.7499
+  End-to-End (ms): min=0.2079, max=0.2491, avg=0.2154, median=0.2119, stddev=0.0123
+  CUDA Breakdown (median ms): H2D=0.0952, Kernel=0.0210, D2H=0.0044, CUDA Total=0.2089
+  Kernel-Only (ms): min=0.0179, max=0.0218, avg=0.0206, median=0.0210, stddev=0.0012
+  Comparison (N=262144, cuda-baseline): CPU/GPU E2E Speedup=1.44x
+  Comparison (N=262144, cuda-opt): CPU/GPU E2E Speedup=4.22x
+  cuda-opt vs cuda-baseline (N=262144): E2E=2.93x, CUDA Total=2.93x, Kernel=2.00x
+
+[reduction | cpu | N=1048576] (warmup=3, iters=10)
+  Output: sum=13369337.2500, average=12.7500
+  End-to-End (ms): min=3.3155, max=3.6275, avg=3.4668, median=3.4704, stddev=0.0921
+  CPU Execution (ms): median=3.4704, avg=3.4668
+[reduction | cuda-baseline | N=1048576] (warmup=3, iters=10)
+  Output: sum=13369337.0000, average=12.7500
+  End-to-End (ms): min=1.5113, max=1.5877, avg=1.5496, median=1.5530, stddev=0.0217
+  CUDA Breakdown (median ms): H2D=0.9334, Kernel=0.1037, D2H=0.0150, CUDA Total=1.5433
+  Kernel-Only (ms): min=0.1030, max=0.1048, avg=0.1038, median=0.1037, stddev=0.0006
+[reduction | cuda-opt | N=1048576] (warmup=3, iters=10)
+  Output: sum=13369338.0000, average=12.7500
+  End-to-End (ms): min=0.7595, max=0.8854, avg=0.7920, median=0.7817, stddev=0.0365
+  CUDA Breakdown (median ms): H2D=0.3699, Kernel=0.0290, D2H=0.0043, CUDA Total=0.7775
+  Kernel-Only (ms): min=0.0237, max=0.0314, avg=0.0278, median=0.0290, stddev=0.0030
+  Comparison (N=1048576, cuda-baseline): CPU/GPU E2E Speedup=2.23x
+  Comparison (N=1048576, cuda-opt): CPU/GPU E2E Speedup=4.44x
+  cuda-opt vs cuda-baseline (N=1048576): E2E=1.99x, CUDA Total=1.98x, Kernel=3.58x
+
+[reduction | cpu | N=16777216] (warmup=3, iters=10)
+  Output: sum=213909500.2500, average=12.7500
+  End-to-End (ms): min=56.4079, max=57.6553, avg=57.1840, median=57.2656, stddev=0.4127
+  CPU Execution (ms): median=57.2656, avg=57.1840
+[reduction | cuda-baseline | N=16777216] (warmup=3, iters=10)
+  Output: sum=213909504.0000, average=12.7500
+  End-to-End (ms): min=18.7581, max=20.2602, avg=19.1113, median=18.9607, stddev=0.4765
+  CUDA Breakdown (median ms): H2D=15.6524, Kernel=1.6482, D2H=0.0217, CUDA Total=18.9436
+  Kernel-Only (ms): min=1.1746, max=1.6522, avg=1.6010, median=1.6482, stddev=0.1499
+[reduction | cuda-opt | N=16777216] (warmup=3, iters=10)
+  Output: sum=213909504.0000, average=12.7500
+  End-to-End (ms): min=19.3760, max=19.9663, avg=19.5994, median=19.5184, stddev=0.2237
+  CUDA Breakdown (median ms): H2D=5.9140, Kernel=0.2519, D2H=0.0091, CUDA Total=19.5089
+  Kernel-Only (ms): min=0.2493, max=0.2558, avg=0.2520, median=0.2519, stddev=0.0018
+  Comparison (N=16777216, cuda-baseline): CPU/GPU E2E Speedup=3.02x
+  Comparison (N=16777216, cuda-opt): CPU/GPU E2E Speedup=2.93x
+  cuda-opt vs cuda-baseline (N=16777216): E2E=0.97x, CUDA Total=0.97x, Kernel=6.54x
+
+Exported 9 reduction benchmark row(s) to /kaggle/working/kaggle_verification/benchmarks/bench_reduction_t4.csv
+
+[exit_code=0]

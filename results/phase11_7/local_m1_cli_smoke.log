@@ -1,0 +1,60 @@
+Available Backends:
+  - cpu           : available
+  - cuda-baseline : unavailable
+  - cuda-opt      : unavailable
+  - cuda-sep      : unavailable
+  - cuda-shared       : unavailable
+  - cuda-sobel-shared : unavailable
+  - cuda-sharp-opt    : unavailable
+  - cuda-pipeline     : unavailable
+  - cuda-matmul-opt    : unavailable
+  - cuda-scan-baseline : unavailable
+  - cuda-scan-opt           : unavailable
+  - cuda-histogram-baseline : unavailable
+  - cuda-histogram-opt      : unavailable
+  - cuda-histogram-advanced : unavailable
+  - cuda-convolution-baseline : unavailable
+  - cuda-convolution-shared   : unavailable
+  - cuda-resize-baseline      : unavailable
+  - cuda-resize-opt           : unavailable
+
+CUDA Support Compiled: no
+CUDA Device Status   : [BackendUnavailable] CUDA backend is disabled in this build (ENABLE_CUDA=OFF). Compile on an NVIDIA CUDA environment with -DENABLE_CUDA=ON.
+Image Resize Result (cpu):
+  Source        : 64x48x3
+  Target        : 128x96x3
+  Interpolation : nearest
+  PreserveAlpha : false
+  Out[0]        : 0
+  Out[last]     : 28
+  Host Time     : 0.3790 ms
+  CPU Verify    : max_abs_diff=0 (tol=0, alpha_mismatches=0) -> PASS
+Image Resize Result (cpu):
+  Source        : 128x96x3
+  Target        : 64x48x3
+  Interpolation : bilinear
+  PreserveAlpha : false
+  Out[0]        : 5
+  Out[last]     : 221
+  Host Time     : 0.2351 ms
+  CPU Verify    : max_abs_diff=0 (tol=1, alpha_mismatches=0) -> PASS
+Image Resize Result (cpu):
+  Source        : 33x19x4
+  Target        : 67x41x4
+  Interpolation : bicubic
+  PreserveAlpha : true
+  Out[0]        : 0
+  Out[last]     : 205
+  Host Time     : 0.6177 ms
+  CPU Verify    : max_abs_diff=0 (tol=1, alpha_mismatches=0) -> PASS
+Image Resize Result (cpu):
+  Source        : 33x19x4
+  Target        : 67x41x4
+  Interpolation : bicubic
+  PreserveAlpha : false
+  Out[0]        : 0
+  Out[last]     : 208
+  Host Time     : 0.7424 ms
+  CPU Verify    : max_abs_diff=0 (tol=1, alpha_mismatches=0) -> PASS
+Error [BackendUnavailable]: CUDA backend is disabled in this build (ENABLE_CUDA=OFF). Compile on an NVIDIA CUDA environment with -DENABLE_CUDA=ON.
+Expected stub exit code: 1

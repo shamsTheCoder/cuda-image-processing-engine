@@ -1,0 +1,62 @@
+-- OpenCV version: 5.1.0
+-- OpenCV modules: opencv_core;opencv_imgcodecs
+-- CUDA backend: DISABLED (using CPU-only + graceful CUDA stub)
+-- Configuring done (1.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: <local-M1-workspace>/build
+[  4%] Built target gtest
+[ 12%] Built target gtest_main
+[ 12%] Built target gmock
+[ 16%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/benchmark.cpp.o
+[ 20%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/histogram.cpp.o
+[ 20%] Built target gmock_main
+[ 22%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/filter_kernels.cpp.o
+[ 24%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/image_io.cpp.o
+[ 26%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/matrix.cpp.o
+[ 28%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/reduction.cpp.o
+[ 30%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/processor.cpp.o
+[ 32%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/scan.cpp.o
+[ 34%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/brightness_contrast.cpp.o
+[ 36%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/gaussian_blur.cpp.o
+[ 38%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/grayscale.cpp.o
+[ 40%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/grayscale_brightness_contrast.cpp.o
+[ 42%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/histogram.cpp.o
+[ 44%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/matmul.cpp.o
+[ 46%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/reduction.cpp.o
+[ 48%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/scan.cpp.o
+[ 51%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/sharpen.cpp.o
+[ 53%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/sobel.cpp.o
+[ 55%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cuda/cuda_device_stub.cpp.o
+[ 57%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cuda/cuda_ops_stub.cpp.o
+[ 59%] Linking CXX static library libimgproc_engine.a
+[ 59%] Built target imgproc_engine
+[ 65%] Building CXX object CMakeFiles/benchmark_runner.dir/app/benchmark_main.cpp.o
+[ 65%] Building CXX object tests/CMakeFiles/test_cpu_ops.dir/test_cpu_ops.cpp.o
+[ 65%] Building CXX object CMakeFiles/imgproc_cli.dir/app/main.cpp.o
+[ 67%] Building CXX object tests/CMakeFiles/test_foundation.dir/test_foundation.cpp.o
+[ 69%] Linking CXX executable app/imgproc_cli
+[ 69%] Built target imgproc_cli
+[ 71%] Linking CXX executable test_cpu_ops
+[ 73%] Building CXX object tests/CMakeFiles/test_cuda_parity.dir/test_cuda_parity.cpp.o
+[ 75%] Linking CXX executable app/benchmark_runner
+[ 75%] Built target benchmark_runner
+[ 77%] Linking CXX executable test_foundation
+[ 79%] Building CXX object tests/CMakeFiles/test_benchmark.dir/test_benchmark.cpp.o
+[ 79%] Built target test_foundation
+[ 79%] Built target test_cpu_ops
+[ 81%] Building CXX object tests/CMakeFiles/test_reduction.dir/test_reduction.cpp.o
+[ 83%] Building CXX object tests/CMakeFiles/test_matrix.dir/test_matrix.cpp.o
+[ 85%] Linking CXX executable test_cuda_parity
+[ 87%] Linking CXX executable test_benchmark
+[ 89%] Linking CXX executable test_reduction
+[ 91%] Linking CXX executable test_matrix
+[ 91%] Built target test_benchmark
+[ 91%] Built target test_cuda_parity
+[ 95%] Building CXX object tests/CMakeFiles/test_histogram.dir/test_histogram.cpp.o
+[ 95%] Building CXX object tests/CMakeFiles/test_scan.dir/test_scan.cpp.o
+[ 95%] Built target test_reduction
+[ 95%] Built target test_matrix
+[ 97%] Linking CXX executable test_scan
+[100%] Linking CXX executable test_histogram
+[100%] Built target test_histogram
+[100%] Built target test_scan

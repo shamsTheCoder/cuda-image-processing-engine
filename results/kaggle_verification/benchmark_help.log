@@ -1,0 +1,44 @@
+$ ./build/app/benchmark_runner --help
+
+CUDA Image Processing Engine Benchmark Runner
+
+Usage:
+  ./build/app/benchmark_runner [options]
+
+Options:
+  --op <name>          Operation to benchmark (default: grayscale; supports 'reduction', 'matmul', 'scan', 'histogram', 'convolution', 'resize')
+  --backend <name>     Backend: cpu | cuda-baseline | cuda-opt | cuda-sep | cuda-shared |
+                       cuda-sobel-shared | cuda-sharp-opt | cuda-pipeline | cuda-matmul-opt |
+                       cuda-scan-baseline | cuda-scan-opt | cuda-histogram-baseline |
+                       cuda-histogram-opt | cuda-histogram-advanced |
+                       cuda-convolution-baseline | cuda-convolution-shared |
+                       cuda-resize-baseline | cuda-resize-opt | cuda | all (default: all)
+  --warmup <N>         Warm-up iterations per run (default: 3)
+  --iterations <N>     Measured iterations per run (default: 10)
+  --no-pinned          Disable pinned host staging in ExecutionContext-based CUDA backends (measure pageable async)
+  --brightness <val>   Brightness offset for brightness-contrast (default: 0.0)
+  --contrast <val>     Contrast multiplier for brightness-contrast (default: 1.0)
+  --kernel-size <int>  Gaussian kernel size {3, 5, 7} (default: 5)
+  --sigma <val>        Gaussian sigma > 0 (default: 1.0)
+  --tile <mode>        Shared-memory tile: auto | 16x16 | 32x8 | 32x16 (default: auto)
+  --amount <val>       Sharpening strength >= 0 for sharpen (default: 1.0)
+  --input <path>       Optional image path (skips standard resolution sweep)
+  --sizes <list>       Comma-separated WxH list
+                       (default: 640x480,1280x720,1920x1080,3840x2160)
+  --counts <list>      Comma-separated element counts for reduction, scan, or histogram
+                       (reduction default: 65536,262144,1048576,4194304,16777216;
+                        scan/histogram default: 1024,65536,262144,1048576,4194304,16777216)
+  --distribution <d>   Histogram distribution: uniform | skewed | constant | all (default: all)
+  --conv-kernels <l>   Comma-separated WxH odd kernels for --op convolution
+                       (default: 3x3,5x5,7x7,3x5)
+  --border <mode>      Convolution border mode: clamp | zero | reflect (default: clamp)
+  --interp <mode>      Resize interpolation mode: nearest | bilinear | bicubic | all (default: all)
+  --src-size <WxH>     Source size for custom --op resize sweep
+  --dst-sizes <list>   Comma-separated target WxH list for --op resize
+  --preserve-alpha     Use nearest-neighbor alpha on 4-ch BGRA for --op resize
+  --shapes <list>      Comma-separated MxKxN list for --op matmul
+                       (default: 64x64x64,128x128x128,256x256x256,512x512x512,128x256x64,256x128x512)
+  --csv <path>         Optional CSV output file path
+  -h, --help           Show this help message
+
+[exit_code=0]

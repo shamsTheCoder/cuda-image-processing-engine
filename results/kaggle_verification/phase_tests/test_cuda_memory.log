@@ -1,0 +1,19 @@
+$ /tmp/cuda_engine_src/build/tests/test_cuda_memory
+
+Running main() from /tmp/cuda_engine_src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from CudaMemoryWrapperTest
+[ RUN      ] CudaMemoryWrapperTest.DeviceBufferReusesCapacityAndHandlesOomSafely
+[       OK ] CudaMemoryWrapperTest.DeviceBufferReusesCapacityAndHandlesOomSafely (334 ms)
+[ RUN      ] CudaMemoryWrapperTest.PinnedBufferEnforcesCapReusesCapacityAndCleansUp
+[       OK ] CudaMemoryWrapperTest.PinnedBufferEnforcesCapReusesCapacityAndCleansUp (1 ms)
+[ RUN      ] CudaMemoryWrapperTest.CudaStreamInitializesSynchronizesAndDestroysSafely
+[       OK ] CudaMemoryWrapperTest.CudaStreamInitializesSynchronizesAndDestroysSafely (0 ms)
+[----------] 3 tests from CudaMemoryWrapperTest (336 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (336 ms total)
+[  PASSED  ] 3 tests.
+
+[exit_code=0]

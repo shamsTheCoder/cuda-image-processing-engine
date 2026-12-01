@@ -1,0 +1,40 @@
+4.6.0
+ii  libopencv-calib3d-dev:amd64          4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-calib3d406t64
+ii  libopencv-calib3d406t64:amd64        4.6.0+dfsg-13.1ubuntu1               amd64        computer vision Camera Calibration library
+ii  libopencv-contrib-dev:amd64          4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-contrib406t64
+ii  libopencv-contrib406t64:amd64        4.6.0+dfsg-13.1ubuntu1               amd64        computer vision contrlib library
+ii  libopencv-core-dev:amd64             4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-core406t64
+ii  libopencv-core406t64:amd64           4.6.0+dfsg-13.1ubuntu1               amd64        computer vision core library
+ii  libopencv-dev                        4.6.0+dfsg-13.1ubuntu1               amd64        development files for opencv
+ii  libopencv-dnn-dev:amd64              4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-dnn406t64
+ii  libopencv-dnn406t64:amd64            4.6.0+dfsg-13.1ubuntu1               amd64        computer vision Deep neural network module
+ii  libopencv-features2d-dev:amd64       4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-features2d406t64
+ii  libopencv-features2d406t64:amd64     4.6.0+dfsg-13.1ubuntu1               amd64        computer vision Feature Detection and Descriptor Extraction library
+ii  libopencv-flann-dev:amd64            4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-flann406t64
+ii  libopencv-flann406t64:amd64          4.6.0+dfsg-13.1ubuntu1               amd64        computer vision Clustering and Search in Multi-Dimensional spaces library
+ii  libopencv-highgui-dev:amd64          4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-highgui406t64
+ii  libopencv-highgui406t64:amd64        4.6.0+dfsg-13.1ubuntu1               amd64        computer vision High-level GUI and Media I/O library
+ii  libopencv-imgcodecs-dev:amd64        4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-imgcodecs406t64
+ii  libopencv-imgcodecs406t64:amd64      4.6.0+dfsg-13.1ubuntu1               amd64        computer vision Image Codecs library
+ii  libopencv-imgproc-dev:amd64          4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-imgproc406t64
+ii  libopencv-imgproc406t64:amd64        4.6.0+dfsg-13.1ubuntu1               amd64        computer vision Image Processing library
+ii  libopencv-ml-dev:amd64               4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-ml406t64
+ii  libopencv-ml406t64:amd64             4.6.0+dfsg-13.1ubuntu1               amd64        computer vision Machine Learning library
+ii  libopencv-objdetect-dev:amd64        4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-objdetect406t64
+ii  libopencv-objdetect406t64:amd64      4.6.0+dfsg-13.1ubuntu1               amd64        computer vision Object Detection library
+ii  libopencv-photo-dev:amd64            4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-photo406t64
+ii  libopencv-photo406t64:amd64          4.6.0+dfsg-13.1ubuntu1               amd64        computer vision computational photography library
+ii  libopencv-shape-dev:amd64            4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-shape406t64
+ii  libopencv-shape406t64:amd64          4.6.0+dfsg-13.1ubuntu1               amd64        computer vision shape descriptors and matchers library
+ii  libopencv-stitching-dev:amd64        4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-stitching406t64
+ii  libopencv-stitching406t64:amd64      4.6.0+dfsg-13.1ubuntu1               amd64        computer vision image stitching library
+ii  libopencv-superres-dev:amd64         4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-superres406t64
+ii  libopencv-superres406t64:amd64       4.6.0+dfsg-13.1ubuntu1               amd64        computer vision Super Resolution library
+ii  libopencv-video-dev:amd64            4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-video406t64
+ii  libopencv-video406t64:amd64          4.6.0+dfsg-13.1ubuntu1               amd64        computer vision Video analysis library
+ii  libopencv-videoio-dev:amd64          4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-videoio406t64
+ii  libopencv-videoio406t64:amd64        4.6.0+dfsg-13.1ubuntu1               amd64        computer vision Video I/O library
+ii  libopencv-videostab-dev:amd64        4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-videostab406t64
+ii  libopencv-videostab406t64:amd64      4.6.0+dfsg-13.1ubuntu1               amd64        computer vision video stabilization library
+ii  libopencv-viz-dev:amd64              4.6.0+dfsg-13.1ubuntu1               amd64        development files for libopencv-viz406t64
+ii  libopencv-viz406t64:amd64            4.6.0+dfsg-13.1ubuntu1               amd64        computer vision 3D data visualization library

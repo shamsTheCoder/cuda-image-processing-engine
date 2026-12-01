@@ -1,0 +1,38 @@
+=== Configure CUDA build ===
+-- OpenCV version: 4.6.0
+-- OpenCV modules: opencv_core;opencv_imgcodecs
+-- CUDA backend: ENABLED (architectures: 75)
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /content/cuda-image-processing-engine/build
+=== Compile (-j2) ===
+[  5%] Built target gtest
+[  8%] Building CXX object CMakeFiles/imgproc_engine.dir/src/common/processor.cpp.o
+[ 14%] Built target gtest_main
+[ 20%] Built target gmock
+[ 25%] Built target gmock_main
+[ 28%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/brightness_contrast.cpp.o
+[ 31%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/gaussian_blur.cpp.o
+[ 34%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/grayscale.cpp.o
+[ 37%] Building CXX object CMakeFiles/imgproc_engine.dir/src/cpu/sharpen.cpp.o
+[ 40%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/cuda_ops.cu.o
+[ 42%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/sharpen.cu.o
+[ 45%] Linking CXX static library libimgproc_engine.a
+[ 65%] Built target imgproc_engine
+[ 68%] Building CXX object CMakeFiles/imgproc_cli.dir/app/main.cpp.o
+[ 71%] Building CXX object CMakeFiles/benchmark_runner.dir/app/benchmark_main.cpp.o
+[ 74%] Linking CXX executable app/imgproc_cli
+[ 77%] Linking CXX executable app/benchmark_runner
+[ 77%] Built target imgproc_cli
+[ 80%] Building CXX object tests/CMakeFiles/test_foundation.dir/test_foundation.cpp.o
+[ 80%] Built target benchmark_runner
+[ 82%] Building CXX object tests/CMakeFiles/test_cpu_ops.dir/test_cpu_ops.cpp.o
+[ 85%] Linking CXX executable test_foundation
+[ 88%] Linking CXX executable test_cpu_ops
+[ 88%] Built target test_foundation
+[ 91%] Building CXX object tests/CMakeFiles/test_cuda_parity.dir/test_cuda_parity.cpp.o
+[ 91%] Built target test_cpu_ops
+[ 94%] Linking CXX executable test_benchmark
+[ 97%] Built target test_benchmark
+[100%] Linking CXX executable test_cuda_parity
+[100%] Built target test_cuda_parity

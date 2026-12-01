@@ -1,0 +1,27 @@
+Note: CUDA backends unavailable here; running CPU only.
+
+[matmul | cpu | 64x64 * 64x64] (warmup=2, iters=5)
+  End-to-End (ms): min=0.4356, max=0.4362, avg=0.4357, median=0.4356, stddev=0.0003
+  CPU Execution (ms): median=0.4356, avg=0.4357
+
+[matmul | cpu | 128x128 * 128x128] (warmup=2, iters=5)
+  End-to-End (ms): min=2.8583, max=3.0743, avg=2.9593, median=2.9437, stddev=0.0834
+  CPU Execution (ms): median=2.9437, avg=2.9593
+
+[matmul | cpu | 256x256 * 256x256] (warmup=2, iters=5)
+  End-to-End (ms): min=22.1764, max=22.3690, avg=22.2739, median=22.2711, stddev=0.0697
+  CPU Execution (ms): median=22.2711, avg=22.2739
+
+[matmul | cpu | 512x512 * 512x512] (warmup=2, iters=5)
+  End-to-End (ms): min=175.2721, max=202.5481, avg=181.4105, median=175.8637, stddev=11.8588
+  CPU Execution (ms): median=175.8637, avg=181.4105
+
+[matmul | cpu | 128x256 * 256x64] (warmup=2, iters=5)
+  End-to-End (ms): min=2.9804, max=3.2792, avg=3.0539, median=3.0012, stddev=0.1264
+  CPU Execution (ms): median=3.0012, avg=3.0539
+
+[matmul | cpu | 256x128 * 128x512] (warmup=2, iters=5)
+  End-to-End (ms): min=22.5803, max=23.1911, avg=22.8485, median=22.7517, stddev=0.2622
+  CPU Execution (ms): median=22.7517, avg=22.8485
+
+Exported 6 matrix benchmark row(s) to results/phase11_2/matmul_benchmarks_m1_cpu.csv

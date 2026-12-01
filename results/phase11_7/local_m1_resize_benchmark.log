@@ -1,0 +1,51 @@
+Note: CUDA backends unavailable here; running CPU only.
+
+[resize | cpu | nearest | 640x480x3 -> 1920x1080x3] (warmup=2, iters=5)
+  End-to-End (ms): min=76.8295, max=77.6200, avg=77.3805, median=77.4314, stddev=0.3224
+  CPU Execution (ms): median=77.4314, avg=77.3805
+
+[resize | cpu | nearest | 1280x720x3 -> 3840x2160x3] (warmup=2, iters=5)
+  End-to-End (ms): min=308.7900, max=310.1665, avg=309.4023, median=309.3960, stddev=0.5424
+  CPU Execution (ms): median=309.3960, avg=309.4023
+
+[resize | cpu | nearest | 1920x1080x3 -> 640x480x3] (warmup=2, iters=5)
+  End-to-End (ms): min=11.4143, max=11.6825, avg=11.5229, median=11.5015, stddev=0.0984
+  CPU Execution (ms): median=11.5015, avg=11.5229
+
+[resize | cpu | nearest | 3840x2160x3 -> 1280x720x3] (warmup=2, iters=5)
+  End-to-End (ms): min=34.5545, max=35.2054, avg=34.7435, median=34.6300, stddev=0.2648
+  CPU Execution (ms): median=34.6300, avg=34.7435
+
+[resize | cpu | bilinear | 640x480x3 -> 1920x1080x3] (warmup=2, iters=5)
+  End-to-End (ms): min=177.5710, max=179.0499, avg=178.2543, median=178.1358, stddev=0.5406
+  CPU Execution (ms): median=178.1358, avg=178.2543
+
+[resize | cpu | bilinear | 1280x720x3 -> 3840x2160x3] (warmup=2, iters=5)
+  End-to-End (ms): min=713.9953, max=728.3817, avg=718.1662, median=716.4796, stddev=5.8528
+  CPU Execution (ms): median=716.4796, avg=718.1662
+
+[resize | cpu | bilinear | 1920x1080x3 -> 640x480x3] (warmup=2, iters=5)
+  End-to-End (ms): min=26.3778, max=27.0085, avg=26.5686, median=26.4800, stddev=0.2522
+  CPU Execution (ms): median=26.4800, avg=26.5686
+
+[resize | cpu | bilinear | 3840x2160x3 -> 1280x720x3] (warmup=2, iters=5)
+  End-to-End (ms): min=80.0146, max=116.4124, avg=87.9926, median=81.2105, stddev=15.9145
+  CPU Execution (ms): median=81.2105, avg=87.9926
+
+[resize | cpu | bicubic | 640x480x3 -> 1920x1080x3] (warmup=2, iters=5)
+  End-to-End (ms): min=471.0610, max=472.8894, avg=472.0395, median=471.9200, stddev=0.7171
+  CPU Execution (ms): median=471.9200, avg=472.0395
+
+[resize | cpu | bicubic | 1280x720x3 -> 3840x2160x3] (warmup=2, iters=5)
+  End-to-End (ms): min=1885.5292, max=1904.8018, avg=1893.4070, median=1892.7423, stddev=7.0957
+  CPU Execution (ms): median=1892.7423, avg=1893.4070
+
+[resize | cpu | bicubic | 1920x1080x3 -> 640x480x3] (warmup=2, iters=5)
+  End-to-End (ms): min=70.1580, max=70.9585, avg=70.6065, median=70.6753, stddev=0.3370
+  CPU Execution (ms): median=70.6753, avg=70.6065
+
+[resize | cpu | bicubic | 3840x2160x3 -> 1280x720x3] (warmup=2, iters=5)
+  End-to-End (ms): min=210.8782, max=213.4756, avg=211.8227, median=211.7820, stddev=1.0064
+  CPU Execution (ms): median=211.7820, avg=211.8227
+
+Exported 12 resize benchmark row(s) to results/phase11_7/resize_benchmarks_m1_cpu.csv

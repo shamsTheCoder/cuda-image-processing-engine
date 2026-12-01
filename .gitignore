@@ -1,0 +1,43 @@
+# Build artifacts
+build/
+build-*/
+cmake-build-*/
+out/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+._*
+*.swp
+*.swo
+
+# Local environment & credentials
+.env
+.env.*
+!.env.example
+kaggle.json
+.kaggle/
+
+# Compiled binaries, objects & profiler traces
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.ncu-rep
+*.nsys-rep
+*.qdrep
+*.sqlite
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated benchmark / scratch outputs
+*.tmp
+benchmarks/results/*.png

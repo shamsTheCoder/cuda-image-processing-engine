@@ -1,0 +1,306 @@
+Test project <local-M1-workspace>/build
+        Start   1: ImageBufferTest.CreatesValidBufferAndComputesSizes
+  1/120 Test   #1: ImageBufferTest.CreatesValidBufferAndComputesSizes ....................................................   Passed    0.12 sec
+        Start   2: ImageBufferTest.RejectsInvalidDimensionsAndChannels
+  2/120 Test   #2: ImageBufferTest.RejectsInvalidDimensionsAndChannels ...................................................   Passed    0.03 sec
+        Start   3: ImageBufferTest.DetectsDataSizeMismatch
+  3/120 Test   #3: ImageBufferTest.DetectsDataSizeMismatch ...............................................................   Passed    0.03 sec
+        Start   4: ImageIoTest.ConvertsNonContinuousOpenCvRoiCorrectly
+  4/120 Test   #4: ImageIoTest.ConvertsNonContinuousOpenCvRoiCorrectly ...................................................   Passed    0.04 sec
+        Start   5: ImageIoTest.RejectsUnsupportedMatDepth
+  5/120 Test   #5: ImageIoTest.RejectsUnsupportedMatDepth ................................................................   Passed    0.03 sec
+        Start   6: ImageIoTest.SavesAndLoadsPngRoundTrip
+  6/120 Test   #6: ImageIoTest.SavesAndLoadsPngRoundTrip .................................................................   Passed    0.04 sec
+        Start   7: BackendDetectionTest.CpuIsAlwaysAvailableAndCudaMatchesBuildConfig
+  7/120 Test   #7: BackendDetectionTest.CpuIsAlwaysAvailableAndCudaMatchesBuildConfig ....................................   Passed    0.03 sec
+        Start   8: ProcessorDispatchTest.ValidatesInputsAndHandlesUnimplementedOpsCleanly
+  8/120 Test   #8: ProcessorDispatchTest.ValidatesInputsAndHandlesUnimplementedOpsCleanly ................................   Passed    0.03 sec
+        Start   9: EnumParsingTest.ParsesValidStringsAndRejectsUnknown
+  9/120 Test   #9: EnumParsingTest.ParsesValidStringsAndRejectsUnknown ...................................................   Passed    0.03 sec
+        Start  10: CpuGrayscaleTest.ConvertsPurePrimaryColorsWithBt601BgrOrder
+ 10/120 Test  #10: CpuGrayscaleTest.ConvertsPurePrimaryColorsWithBt601BgrOrder ...........................................   Passed    0.04 sec
+        Start  11: CpuGrayscaleTest.HandlesSinglePixelImage
+ 11/120 Test  #11: CpuGrayscaleTest.HandlesSinglePixelImage ..............................................................   Passed    0.04 sec
+        Start  12: CpuGrayscaleTest.HandlesOddDimensionsWithVaryingPixels
+ 12/120 Test  #12: CpuGrayscaleTest.HandlesOddDimensionsWithVaryingPixels ................................................   Passed    0.03 sec
+        Start  13: CpuGrayscaleTest.PassesThroughSingleChannelImageUnchanged
+ 13/120 Test  #13: CpuGrayscaleTest.PassesThroughSingleChannelImageUnchanged .............................................   Passed    0.03 sec
+        Start  14: CpuGrayscaleTest.PreservesAlphaChannelOnFourChannelInput
+ 14/120 Test  #14: CpuGrayscaleTest.PreservesAlphaChannelOnFourChannelInput ..............................................   Passed    0.04 sec
+        Start  15: CpuGrayscaleTest.RejectsInvalidInputsCleanly
+ 15/120 Test  #15: CpuGrayscaleTest.RejectsInvalidInputsCleanly ..........................................................   Passed    0.03 sec
+        Start  16: CpuBrightnessContrastTest.IdentityWithZeroBrightnessAndNeutralContrast
+ 16/120 Test  #16: CpuBrightnessContrastTest.IdentityWithZeroBrightnessAndNeutralContrast ................................   Passed    0.04 sec
+        Start  17: CpuBrightnessContrastTest.AppliesPositiveAndNegativeBrightnessAndClamps
+ 17/120 Test  #17: CpuBrightnessContrastTest.AppliesPositiveAndNegativeBrightnessAndClamps ...............................   Passed    0.04 sec
+        Start  18: CpuBrightnessContrastTest.AppliesIncreasedAndReducedContrast
+ 18/120 Test  #18: CpuBrightnessContrastTest.AppliesIncreasedAndReducedContrast ..........................................   Passed    0.03 sec
+        Start  19: CpuBrightnessContrastTest.PreservesAlphaAndHandlesSingleAndOddImages
+ 19/120 Test  #19: CpuBrightnessContrastTest.PreservesAlphaAndHandlesSingleAndOddImages ..................................   Passed    0.03 sec
+        Start  20: CpuBrightnessContrastTest.RejectsInvalidInputsAndParameters
+ 20/120 Test  #20: CpuBrightnessContrastTest.RejectsInvalidInputsAndParameters ...........................................   Passed    0.04 sec
+        Start  21: CpuGaussianBlurTest.GeneratesNormalizedWeightsForSupportedKernelSizes
+ 21/120 Test  #21: CpuGaussianBlurTest.GeneratesNormalizedWeightsForSupportedKernelSizes .................................   Passed    0.03 sec
+        Start  22: CpuGaussianBlurTest.BlursImpulseWithThreeFiveAndSevenKernelsAndSigmaVariations
+ 22/120 Test  #22: CpuGaussianBlurTest.BlursImpulseWithThreeFiveAndSevenKernelsAndSigmaVariations ........................   Passed    0.03 sec
+        Start  23: CpuGaussianBlurTest.HandlesSinglePixelSmallerThanKernelOddDimsAndBoundaries
+ 23/120 Test  #23: CpuGaussianBlurTest.HandlesSinglePixelSmallerThanKernelOddDimsAndBoundaries ...........................   Passed    0.03 sec
+        Start  24: CpuGaussianBlurTest.SupportsBgrAndPreservesAlphaOnBgra
+ 24/120 Test  #24: CpuGaussianBlurTest.SupportsBgrAndPreservesAlphaOnBgra ................................................   Passed    0.03 sec
+        Start  25: CpuGaussianBlurTest.RejectsInvalidKernelSizesSigmaAndInputs
+ 25/120 Test  #25: CpuGaussianBlurTest.RejectsInvalidKernelSizesSigmaAndInputs ...........................................   Passed    0.03 sec
+        Start  26: CpuSharpenTest.ZeroAmountLeavesImageUnchangedAndPreservesInputImmutability
+ 26/120 Test  #26: CpuSharpenTest.ZeroAmountLeavesImageUnchangedAndPreservesInputImmutability ............................   Passed    0.03 sec
+        Start  27: CpuSharpenTest.ConstantSinglePixelAndOddDimensionsStayConsistent
+ 27/120 Test  #27: CpuSharpenTest.ConstantSinglePixelAndOddDimensionsStayConsistent ......................................   Passed    0.03 sec
+        Start  28: CpuSharpenTest.DefaultAndStrongerAmountsAmplifyEdgesAndClamp
+ 28/120 Test  #28: CpuSharpenTest.DefaultAndStrongerAmountsAmplifyEdgesAndClamp ..........................................   Passed    0.04 sec
+        Start  29: CpuSharpenTest.PreservesAlphaOnFourChannelBgraAndRejectsInvalidParams
+ 29/120 Test  #29: CpuSharpenTest.PreservesAlphaOnFourChannelBgraAndRejectsInvalidParams .................................   Passed    0.03 sec
+        Start  30: CpuSobelTest.ConstantAndSinglePixelImagesProduceZeros
+ 30/120 Test  #30: CpuSobelTest.ConstantAndSinglePixelImagesProduceZeros .................................................   Passed    0.03 sec
+        Start  31: CpuSobelTest.DetectsVerticalHorizontalAndDiagonalEdgesWithClamping
+ 31/120 Test  #31: CpuSobelTest.DetectsVerticalHorizontalAndDiagonalEdgesWithClamping ....................................   Passed    0.03 sec
+        Start  32: CpuSobelTest.SupportsBgrBgraDegenerateStripsAndPreservesInput
+ 32/120 Test  #32: CpuSobelTest.SupportsBgrBgraDegenerateStripsAndPreservesInput .........................................   Passed    0.03 sec
+        Start  33: CpuPipelineTest.GrayscaleBrightnessContrastMatchesSequentialAndPreservesQuantization
+ 33/120 Test  #33: CpuPipelineTest.GrayscaleBrightnessContrastMatchesSequentialAndPreservesQuantization ..................   Passed    0.03 sec
+        Start  34: CudaGrayscaleParityTest.PrimaryColorsMatchCpu
+ 34/120 Test  #34: CudaGrayscaleParityTest.PrimaryColorsMatchCpu .........................................................***Skipped   0.04 sec
+        Start  35: CudaGrayscaleParityTest.SinglePixel1x1MatchesCpu
+ 35/120 Test  #35: CudaGrayscaleParityTest.SinglePixel1x1MatchesCpu ......................................................***Skipped   0.03 sec
+        Start  36: CudaGrayscaleParityTest.OddDimensionsMatchCpu
+ 36/120 Test  #36: CudaGrayscaleParityTest.OddDimensionsMatchCpu .........................................................***Skipped   0.03 sec
+        Start  37: CudaGrayscaleParityTest.LargerImageMatchesCpu
+ 37/120 Test  #37: CudaGrayscaleParityTest.LargerImageMatchesCpu .........................................................***Skipped   0.09 sec
+        Start  38: CudaGrayscaleParityTest.TimingMetricsArePopulated
+ 38/120 Test  #38: CudaGrayscaleParityTest.TimingMetricsArePopulated .....................................................***Skipped   0.04 sec
+        Start  39: CudaGrayscaleParityTest.RejectsUnsupportedChannelsAndInvalidInputCleanly
+ 39/120 Test  #39: CudaGrayscaleParityTest.RejectsUnsupportedChannelsAndInvalidInputCleanly ..............................***Skipped   0.03 sec
+        Start  40: CudaBrightnessContrastParityTest.IdentityAndExtremeClampingMatchCpu
+ 40/120 Test  #40: CudaBrightnessContrastParityTest.IdentityAndExtremeClampingMatchCpu ...................................***Skipped   0.03 sec
+        Start  41: CudaBrightnessContrastParityTest.SinglePixel1x1MatchesCpu
+ 41/120 Test  #41: CudaBrightnessContrastParityTest.SinglePixel1x1MatchesCpu .............................................***Skipped   0.03 sec
+        Start  42: CudaBrightnessContrastParityTest.OddDimensionsAndMultiChannelMatchCpu
+ 42/120 Test  #42: CudaBrightnessContrastParityTest.OddDimensionsAndMultiChannelMatchCpu .................................***Skipped   0.04 sec
+        Start  43: CudaBrightnessContrastParityTest.FullHdMatchesCpuAndPopulatesTimings
+ 43/120 Test  #43: CudaBrightnessContrastParityTest.FullHdMatchesCpuAndPopulatesTimings ..................................***Skipped   0.03 sec
+        Start  44: CudaBrightnessContrastParityTest.RejectsInvalidParamsAndInputsCleanly
+ 44/120 Test  #44: CudaBrightnessContrastParityTest.RejectsInvalidParamsAndInputsCleanly .................................***Skipped   0.03 sec
+        Start  45: CudaGaussianBlurParityTest.ThreeFiveAndSevenKernelsMatchCpu
+ 45/120 Test  #45: CudaGaussianBlurParityTest.ThreeFiveAndSevenKernelsMatchCpu ...........................................***Skipped   0.03 sec
+        Start  46: CudaGaussianBlurParityTest.SinglePixelSmallerThanKernelAndMultiChannelMatchCpu
+ 46/120 Test  #46: CudaGaussianBlurParityTest.SinglePixelSmallerThanKernelAndMultiChannelMatchCpu ........................***Skipped   0.03 sec
+        Start  47: CudaGaussianBlurParityTest.FullHdMatchesCpuAndPopulatesTimings
+ 47/120 Test  #47: CudaGaussianBlurParityTest.FullHdMatchesCpuAndPopulatesTimings ........................................***Skipped   0.03 sec
+        Start  48: CudaGaussianBlurParityTest.RejectsInvalidParamsCleanly
+ 48/120 Test  #48: CudaGaussianBlurParityTest.RejectsInvalidParamsCleanly ................................................***Skipped   0.03 sec
+        Start  49: CudaSharpenParityTest.ZeroDefaultAndStrongerAmountsMatchCpu
+ 49/120 Test  #49: CudaSharpenParityTest.ZeroDefaultAndStrongerAmountsMatchCpu ...........................................***Skipped   0.03 sec
+        Start  50: CudaSharpenParityTest.ConstantSinglePixelOddAndMultiChannelMatchCpu
+ 50/120 Test  #50: CudaSharpenParityTest.ConstantSinglePixelOddAndMultiChannelMatchCpu ...................................***Skipped   0.03 sec
+        Start  51: CudaSharpenParityTest.FullHdMatchesCpuAndPopulatesTimings
+ 51/120 Test  #51: CudaSharpenParityTest.FullHdMatchesCpuAndPopulatesTimings .............................................***Skipped   0.03 sec
+        Start  52: CudaSharpenParityTest.RejectsInvalidParamsCleanly
+ 52/120 Test  #52: CudaSharpenParityTest.RejectsInvalidParamsCleanly .....................................................***Skipped   0.03 sec
+        Start  53: CudaSobelParityTest.GrayscaleBgrAndBgraMatchCpu
+ 53/120 Test  #53: CudaSobelParityTest.GrayscaleBgrAndBgraMatchCpu .......................................................***Skipped   0.03 sec
+        Start  54: CudaSobelParityTest.ConstantSinglePixelAndDegenerateDimensionsMatchCpu
+ 54/120 Test  #54: CudaSobelParityTest.ConstantSinglePixelAndDegenerateDimensionsMatchCpu ................................***Skipped   0.03 sec
+        Start  55: CudaSobelParityTest.FullHdMatchesCpuAndPopulatesTimings
+ 55/120 Test  #55: CudaSobelParityTest.FullHdMatchesCpuAndPopulatesTimings ...............................................***Skipped   0.03 sec
+        Start  56: CudaSobelParityTest.RejectsInvalidInputsCleanly
+ 56/120 Test  #56: CudaSobelParityTest.RejectsInvalidInputsCleanly .......................................................***Skipped   0.03 sec
+        Start  57: CudaOptMemoryTest.ReusesBuffersAcrossRepeatedGrowAndShrinkCallsWithExactParity
+ 57/120 Test  #57: CudaOptMemoryTest.ReusesBuffersAcrossRepeatedGrowAndShrinkCallsWithExactParity ........................***Skipped   0.04 sec
+        Start  58: CudaOptMemoryTest.AlternatesAllOperationsAndMatchesFullHdBaseline
+ 58/120 Test  #58: CudaOptMemoryTest.AlternatesAllOperationsAndMatchesFullHdBaseline .....................................***Skipped   0.03 sec
+        Start  59: CudaOptMemoryTest.RespectsBoundedPinnedLimitAndPageableFallbackAndSupportsIndependentThreadContexts
+ 59/120 Test  #59: CudaOptMemoryTest.RespectsBoundedPinnedLimitAndPageableFallbackAndSupportsIndependentThreadContexts ...***Skipped   0.03 sec
+        Start  60: CudaSeparableGaussianTest.MatchesCpuBaselineAndOptAcrossKernelSizesAndSigmas
+ 60/120 Test  #60: CudaSeparableGaussianTest.MatchesCpuBaselineAndOptAcrossKernelSizesAndSigmas ..........................***Skipped   0.03 sec
+        Start  61: CudaSeparableGaussianTest.HandlesAllChannelsSmallOddBoundaryAndConstantImages
+ 61/120 Test  #61: CudaSeparableGaussianTest.HandlesAllChannelsSmallOddBoundaryAndConstantImages .........................***Skipped   0.03 sec
+        Start  62: CudaSeparableGaussianTest.ReusesIntermediateBufferOnRepeatedAndVariedSizesAndMatchesFullHd
+ 62/120 Test  #62: CudaSeparableGaussianTest.ReusesIntermediateBufferOnRepeatedAndVariedSizesAndMatchesFullHd ............***Skipped   0.03 sec
+        Start  63: CudaSharedGaussianTest.MatchesAllBackendsAcrossKernelsSigmasAndTileConfigs
+ 63/120 Test  #63: CudaSharedGaussianTest.MatchesAllBackendsAcrossKernelsSigmasAndTileConfigs ............................***Skipped   0.03 sec
+        Start  64: CudaSharedGaussianTest.HandlesAllChannelsTinyOddPartialTilesConstantAndBorderImages
+ 64/120 Test  #64: CudaSharedGaussianTest.HandlesAllChannelsTinyOddPartialTilesConstantAndBorderImages ...................***Skipped   0.03 sec
+        Start  65: CudaSharedGaussianTest.ReusesIntermediateBufferAndMatchesFullHdAcrossTiles
+ 65/120 Test  #65: CudaSharedGaussianTest.ReusesIntermediateBufferAndMatchesFullHdAcrossTiles ............................***Skipped   0.03 sec
+        Start  66: CudaSobelSharedTest.MatchesCpuBaselineAndOptAcrossChannelsOddTinyAndPartialTiles
+ 66/120 Test  #66: CudaSobelSharedTest.MatchesCpuBaselineAndOptAcrossChannelsOddTinyAndPartialTiles ......................***Skipped   0.03 sec
+        Start  67: CudaSobelSharedTest.HandlesEdgesBoundariesConstantAndContrastPatternsAcrossTiles
+ 67/120 Test  #67: CudaSobelSharedTest.HandlesEdgesBoundariesConstantAndContrastPatternsAcrossTiles ......................***Skipped   0.03 sec
+        Start  68: CudaSobelSharedTest.ReusesBuffersAndMatchesFullHdAcrossTiles
+ 68/120 Test  #68: CudaSobelSharedTest.ReusesBuffersAndMatchesFullHdAcrossTiles ..........................................***Skipped   0.03 sec
+        Start  69: CudaSharpOptTest.MatchesCpuBaselineAndOptAcrossKernelsSigmasAmountsAndTiles
+ 69/120 Test  #69: CudaSharpOptTest.MatchesCpuBaselineAndOptAcrossKernelsSigmasAmountsAndTiles ...........................***Skipped   0.03 sec
+        Start  70: CudaSharpOptTest.HandlesAllChannelsTinyOddPartialTilesConstantAndBorderImages
+ 70/120 Test  #70: CudaSharpOptTest.HandlesAllChannelsTinyOddPartialTilesConstantAndBorderImages .........................***Skipped   0.03 sec
+        Start  71: CudaSharpOptTest.ReusesBuffersAndMatchesFullHdAcrossTiles
+ 71/120 Test  #71: CudaSharpOptTest.ReusesBuffersAndMatchesFullHdAcrossTiles .............................................***Skipped   0.03 sec
+        Start  72: CudaPipelineTest.MatchesSequentialCpuAndCudaAcrossConfigsAndDimensions
+ 72/120 Test  #72: CudaPipelineTest.MatchesSequentialCpuAndCudaAcrossConfigsAndDimensions ................................***Skipped   0.03 sec
+        Start  73: CudaPipelineTest.SupportsBgraAndGrayscalePreservingAlphaAndEdgeDims
+ 73/120 Test  #73: CudaPipelineTest.SupportsBgraAndGrayscalePreservingAlphaAndEdgeDims ...................................***Skipped   0.04 sec
+        Start  74: CudaPipelineTest.ReusesBuffersWithoutIntermediateAllocAndHandlesResetAndErrors
+ 74/120 Test  #74: CudaPipelineTest.ReusesBuffersWithoutIntermediateAllocAndHandlesResetAndErrors ........................***Skipped   0.03 sec
+        Start  75: BenchmarkStatsTest.ComputesStatsForOddSampleCount
+ 75/120 Test  #75: BenchmarkStatsTest.ComputesStatsForOddSampleCount .....................................................   Passed    0.04 sec
+        Start  76: BenchmarkStatsTest.ComputesMedianCorrectlyForEvenSampleCount
+ 76/120 Test  #76: BenchmarkStatsTest.ComputesMedianCorrectlyForEvenSampleCount ..........................................   Passed    0.03 sec
+        Start  77: BenchmarkStatsTest.HandlesSingleSampleWithoutDivisionByZero
+ 77/120 Test  #77: BenchmarkStatsTest.HandlesSingleSampleWithoutDivisionByZero ...........................................   Passed    0.04 sec
+        Start  78: BenchmarkStatsTest.RejectsEmptySampleVector
+ 78/120 Test  #78: BenchmarkStatsTest.RejectsEmptySampleVector ...........................................................   Passed    0.03 sec
+        Start  79: BenchmarkExecutionTest.ExcludesWarmupIterationsAndCountsMeasuredIterations
+ 79/120 Test  #79: BenchmarkExecutionTest.ExcludesWarmupIterationsAndCountsMeasuredIterations ............................   Passed    0.07 sec
+        Start  80: BenchmarkExecutionTest.RejectsInvalidBenchmarkConfigs
+ 80/120 Test  #80: BenchmarkExecutionTest.RejectsInvalidBenchmarkConfigs .................................................   Passed    0.03 sec
+        Start  81: BenchmarkCsvTest.FormatsHeaderRowAndWritesValidCsvFile
+ 81/120 Test  #81: BenchmarkCsvTest.FormatsHeaderRowAndWritesValidCsvFile ................................................   Passed    0.03 sec
+        Start  82: BenchmarkIntegrationTest.RunsCpuGrayscaleBenchmarkEndToEnd
+ 82/120 Test  #82: BenchmarkIntegrationTest.RunsCpuGrayscaleBenchmarkEndToEnd ............................................   Passed    0.03 sec
+        Start  83: BenchmarkIntegrationTest.RunsCudaBaselineBenchmarkWhenAvailable
+ 83/120 Test  #83: BenchmarkIntegrationTest.RunsCudaBaselineBenchmarkWhenAvailable .......................................***Skipped   0.03 sec
+        Start  84: BenchmarkIntegrationTest.RunsCudaOptimizedBenchmarkWhenAvailable
+ 84/120 Test  #84: BenchmarkIntegrationTest.RunsCudaOptimizedBenchmarkWhenAvailable ......................................***Skipped   0.03 sec
+        Start  85: BenchmarkIntegrationTest.RunsCudaSeparableBenchmarkWhenAvailable
+ 85/120 Test  #85: BenchmarkIntegrationTest.RunsCudaSeparableBenchmarkWhenAvailable ......................................***Skipped   0.04 sec
+        Start  86: BenchmarkIntegrationTest.RunsCudaSharedBenchmarkWhenAvailable
+ 86/120 Test  #86: BenchmarkIntegrationTest.RunsCudaSharedBenchmarkWhenAvailable .........................................***Skipped   0.04 sec
+        Start  87: BenchmarkIntegrationTest.RunsCudaSobelSharedBenchmarkWhenAvailable
+ 87/120 Test  #87: BenchmarkIntegrationTest.RunsCudaSobelSharedBenchmarkWhenAvailable ....................................***Skipped   0.04 sec
+        Start  88: BenchmarkIntegrationTest.RunsCudaSharpOptBenchmarkWhenAvailable
+ 88/120 Test  #88: BenchmarkIntegrationTest.RunsCudaSharpOptBenchmarkWhenAvailable .......................................***Skipped   0.03 sec
+        Start  89: BenchmarkIntegrationTest.RunsCpuPipelineBenchmark
+ 89/120 Test  #89: BenchmarkIntegrationTest.RunsCpuPipelineBenchmark .....................................................   Passed    0.04 sec
+        Start  90: BenchmarkIntegrationTest.RunsCudaPipelineBenchmarkWhenAvailable
+ 90/120 Test  #90: BenchmarkIntegrationTest.RunsCudaPipelineBenchmarkWhenAvailable .......................................***Skipped   0.03 sec
+        Start  91: CpuReductionTest.HandlesEmptySingleTwoAndZeroArrays
+ 91/120 Test  #91: CpuReductionTest.HandlesEmptySingleTwoAndZeroArrays ...................................................   Passed    0.04 sec
+        Start  92: CpuReductionTest.HandlesSmallOddUnalignedSignedAndRepeatedArrays
+ 92/120 Test  #92: CpuReductionTest.HandlesSmallOddUnalignedSignedAndRepeatedArrays ......................................   Passed    0.03 sec
+        Start  93: CpuReductionTest.RejectsInvalidInputsAndUnsupportedBackends
+ 93/120 Test  #93: CpuReductionTest.RejectsInvalidInputsAndUnsupportedBackends ...........................................   Passed    0.03 sec
+        Start  94: CpuReductionTest.LargeMixedPrecisionAndBenchmarkIntegration
+ 94/120 Test  #94: CpuReductionTest.LargeMixedPrecisionAndBenchmarkIntegration ...........................................   Passed    0.04 sec
+        Start  95: CudaReductionParityTest.EmptySingleTwoAndOddSizesMatchCpuWhenAvailable
+ 95/120 Test  #95: CudaReductionParityTest.EmptySingleTwoAndOddSizesMatchCpuWhenAvailable ................................***Skipped   0.04 sec
+        Start  96: CudaReductionParityTest.MultiStageLargeArraysAndPrecisionToleranceWhenAvailable
+ 96/120 Test  #96: CudaReductionParityTest.MultiStageLargeArraysAndPrecisionToleranceWhenAvailable .......................***Skipped   0.03 sec
+        Start  97: CudaReductionParityTest.ReusesExecutionContextAcrossVariedSizesAndRunsBenchmark
+ 97/120 Test  #97: CudaReductionParityTest.ReusesExecutionContextAcrossVariedSizesAndRunsBenchmark .......................***Skipped   0.03 sec
+        Start  98: CpuMatmulTest.Handles1x1And2x2ExactCases
+ 98/120 Test  #98: CpuMatmulTest.Handles1x1And2x2ExactCases ..............................................................   Passed    0.04 sec
+        Start  99: CpuMatmulTest.HandlesRectangularIdentityZeroNegativeAndFractionalMatrices
+ 99/120 Test  #99: CpuMatmulTest.HandlesRectangularIdentityZeroNegativeAndFractionalMatrices .............................   Passed    0.03 sec
+        Start 100: CpuMatmulTest.HandlesOddDimensionsAndValidatesErrorsAndEmptyInputs
+100/120 Test #100: CpuMatmulTest.HandlesOddDimensionsAndValidatesErrorsAndEmptyInputs ....................................   Passed    0.03 sec
+        Start 101: CpuMatmulTest.RunsMatrixBenchmarkAndExportsCsv
+101/120 Test #101: CpuMatmulTest.RunsMatrixBenchmarkAndExportsCsv ........................................................   Passed    0.03 sec
+        Start 102: CudaMatmulParityTest.MatchesCpuAcrossSquareRectangularOddZeroAndNegativeShapes
+102/120 Test #102: CudaMatmulParityTest.MatchesCpuAcrossSquareRectangularOddZeroAndNegativeShapes ........................***Skipped   0.03 sec
+        Start 103: CudaMatmulParityTest.ReusesExecutionContextAndRunsBenchmarkWhenAvailable
+103/120 Test #103: CudaMatmulParityTest.ReusesExecutionContextAndRunsBenchmarkWhenAvailable ..............................***Skipped   0.03 sec
+        Start 104: CpuScanTest.HandlesEmptyAndSingleAndTwoElementArrays
+104/120 Test #104: CpuScanTest.HandlesEmptyAndSingleAndTwoElementArrays ..................................................   Passed    0.04 sec
+        Start 105: CpuScanTest.MatchesKnownExamplesZerosPositiveNegativeAndMixedArrays
+105/120 Test #105: CpuScanTest.MatchesKnownExamplesZerosPositiveNegativeAndMixedArrays ...................................   Passed    0.03 sec
+        Start 106: CpuScanTest.HandlesOddBlockBoundaryAndMultiThousandLengths
+106/120 Test #106: CpuScanTest.HandlesOddBlockBoundaryAndMultiThousandLengths ............................................   Passed    0.04 sec
+        Start 107: CpuScanTest.DetectsOverflowWithoutSignedUbOrMutatingOutput
+107/120 Test #107: CpuScanTest.DetectsOverflowWithoutSignedUbOrMutatingOutput ............................................   Passed    0.03 sec
+        Start 108: CpuScanTest.SupportsInPlaceAliasingAndValidatesArguments
+108/120 Test #108: CpuScanTest.SupportsInPlaceAliasingAndValidatesArguments ..............................................   Passed    0.03 sec
+        Start 109: CpuScanTest.BenchmarkAndCsvExportWorkAndRejectInvalidInputs
+109/120 Test #109: CpuScanTest.BenchmarkAndCsvExportWorkAndRejectInvalidInputs ...........................................   Passed    0.03 sec
+        Start 110: CudaScanParityTest.MatchesCpuAcrossSmallBoundaryNonPowerOfTwoAndLargeSizes
+110/120 Test #110: CudaScanParityTest.MatchesCpuAcrossSmallBoundaryNonPowerOfTwoAndLargeSizes ............................***Skipped   0.03 sec
+        Start 111: CudaScanParityTest.HandlesLocalBlockOverflowGlobalOverflowAndContextReuse
+111/120 Test #111: CudaScanParityTest.HandlesLocalBlockOverflowGlobalOverflowAndContextReuse .............................***Skipped   0.03 sec
+        Start 112: CudaScanParityTest.SupportsAliasingUnalignedPointersAndBenchmarkModes
+112/120 Test #112: CudaScanParityTest.SupportsAliasingUnalignedPointersAndBenchmarkModes .................................***Skipped   0.04 sec
+        Start 113: CpuHistogramTest.HandlesEmptyAndSingleElementAndResetsOutputTo256Bins
+113/120 Test #113: CpuHistogramTest.HandlesEmptyAndSingleElementAndResetsOutputTo256Bins .................................   Passed    0.04 sec
+        Start 114: CpuHistogramTest.CoversAll256ValuesRepeatedConstantUniformAndSkewedDistributions
+114/120 Test #114: CpuHistogramTest.CoversAll256ValuesRepeatedConstantUniformAndSkewedDistributions ......................   Passed    0.03 sec
+        Start 115: CpuHistogramTest.HandlesPartialBlockAndLargeSizesMatchingReference
+115/120 Test #115: CpuHistogramTest.HandlesPartialBlockAndLargeSizesMatchingReference ....................................   Passed    0.06 sec
+        Start 116: CpuHistogramTest.SupportsByteAliasingAndRejectsInvalidInputsAndStubBackends
+116/120 Test #116: CpuHistogramTest.SupportsByteAliasingAndRejectsInvalidInputsAndStubBackends ...........................   Passed    0.04 sec
+        Start 117: CpuHistogramTest.DistributionParsingBenchmarkAndCsvWorkProperly
+117/120 Test #117: CpuHistogramTest.DistributionParsingBenchmarkAndCsvWorkProperly .......................................   Passed    0.03 sec
+        Start 118: CudaHistogramParityTest.MatchesCpuAcrossEdgeSizesAndAllDistributions
+118/120 Test #118: CudaHistogramParityTest.MatchesCpuAcrossEdgeSizesAndAllDistributions ..................................***Skipped   0.03 sec
+        Start 119: CudaHistogramParityTest.ReusesExecutionContextAcrossGrowShrinkConsecutiveAndResetCalls
+119/120 Test #119: CudaHistogramParityTest.ReusesExecutionContextAcrossGrowShrinkConsecutiveAndResetCalls ................***Skipped   0.03 sec
+        Start 120: CudaHistogramParityTest.RejectsInvalidInputWithoutMutatingOutputAndRunsBenchmarks
+120/120 Test #120: CudaHistogramParityTest.RejectsInvalidInputWithoutMutatingOutputAndRunsBenchmarks .....................***Skipped   0.03 sec
+
+100% tests passed out of 120
+
+Total Test time (real) =   4.39 sec
+
+The following tests did not run:
+	 34 - CudaGrayscaleParityTest.PrimaryColorsMatchCpu (Skipped)
+	 35 - CudaGrayscaleParityTest.SinglePixel1x1MatchesCpu (Skipped)
+	 36 - CudaGrayscaleParityTest.OddDimensionsMatchCpu (Skipped)
+	 37 - CudaGrayscaleParityTest.LargerImageMatchesCpu (Skipped)
+	 38 - CudaGrayscaleParityTest.TimingMetricsArePopulated (Skipped)
+	 39 - CudaGrayscaleParityTest.RejectsUnsupportedChannelsAndInvalidInputCleanly (Skipped)
+	 40 - CudaBrightnessContrastParityTest.IdentityAndExtremeClampingMatchCpu (Skipped)
+	 41 - CudaBrightnessContrastParityTest.SinglePixel1x1MatchesCpu (Skipped)
+	 42 - CudaBrightnessContrastParityTest.OddDimensionsAndMultiChannelMatchCpu (Skipped)
+	 43 - CudaBrightnessContrastParityTest.FullHdMatchesCpuAndPopulatesTimings (Skipped)
+	 44 - CudaBrightnessContrastParityTest.RejectsInvalidParamsAndInputsCleanly (Skipped)
+	 45 - CudaGaussianBlurParityTest.ThreeFiveAndSevenKernelsMatchCpu (Skipped)
+	 46 - CudaGaussianBlurParityTest.SinglePixelSmallerThanKernelAndMultiChannelMatchCpu (Skipped)
+	 47 - CudaGaussianBlurParityTest.FullHdMatchesCpuAndPopulatesTimings (Skipped)
+	 48 - CudaGaussianBlurParityTest.RejectsInvalidParamsCleanly (Skipped)
+	 49 - CudaSharpenParityTest.ZeroDefaultAndStrongerAmountsMatchCpu (Skipped)
+	 50 - CudaSharpenParityTest.ConstantSinglePixelOddAndMultiChannelMatchCpu (Skipped)
+	 51 - CudaSharpenParityTest.FullHdMatchesCpuAndPopulatesTimings (Skipped)
+	 52 - CudaSharpenParityTest.RejectsInvalidParamsCleanly (Skipped)
+	 53 - CudaSobelParityTest.GrayscaleBgrAndBgraMatchCpu (Skipped)
+	 54 - CudaSobelParityTest.ConstantSinglePixelAndDegenerateDimensionsMatchCpu (Skipped)
+	 55 - CudaSobelParityTest.FullHdMatchesCpuAndPopulatesTimings (Skipped)
+	 56 - CudaSobelParityTest.RejectsInvalidInputsCleanly (Skipped)
+	 57 - CudaOptMemoryTest.ReusesBuffersAcrossRepeatedGrowAndShrinkCallsWithExactParity (Skipped)
+	 58 - CudaOptMemoryTest.AlternatesAllOperationsAndMatchesFullHdBaseline (Skipped)
+	 59 - CudaOptMemoryTest.RespectsBoundedPinnedLimitAndPageableFallbackAndSupportsIndependentThreadContexts (Skipped)
+	 60 - CudaSeparableGaussianTest.MatchesCpuBaselineAndOptAcrossKernelSizesAndSigmas (Skipped)
+	 61 - CudaSeparableGaussianTest.HandlesAllChannelsSmallOddBoundaryAndConstantImages (Skipped)
+	 62 - CudaSeparableGaussianTest.ReusesIntermediateBufferOnRepeatedAndVariedSizesAndMatchesFullHd (Skipped)
+	 63 - CudaSharedGaussianTest.MatchesAllBackendsAcrossKernelsSigmasAndTileConfigs (Skipped)
+	 64 - CudaSharedGaussianTest.HandlesAllChannelsTinyOddPartialTilesConstantAndBorderImages (Skipped)
+	 65 - CudaSharedGaussianTest.ReusesIntermediateBufferAndMatchesFullHdAcrossTiles (Skipped)
+	 66 - CudaSobelSharedTest.MatchesCpuBaselineAndOptAcrossChannelsOddTinyAndPartialTiles (Skipped)
+	 67 - CudaSobelSharedTest.HandlesEdgesBoundariesConstantAndContrastPatternsAcrossTiles (Skipped)
+	 68 - CudaSobelSharedTest.ReusesBuffersAndMatchesFullHdAcrossTiles (Skipped)
+	 69 - CudaSharpOptTest.MatchesCpuBaselineAndOptAcrossKernelsSigmasAmountsAndTiles (Skipped)
+	 70 - CudaSharpOptTest.HandlesAllChannelsTinyOddPartialTilesConstantAndBorderImages (Skipped)
+	 71 - CudaSharpOptTest.ReusesBuffersAndMatchesFullHdAcrossTiles (Skipped)
+	 72 - CudaPipelineTest.MatchesSequentialCpuAndCudaAcrossConfigsAndDimensions (Skipped)
+	 73 - CudaPipelineTest.SupportsBgraAndGrayscalePreservingAlphaAndEdgeDims (Skipped)
+	 74 - CudaPipelineTest.ReusesBuffersWithoutIntermediateAllocAndHandlesResetAndErrors (Skipped)
+	 83 - BenchmarkIntegrationTest.RunsCudaBaselineBenchmarkWhenAvailable (Skipped)
+	 84 - BenchmarkIntegrationTest.RunsCudaOptimizedBenchmarkWhenAvailable (Skipped)
+	 85 - BenchmarkIntegrationTest.RunsCudaSeparableBenchmarkWhenAvailable (Skipped)
+	 86 - BenchmarkIntegrationTest.RunsCudaSharedBenchmarkWhenAvailable (Skipped)
+	 87 - BenchmarkIntegrationTest.RunsCudaSobelSharedBenchmarkWhenAvailable (Skipped)
+	 88 - BenchmarkIntegrationTest.RunsCudaSharpOptBenchmarkWhenAvailable (Skipped)
+	 90 - BenchmarkIntegrationTest.RunsCudaPipelineBenchmarkWhenAvailable (Skipped)
+	 95 - CudaReductionParityTest.EmptySingleTwoAndOddSizesMatchCpuWhenAvailable (Skipped)
+	 96 - CudaReductionParityTest.MultiStageLargeArraysAndPrecisionToleranceWhenAvailable (Skipped)
+	 97 - CudaReductionParityTest.ReusesExecutionContextAcrossVariedSizesAndRunsBenchmark (Skipped)
+	102 - CudaMatmulParityTest.MatchesCpuAcrossSquareRectangularOddZeroAndNegativeShapes (Skipped)
+	103 - CudaMatmulParityTest.ReusesExecutionContextAndRunsBenchmarkWhenAvailable (Skipped)
+	110 - CudaScanParityTest.MatchesCpuAcrossSmallBoundaryNonPowerOfTwoAndLargeSizes (Skipped)
+	111 - CudaScanParityTest.HandlesLocalBlockOverflowGlobalOverflowAndContextReuse (Skipped)
+	112 - CudaScanParityTest.SupportsAliasingUnalignedPointersAndBenchmarkModes (Skipped)
+	118 - CudaHistogramParityTest.MatchesCpuAcrossEdgeSizesAndAllDistributions (Skipped)
+	119 - CudaHistogramParityTest.ReusesExecutionContextAcrossGrowShrinkConsecutiveAndResetCalls (Skipped)
+	120 - CudaHistogramParityTest.RejectsInvalidInputWithoutMutatingOutputAndRunsBenchmarks (Skipped)

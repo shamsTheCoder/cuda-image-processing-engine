@@ -1,0 +1,417 @@
+=== CLI CHECK: Phase 10.4 CPU Pipeline (BGR) (rc=0) ===
+$ ./build/app/imgproc_cli --op grayscale-brightness-contrast --backend cpu --brightness 15 --contrast 1.25 --input /tmp/cli_test_bgr.png --output /tmp/out_pipe_cpu.png
+
+=== CLI CHECK: Phase 10.4 CUDA Pipeline (BGR) (rc=0) ===
+$ ./build/app/imgproc_cli --op grayscale-brightness-contrast --backend cuda-pipeline --brightness 15 --contrast 1.25 --input /tmp/cli_test_bgr.png --output /tmp/out_pipe_cuda.png
+GPU Timings (ms): H2D=0.092384, Kernel=0.168896, D2H=0.025088, Total=192.571
+
+=== CLI CHECK: Phase 10.4 CPU Pipeline (BGRA) (rc=0) ===
+$ ./build/app/imgproc_cli --op grayscale-brightness-contrast --backend cpu --brightness -10 --contrast 0.85 --input /tmp/cli_test_bgra.png --output /tmp/out_pipe_cpu_bgra.png
+
+=== CLI CHECK: Phase 10.4 CUDA Pipeline (BGRA) (rc=0) ===
+$ ./build/app/imgproc_cli --op grayscale-brightness-contrast --backend cuda-pipeline --brightness -10 --contrast 0.85 --input /tmp/cli_test_bgra.png --output /tmp/out_pipe_cuda_bgra.png
+GPU Timings (ms): H2D=0.116896, Kernel=0.122432, D2H=0.0984, Total=176.612
+
+=== CLI CHECK: Phase 10.4 Pixel Parity Diff (rc=0) ===
+$ g++ -O2 -std=c++17 /tmp/cmp_cli_imgs.cpp $(pkg-config --cflags --libs opencv4) -o /tmp/cmp_cli_imgs && /tmp/cmp_cli_imgs
+Pipeline BGR: bytes=262144 mismatches=8 max_diff=1
+Pipeline BGRA: bytes=1048576 mismatches=1956 max_diff=1
+
+=== CLI CHECK: Phase 11.1 Reduction CPU (1M) (rc=0) ===
+$ ./build/app/imgproc_cli --op reduction --backend cpu --count 1048576
+Parallel Reduction Result (cpu):
+  Count  : 1048576
+  Sum    : 13369337.2500
+  Average: 12.7500
+
+=== CLI CHECK: Phase 11.1 Reduction CUDA Baseline (1M) (rc=0) ===
+$ ./build/app/imgproc_cli --op reduction --backend cuda-baseline --count 1048576
+Parallel Reduction Result (cuda-baseline):
+  Count  : 1048576
+  Sum    : 13369337.0000
+  Average: 12.7500
+GPU Timings (ms): H2D=1.1005, Kernel=0.3060, D2H=0.0299, Total=2.0611
+
+=== CLI CHECK: Phase 11.1 Reduction CUDA Opt (1M) (rc=0) ===
+$ ./build/app/imgproc_cli --op reduction --backend cuda-opt --count 1048576
+Parallel Reduction Result (cuda-opt):
+  Count  : 1048576
+  Sum    : 13369338.0000
+  Average: 12.7500
+GPU Timings (ms): H2D=0.3720, Kernel=0.0618, D2H=0.0086, Total=163.1456
+
+=== CLI CHECK: Phase 11.1 Reduction Numeric Parity ===
+Reduction parity: cpu=13369337.25, cuda-baseline=13369337.0 (rel=1.87e-08), cuda-opt=13369338.0 (rel=5.61e-08) -> PASS
+=== CLI CHECK: Phase 11.2 Matmul CUDA Baseline --verify (rc=0) ===
+$ ./build/app/imgproc_cli --op matmul --backend cuda-baseline --m 256 --k 192 --n 128 --verify
+Matrix Multiplication Result (cuda-baseline):
+  Shape     : 256x192 * 192x128 -> 256x128
+  C[0][0]   : 5.8281
+  C[last]   : -8.5156
+  Host Time : 317.7863 ms
+GPU Timings (ms): H2D=0.1285, Kernel=0.1909, D2H=0.0565, Total=0.7280
+  CPU Verify: max_abs_diff=0.0000 (tol=0.0192) -> PASS
+
+=== CLI CHECK: Phase 11.2 Matmul CUDA Opt --verify (rc=0) ===
+$ ./build/app/imgproc_cli --op matmul --backend cuda-matmul-opt --m 256 --k 192 --n 128 --verify
+Matrix Multiplication Result (cuda-matmul-opt):
+  Shape     : 256x192 * 192x128 -> 256x128
+  C[0][0]   : 5.8281
+  C[last]   : -8.5156
+  Host Time : 318.6349 ms
+GPU Timings (ms): H2D=0.0450, Kernel=0.1264, D2H=0.0196, Total=152.3789
+  CPU Verify: max_abs_diff=0.0000 (tol=0.0192) -> PASS
+
+=== CLI CHECK: Phase 11.3 Scan CUDA Baseline --verify (rc=0) ===
+$ ./build/app/imgproc_cli --op scan --backend cuda-scan-baseline --count 100000 --verify
+Inclusive Prefix Sum Result (cuda-scan-baseline):
+  Count     : 100000
+  Out[0]    : -1
+  Out[last] : 149996
+  Host Time : 352.3590 ms
+GPU Timings (ms): H2D=0.1494, Kernel=0.2586, D2H=0.1427, Total=1.4991
+  CPU Verify: exact_match=true (mismatches=0) -> PASS
+
+=== CLI CHECK: Phase 11.3 Scan CUDA Opt --verify (rc=0) ===
+$ ./build/app/imgproc_cli --op scan --backend cuda-scan-opt --count 100000 --verify
+Inclusive Prefix Sum Result (cuda-scan-opt):
+  Count     : 100000
+  Out[0]    : -1
+  Out[last] : 149996
+  Host Time : 342.2563 ms
+GPU Timings (ms): H2D=0.0519, Kernel=0.2302, D2H=0.0444, Total=174.3669
+  CPU Verify: exact_match=true (mismatches=0) -> PASS
+
+=== CLI CHECK: Histogram cuda-histogram-baseline uniform (rc=0) ===
+$ ./build/app/imgproc_cli --op histogram --backend cuda-histogram-baseline --count 1048576 --distribution uniform --verify
+256-Bin Histogram Result (cuda-histogram-baseline):
+  Distribution  : uniform
+  Input Count   : 1048576
+  Output Bins   : 256
+  Sum of Bins   : 1048576
+  Non-Zero Bins : 256
+  Peak Bin      : 193 (count=4298)
+  Host Time     : 345.6579 ms
+GPU Timings (ms): H2D=0.3556, Kernel=0.5612, D2H=0.0219, Total=1.2838
+  Sample Bins   : [0]=4135 [1]=4102 [2]=4099 [3]=4131 [4]=4050 [5]=4154 [6]=4142 [7]=4080 [8]=4145 [9]=4090 [10]=4053 [11]=4042 [12]=4061 [13]=4139 [14]=4133 [15]=4066 ... (240 more non-zero bins; pass --all-bins to view all 256)
+  CPU Verify    : exact_match=true (mismatches=0) -> PASS
+
+=== CLI CHECK: Histogram cuda-histogram-baseline skewed (rc=0) ===
+$ ./build/app/imgproc_cli --op histogram --backend cuda-histogram-baseline --count 1048576 --distribution skewed --verify
+256-Bin Histogram Result (cuda-histogram-baseline):
+  Distribution  : skewed
+  Input Count   : 1048576
+  Output Bins   : 256
+  Sum of Bins   : 1048576
+  Non-Zero Bins : 256
+  Peak Bin      : 42 (count=1015930)
+  Host Time     : 330.4827 ms
+GPU Timings (ms): H2D=0.3817, Kernel=1.5350, D2H=0.0198, Total=2.3050
+  Sample Bins   : [0]=122 [1]=128 [2]=139 [3]=125 [4]=135 [5]=132 [6]=117 [7]=129 [8]=139 [9]=121 [10]=128 [11]=130 [12]=147 [13]=123 [14]=113 [15]=127 ... (240 more non-zero bins; pass --all-bins to view all 256)
+  CPU Verify    : exact_match=true (mismatches=0) -> PASS
+
+=== CLI CHECK: Histogram cuda-histogram-baseline constant (rc=0) ===
+$ ./build/app/imgproc_cli --op histogram --backend cuda-histogram-baseline --count 1048576 --distribution constant --verify
+256-Bin Histogram Result (cuda-histogram-baseline):
+  Distribution  : constant
+  Input Count   : 1048576
+  Output Bins   : 256
+  Sum of Bins   : 1048576
+  Non-Zero Bins : 1
+  Peak Bin      : 128 (count=1048576)
+  Host Time     : 335.4240 ms
+GPU Timings (ms): H2D=0.3909, Kernel=1.5714, D2H=0.0199, Total=2.3248
+  Sample Bins   : [128]=1048576
+  CPU Verify    : exact_match=true (mismatches=0) -> PASS
+
+=== CLI CHECK: Histogram cuda-histogram-opt uniform (rc=0) ===
+$ ./build/app/imgproc_cli --op histogram --backend cuda-histogram-opt --count 1048576 --distribution uniform --verify
+256-Bin Histogram Result (cuda-histogram-opt):
+  Distribution  : uniform
+  Input Count   : 1048576
+  Output Bins   : 256
+  Sum of Bins   : 1048576
+  Non-Zero Bins : 256
+  Peak Bin      : 193 (count=4298)
+  Host Time     : 334.7036 ms
+GPU Timings (ms): H2D=0.1082, Kernel=0.2027, D2H=0.0107, Total=164.9221
+  Sample Bins   : [0]=4135 [1]=4102 [2]=4099 [3]=4131 [4]=4050 [5]=4154 [6]=4142 [7]=4080 [8]=4145 [9]=4090 [10]=4053 [11]=4042 [12]=4061 [13]=4139 [14]=4133 [15]=4066 ... (240 more non-zero bins; pass --all-bins to view all 256)
+  CPU Verify    : exact_match=true (mismatches=0) -> PASS
+
+=== CLI CHECK: Histogram cuda-histogram-opt skewed (rc=0) ===
+$ ./build/app/imgproc_cli --op histogram --backend cuda-histogram-opt --count 1048576 --distribution skewed --verify
+256-Bin Histogram Result (cuda-histogram-opt):
+  Distribution  : skewed
+  Input Count   : 1048576
+  Output Bins   : 256
+  Sum of Bins   : 1048576
+  Non-Zero Bins : 256
+  Peak Bin      : 42 (count=1015930)
+  Host Time     : 347.6374 ms
+GPU Timings (ms): H2D=0.1363, Kernel=1.3600, D2H=0.0106, Total=175.0857
+  Sample Bins   : [0]=122 [1]=128 [2]=139 [3]=125 [4]=135 [5]=132 [6]=117 [7]=129 [8]=139 [9]=121 [10]=128 [11]=130 [12]=147 [13]=123 [14]=113 [15]=127 ... (240 more non-zero bins; pass --all-bins to view all 256)
+  CPU Verify    : exact_match=true (mismatches=0) -> PASS
+
+=== CLI CHECK: Histogram cuda-histogram-opt constant (rc=0) ===
+$ ./build/app/imgproc_cli --op histogram --backend cuda-histogram-opt --count 1048576 --distribution constant --verify
+256-Bin Histogram Result (cuda-histogram-opt):
+  Distribution  : constant
+  Input Count   : 1048576
+  Output Bins   : 256
+  Sum of Bins   : 1048576
+  Non-Zero Bins : 1
+  Peak Bin      : 128 (count=1048576)
+  Host Time     : 331.9025 ms
+GPU Timings (ms): H2D=0.1137, Kernel=1.0731, D2H=0.0118, Total=164.1936
+  Sample Bins   : [128]=1048576
+  CPU Verify    : exact_match=true (mismatches=0) -> PASS
+
+=== CLI CHECK: Histogram cuda-histogram-advanced uniform (rc=0) ===
+$ ./build/app/imgproc_cli --op histogram --backend cuda-histogram-advanced --count 1048576 --distribution uniform --verify
+256-Bin Histogram Result (cuda-histogram-advanced):
+  Distribution  : uniform
+  Input Count   : 1048576
+  Output Bins   : 256
+  Sum of Bins   : 1048576
+  Non-Zero Bins : 256
+  Peak Bin      : 193 (count=4298)
+  Host Time     : 331.9490 ms
+GPU Timings (ms): H2D=0.1081, Kernel=0.1268, D2H=0.0079, Total=163.2184
+  Sample Bins   : [0]=4135 [1]=4102 [2]=4099 [3]=4131 [4]=4050 [5]=4154 [6]=4142 [7]=4080 [8]=4145 [9]=4090 [10]=4053 [11]=4042 [12]=4061 [13]=4139 [14]=4133 [15]=4066 ... (240 more non-zero bins; pass --all-bins to view all 256)
+  CPU Verify    : exact_match=true (mismatches=0) -> PASS
+
+=== CLI CHECK: Histogram cuda-histogram-advanced skewed (rc=0) ===
+$ ./build/app/imgproc_cli --op histogram --backend cuda-histogram-advanced --count 1048576 --distribution skewed --verify
+256-Bin Histogram Result (cuda-histogram-advanced):
+  Distribution  : skewed
+  Input Count   : 1048576
+  Output Bins   : 256
+  Sum of Bins   : 1048576
+  Non-Zero Bins : 256
+  Peak Bin      : 42 (count=1015930)
+  Host Time     : 323.9348 ms
+GPU Timings (ms): H2D=0.1100, Kernel=0.0919, D2H=0.0050, Total=159.0992
+  Sample Bins   : [0]=122 [1]=128 [2]=139 [3]=125 [4]=135 [5]=132 [6]=117 [7]=129 [8]=139 [9]=121 [10]=128 [11]=130 [12]=147 [13]=123 [14]=113 [15]=127 ... (240 more non-zero bins; pass --all-bins to view all 256)
+  CPU Verify    : exact_match=true (mismatches=0) -> PASS
+
+=== CLI CHECK: Histogram cuda-histogram-advanced constant (rc=0) ===
+$ ./build/app/imgproc_cli --op histogram --backend cuda-histogram-advanced --count 1048576 --distribution constant --verify
+256-Bin Histogram Result (cuda-histogram-advanced):
+  Distribution  : constant
+  Input Count   : 1048576
+  Output Bins   : 256
+  Sum of Bins   : 1048576
+  Non-Zero Bins : 1
+  Peak Bin      : 128 (count=1048576)
+  Host Time     : 325.8696 ms
+GPU Timings (ms): H2D=0.1018, Kernel=0.0965, D2H=0.0112, Total=158.4337
+  Sample Bins   : [128]=1048576
+  CPU Verify    : exact_match=true (mismatches=0) -> PASS
+
+=== CLI CHECK: Convolution cuda-convolution-baseline clamp (rc=0) ===
+$ ./build/app/imgproc_cli --op convolution --backend cuda-convolution-baseline --size 512x512 --channels 4 --conv-size 5x5 --border clamp --verify
+2D Convolution Result (cuda-convolution-baseline):
+  Image         : 512x512x4
+  Kernel        : 5x5 anchor=(2,2)
+  Border        : clamp
+  PreserveAlpha : true
+  Out[0]        : 5
+  Out[last]     : 119
+  Host Time     : 353.1657 ms
+GPU Timings (ms): H2D=0.3890, Kernel=0.3748, D2H=0.3492, Total=1.7381
+  CPU Verify    : max_abs_diff=1 (tol=1, alpha_mismatches=0) -> PASS
+
+=== CLI CHECK: Convolution cuda-convolution-baseline zero (rc=0) ===
+$ ./build/app/imgproc_cli --op convolution --backend cuda-convolution-baseline --size 512x512 --channels 4 --conv-size 5x5 --border zero --verify
+2D Convolution Result (cuda-convolution-baseline):
+  Image         : 512x512x4
+  Kernel        : 5x5 anchor=(2,2)
+  Border        : zero
+  PreserveAlpha : true
+  Out[0]        : 3
+  Out[last]     : 119
+  Host Time     : 348.7076 ms
+GPU Timings (ms): H2D=0.3895, Kernel=0.3837, D2H=0.3592, Total=1.7173
+  CPU Verify    : max_abs_diff=1 (tol=1, alpha_mismatches=0) -> PASS
+
+=== CLI CHECK: Convolution cuda-convolution-baseline reflect (rc=0) ===
+$ ./build/app/imgproc_cli --op convolution --backend cuda-convolution-baseline --size 512x512 --channels 4 --conv-size 5x5 --border reflect --verify
+2D Convolution Result (cuda-convolution-baseline):
+  Image         : 512x512x4
+  Kernel        : 5x5 anchor=(2,2)
+  Border        : reflect
+  PreserveAlpha : true
+  Out[0]        : 10
+  Out[last]     : 119
+  Host Time     : 343.5340 ms
+GPU Timings (ms): H2D=0.3871, Kernel=0.4897, D2H=0.3504, Total=1.7981
+  CPU Verify    : max_abs_diff=0 (tol=1, alpha_mismatches=0) -> PASS
+
+=== CLI CHECK: Convolution cuda-convolution-baseline reflect no-preserve-alpha (rc=0) ===
+$ ./build/app/imgproc_cli --op convolution --backend cuda-convolution-baseline --size 257x193 --channels 4 --conv-size 5x5 --border reflect --no-preserve-alpha --verify
+2D Convolution Result (cuda-convolution-baseline):
+  Image         : 257x193x4
+  Kernel        : 5x5 anchor=(2,2)
+  Border        : reflect
+  PreserveAlpha : false
+  Out[0]        : 10
+  Out[last]     : 184
+  Host Time     : 347.3016 ms
+GPU Timings (ms): H2D=0.1010, Kernel=0.3134, D2H=0.0790, Total=0.8806
+  CPU Verify    : max_abs_diff=0 (tol=1, alpha_mismatches=0) -> PASS
+
+=== CLI CHECK: Convolution cuda-convolution-shared clamp (rc=0) ===
+$ ./build/app/imgproc_cli --op convolution --backend cuda-convolution-shared --size 512x512 --channels 4 --conv-size 5x5 --border clamp --verify
+2D Convolution Result (cuda-convolution-shared):
+  Image         : 512x512x4
+  Kernel        : 5x5 anchor=(2,2)
+  Border        : clamp
+  PreserveAlpha : true
+  Out[0]        : 5
+  Out[last]     : 119
+  Host Time     : 355.4027 ms
+GPU Timings (ms): H2D=0.1207, Kernel=0.3484, D2H=0.0979, Total=181.5166
+  CPU Verify    : max_abs_diff=1 (tol=1, alpha_mismatches=0) -> PASS
+
+=== CLI CHECK: Convolution cuda-convolution-shared zero (rc=0) ===
+$ ./build/app/imgproc_cli --op convolution --backend cuda-convolution-shared --size 512x512 --channels 4 --conv-size 5x5 --border zero --verify
+2D Convolution Result (cuda-convolution-shared):
+  Image         : 512x512x4
+  Kernel        : 5x5 anchor=(2,2)
+  Border        : zero
+  PreserveAlpha : true
+  Out[0]        : 3
+  Out[last]     : 119
+  Host Time     : 345.0080 ms
+GPU Timings (ms): H2D=0.1061, Kernel=0.3211, D2H=0.0875, Total=174.6950
+  CPU Verify    : max_abs_diff=1 (tol=1, alpha_mismatches=0) -> PASS
+
+=== CLI CHECK: Convolution cuda-convolution-shared reflect (rc=0) ===
+$ ./build/app/imgproc_cli --op convolution --backend cuda-convolution-shared --size 512x512 --channels 4 --conv-size 5x5 --border reflect --verify
+2D Convolution Result (cuda-convolution-shared):
+  Image         : 512x512x4
+  Kernel        : 5x5 anchor=(2,2)
+  Border        : reflect
+  PreserveAlpha : true
+  Out[0]        : 10
+  Out[last]     : 119
+  Host Time     : 357.8554 ms
+GPU Timings (ms): H2D=0.1076, Kernel=0.3686, D2H=0.0859, Total=179.1931
+  CPU Verify    : max_abs_diff=0 (tol=1, alpha_mismatches=0) -> PASS
+
+=== CLI CHECK: Convolution cuda-convolution-shared reflect no-preserve-alpha (rc=0) ===
+$ ./build/app/imgproc_cli --op convolution --backend cuda-convolution-shared --size 257x193 --channels 4 --conv-size 5x5 --border reflect --no-preserve-alpha --verify
+2D Convolution Result (cuda-convolution-shared):
+  Image         : 257x193x4
+  Kernel        : 5x5 anchor=(2,2)
+  Border        : reflect
+  PreserveAlpha : false
+  Out[0]        : 10
+  Out[last]     : 184
+  Host Time     : 358.2718 ms
+GPU Timings (ms): H2D=0.0368, Kernel=0.3697, D2H=0.0231, Total=177.3107
+  CPU Verify    : max_abs_diff=0 (tol=1, alpha_mismatches=0) -> PASS
+
+=== CLI CHECK: Resize cuda-resize-baseline nearest (rc=0) ===
+$ ./build/app/imgproc_cli --op resize --backend cuda-resize-baseline --size 640x480 --channels 3 --dst-size 960x540 --interp nearest --verify
+Image Resize Result (cuda-resize-baseline):
+  Source        : 640x480x3
+  Target        : 960x540x3
+  Interpolation : nearest
+  PreserveAlpha : false
+  Out[0]        : 0
+  Out[last]     : 108
+  Host Time     : 349.9012 ms
+GPU Timings (ms): H2D=0.3191, Kernel=0.4412, D2H=0.4605, Total=1.8901
+  CPU Verify    : max_abs_diff=0 (tol=0, alpha_mismatches=0) -> PASS
+
+=== CLI CHECK: Resize cuda-resize-baseline bilinear (rc=0) ===
+$ ./build/app/imgproc_cli --op resize --backend cuda-resize-baseline --size 640x480 --channels 3 --dst-size 960x540 --interp bilinear --verify
+Image Resize Result (cuda-resize-baseline):
+  Source        : 640x480x3
+  Target        : 960x540x3
+  Interpolation : bilinear
+  PreserveAlpha : false
+  Out[0]        : 0
+  Out[last]     : 108
+  Host Time     : 344.6902 ms
+GPU Timings (ms): H2D=0.2993, Kernel=0.4515, D2H=0.4399, Total=1.7824
+  CPU Verify    : max_abs_diff=1 (tol=1, alpha_mismatches=0) -> PASS
+
+=== CLI CHECK: Resize cuda-resize-baseline bicubic (rc=0) ===
+$ ./build/app/imgproc_cli --op resize --backend cuda-resize-baseline --size 640x480 --channels 3 --dst-size 960x540 --interp bicubic --verify
+Image Resize Result (cuda-resize-baseline):
+  Source        : 640x480x3
+  Target        : 960x540x3
+  Interpolation : bicubic
+  PreserveAlpha : false
+  Out[0]        : 0
+  Out[last]     : 109
+  Host Time     : 347.8079 ms
+GPU Timings (ms): H2D=0.3538, Kernel=0.5199, D2H=0.4547, Total=1.9420
+  CPU Verify    : max_abs_diff=1 (tol=1, alpha_mismatches=0) -> PASS
+
+=== CLI CHECK: Resize cuda-resize-baseline bicubic BGRA preserve-alpha (rc=0) ===
+$ ./build/app/imgproc_cli --op resize --backend cuda-resize-baseline --size 640x480 --channels 4 --dst-size 320x240 --interp bicubic --preserve-alpha --verify
+Image Resize Result (cuda-resize-baseline):
+  Source        : 640x480x4
+  Target        : 320x240x4
+  Interpolation : bicubic
+  PreserveAlpha : true
+  Out[0]        : 4
+  Out[last]     : 23
+  Host Time     : 353.8980 ms
+GPU Timings (ms): H2D=0.3774, Kernel=0.4413, D2H=0.1117, Total=1.3584
+  CPU Verify    : max_abs_diff=0 (tol=1, alpha_mismatches=0) -> PASS
+
+=== CLI CHECK: Resize cuda-resize-opt nearest (rc=0) ===
+$ ./build/app/imgproc_cli --op resize --backend cuda-resize-opt --size 640x480 --channels 3 --dst-size 960x540 --interp nearest --verify
+Image Resize Result (cuda-resize-opt):
+  Source        : 640x480x3
+  Target        : 960x540x3
+  Interpolation : nearest
+  PreserveAlpha : false
+  Out[0]        : 0
+  Out[last]     : 108
+  Host Time     : 346.6159 ms
+GPU Timings (ms): H2D=0.1024, Kernel=0.5730, D2H=0.1378, Total=176.5126
+  CPU Verify    : max_abs_diff=0 (tol=0, alpha_mismatches=0) -> PASS
+
+=== CLI CHECK: Resize cuda-resize-opt bilinear (rc=0) ===
+$ ./build/app/imgproc_cli --op resize --backend cuda-resize-opt --size 640x480 --channels 3 --dst-size 960x540 --interp bilinear --verify
+Image Resize Result (cuda-resize-opt):
+  Source        : 640x480x3
+  Target        : 960x540x3
+  Interpolation : bilinear
+  PreserveAlpha : false
+  Out[0]        : 0
+  Out[last]     : 108
+  Host Time     : 349.2275 ms
+GPU Timings (ms): H2D=0.0957, Kernel=0.6780, D2H=0.1340, Total=177.7729
+  CPU Verify    : max_abs_diff=0 (tol=1, alpha_mismatches=0) -> PASS
+
+=== CLI CHECK: Resize cuda-resize-opt bicubic (rc=0) ===
+$ ./build/app/imgproc_cli --op resize --backend cuda-resize-opt --size 640x480 --channels 3 --dst-size 960x540 --interp bicubic --verify
+Image Resize Result (cuda-resize-opt):
+  Source        : 640x480x3
+  Target        : 960x540x3
+  Interpolation : bicubic
+  PreserveAlpha : false
+  Out[0]        : 0
+  Out[last]     : 109
+  Host Time     : 346.2099 ms
+GPU Timings (ms): H2D=0.0960, Kernel=0.7780 (Horiz=0.7186, Vert=0.0594), D2H=0.1427, Total=174.9205
+  CPU Verify    : max_abs_diff=1 (tol=1, alpha_mismatches=0) -> PASS
+
+=== CLI CHECK: Resize cuda-resize-opt bicubic BGRA preserve-alpha (rc=0) ===
+$ ./build/app/imgproc_cli --op resize --backend cuda-resize-opt --size 640x480 --channels 4 --dst-size 320x240 --interp bicubic --preserve-alpha --verify
+Image Resize Result (cuda-resize-opt):
+  Source        : 640x480x4
+  Target        : 320x240x4
+  Interpolation : bicubic
+  PreserveAlpha : true
+  Out[0]        : 4
+  Out[last]     : 23
+  Host Time     : 352.6623 ms
+GPU Timings (ms): H2D=0.1201, Kernel=0.5901 (Horiz=0.5635, Vert=0.0266), D2H=0.0293, Total=177.0201
+  CPU Verify    : max_abs_diff=0 (tol=1, alpha_mismatches=0) -> PASS

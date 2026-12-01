@@ -1,0 +1,6 @@
+=== Verify CLI Execution ===
+--- Grayscale (regression check) ---
+GPU Timings (ms): H2D=0.297056, Kernel=0.136256, D2H=0.13216, Total=0.893911
+--- Brightness/Contrast CPU vs CUDA ---
+GPU Timings (ms): H2D=0.3112, Kernel=0.155968, D2H=0.344672, Total=1.15535
+CLI Brightness/Contrast CPU vs CUDA: shape=(480, 640, 3), max_diff=0, diff_pixels=0

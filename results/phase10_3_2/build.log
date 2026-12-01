@@ -1,0 +1,21 @@
+[  4%] Built target gtest
+[  9%] Built target gtest_main
+[ 12%] Building CUDA object CMakeFiles/imgproc_engine.dir/src/cuda/kernels/gaussian_blur_shared.cu.o
+[ 17%] Built target gmock
+[ 21%] Built target gmock_main
+[ 24%] Linking CXX static library libimgproc_engine.a
+[ 65%] Built target imgproc_engine
+[ 70%] Linking CXX executable app/imgproc_cli
+[ 68%] Linking CXX executable app/benchmark_runner
+[ 73%] Built target benchmark_runner
+[ 75%] Linking CXX executable test_foundation
+[ 78%] Built target imgproc_cli
+[ 80%] Linking CXX executable test_cpu_ops
+[ 82%] Built target test_cpu_ops
+[ 85%] Linking CXX executable test_cuda_parity
+[ 87%] Built target test_cuda_parity
+[ 90%] Linking CXX executable test_benchmark
+[ 92%] Built target test_foundation
+[ 95%] Linking CXX executable test_cuda_memory
+[ 97%] Built target test_benchmark
+[100%] Built target test_cuda_memory

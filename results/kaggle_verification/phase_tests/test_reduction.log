@@ -1,0 +1,30 @@
+$ /tmp/cuda_engine_src/build/tests/test_reduction
+
+Running main() from /tmp/cuda_engine_src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 7 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 4 tests from CpuReductionTest
+[ RUN      ] CpuReductionTest.HandlesEmptySingleTwoAndZeroArrays
+[       OK ] CpuReductionTest.HandlesEmptySingleTwoAndZeroArrays (362 ms)
+[ RUN      ] CpuReductionTest.HandlesSmallOddUnalignedSignedAndRepeatedArrays
+[       OK ] CpuReductionTest.HandlesSmallOddUnalignedSignedAndRepeatedArrays (37 ms)
+[ RUN      ] CpuReductionTest.RejectsInvalidInputsAndUnsupportedBackends
+[       OK ] CpuReductionTest.RejectsInvalidInputsAndUnsupportedBackends (0 ms)
+[ RUN      ] CpuReductionTest.LargeMixedPrecisionAndBenchmarkIntegration
+[       OK ] CpuReductionTest.LargeMixedPrecisionAndBenchmarkIntegration (9 ms)
+[----------] 4 tests from CpuReductionTest (409 ms total)
+
+[----------] 3 tests from CudaReductionParityTest
+[ RUN      ] CudaReductionParityTest.EmptySingleTwoAndOddSizesMatchCpuWhenAvailable
+[       OK ] CudaReductionParityTest.EmptySingleTwoAndOddSizesMatchCpuWhenAvailable (22 ms)
+[ RUN      ] CudaReductionParityTest.MultiStageLargeArraysAndPrecisionToleranceWhenAvailable
+[       OK ] CudaReductionParityTest.MultiStageLargeArraysAndPrecisionToleranceWhenAvailable (319 ms)
+[ RUN      ] CudaReductionParityTest.ReusesExecutionContextAcrossVariedSizesAndRunsBenchmark
+[       OK ] CudaReductionParityTest.ReusesExecutionContextAcrossVariedSizesAndRunsBenchmark (69 ms)
+[----------] 3 tests from CudaReductionParityTest (411 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 2 test suites ran. (820 ms total)
+[  PASSED  ] 7 tests.
+
+[exit_code=0]
